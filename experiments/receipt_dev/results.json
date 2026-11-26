@@ -1,0 +1,194 @@
+{
+  "set": "development",
+  "n": 5,
+  "rows": [
+    {
+      "id": "1",
+      "stages": {
+        "v1": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "photo_parser_on_v1_ocr": {
+          "date": "exact",
+          "amount": "abstained"
+        },
+        "paper_crop_one_pass": {
+          "date": "exact",
+          "amount": "exact"
+        },
+        "four_passes": {
+          "date": "exact",
+          "amount": "exact"
+        },
+        "receipt": {
+          "date": "exact",
+          "amount": "exact"
+        }
+      }
+    },
+    {
+      "id": "10",
+      "stages": {
+        "v1": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "photo_parser_on_v1_ocr": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "paper_crop_one_pass": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "four_passes": {
+          "date": "exact",
+          "amount": "exact"
+        },
+        "receipt": {
+          "date": "exact",
+          "amount": "exact"
+        }
+      }
+    },
+    {
+      "id": "11",
+      "stages": {
+        "v1": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "photo_parser_on_v1_ocr": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "paper_crop_one_pass": {
+          "date": "exact",
+          "amount": "abstained"
+        },
+        "four_passes": {
+          "date": "exact",
+          "amount": "exact"
+        },
+        "receipt": {
+          "date": "exact",
+          "amount": "exact"
+        }
+      }
+    },
+    {
+      "id": "12",
+      "stages": {
+        "v1": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "photo_parser_on_v1_ocr": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "paper_crop_one_pass": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "four_passes": {
+          "date": "abstained",
+          "amount": "exact"
+        },
+        "receipt": {
+          "date": "exact",
+          "amount": "exact"
+        }
+      }
+    },
+    {
+      "id": "13",
+      "stages": {
+        "v1": {
+          "date": "abstained",
+          "amount": "abstained"
+        },
+        "photo_parser_on_v1_ocr": {
+          "date": "exact",
+          "amount": "abstained"
+        },
+        "paper_crop_one_pass": {
+          "date": "exact",
+          "amount": "abstained"
+        },
+        "four_passes": {
+          "date": "exact",
+          "amount": "exact"
+        },
+        "receipt": {
+          "date": "exact",
+          "amount": "exact"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "v1": {
+      "date": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5
+      }
+    },
+    "photo_parser_on_v1_ocr": {
+      "date": {
+        "exact": 2,
+        "wrong": 0,
+        "abstained": 3
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5
+      }
+    },
+    "paper_crop_one_pass": {
+      "date": {
+        "exact": 3,
+        "wrong": 0,
+        "abstained": 2
+      },
+      "amount": {
+        "exact": 1,
+        "wrong": 0,
+        "abstained": 4
+      }
+    },
+    "four_passes": {
+      "date": {
+        "exact": 4,
+        "wrong": 0,
+        "abstained": 1
+      },
+      "amount": {
+        "exact": 5,
+        "wrong": 0,
+        "abstained": 0
+      }
+    },
+    "receipt": {
+      "date": {
+        "exact": 5,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "amount": {
+        "exact": 5,
+        "wrong": 0,
+        "abstained": 0
+      }
+    }
+  },
+  "receipt_source_sha256": "44f7c80a8a0fde2bec0879c93326664747e534a587f0917664fadfc523fef05e"
+}

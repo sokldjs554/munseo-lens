@@ -16,7 +16,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-VARIANTS = ('baseline', 'improved', 'onnx', 'int8')
+VARIANTS = ('baseline', 'improved', 'onnx', 'int8', 'receipt')
 MAX_PIXELS = 16_000_000
 FIELD_LABELS = {'issuer': '발행처', 'date': '발행일', 'amount': '합계'}
 ROLES = {'field', 'title', 'item', 'total'}
@@ -74,7 +74,13 @@ def ocr_regions(image, variant='improved'):
     """Return Tesseract's line boxes and text in displayed image coordinates."""
     if variant not in VARIANTS:
         raise ValueError(f'Unknown variant {variant}')
-    image = _prepare_image(image)
+    if variant == 'receipt':
+        from doclab.receipt import receipt_passes
+        return receipt_passes(_prepare_image(image))[0]
+    return _tesseract(_prepare_image(image))
+
+
+def _tesseract(image, psm=6, language='kor'):
     tessdata = Path(os.environ.get('MUNSEO_TESSDATA', ROOT / 'assets/tessdata'))
     if not (tessdata / 'kor.traineddata').is_file():
         raise RuntimeError('Missing Korean OCR model. Run python scripts/fetch_tessdata.py.')
@@ -82,8 +88,8 @@ def ocr_regions(image, variant='improved'):
     image.save(payload, format='PNG')
     with tempfile.TemporaryDirectory() as temp:
         base = Path(temp) / 'ocr'
-        command = ['tesseract', 'stdin', str(base), '--tessdata-dir', str(tessdata), '-l', 'kor',
-                   '--oem', '1', '--psm', '6', '-c', 'tessedit_create_tsv=1', '-c', 'tessedit_create_txt=1']
+        command = ['tesseract', 'stdin', str(base), '--tessdata-dir', str(tessdata), '-l', language,
+                   '--oem', '1', '--psm', str(psm), '-c', 'tessedit_create_tsv=1', '-c', 'tessedit_create_txt=1']
         try:
             completed = subprocess.run(command, input=payload.getvalue(), capture_output=True, timeout=45,
                                        env={**os.environ, 'OMP_THREAD_LIMIT': '1'})
@@ -154,6 +160,9 @@ def extract_fields(regions, variant='improved'):
     """Select values with traceable evidence; abstain on conflicting top candidates."""
     if variant not in VARIANTS:
         raise ValueError(f'Unknown variant {variant}')
+    if variant == 'receipt':
+        from doclab.receipt import extract_receipt
+        return extract_receipt([regions])[:3]
     fields = dict.fromkeys(FIELD_LABELS)
     evidence = dict.fromkeys(FIELD_LABELS)
     warnings = []
@@ -199,6 +208,9 @@ def run_pipeline(image, variant='improved', predictor=None, *, regions=None):
     if variant not in VARIANTS:
         raise ValueError(f'Unknown variant {variant}')
     image = _prepare_image(image)
+    if variant == 'receipt':
+        from doclab.receipt import run_receipt
+        return run_receipt(image, predictor, regions=regions)
     regions = ocr_regions(image, variant) if regions is None else regions
     regions = [dict(region) for region in regions]
     if regions:
@@ -251,7 +263,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         from doclab.model import LayoutPredictor
-        predictor = LayoutPredictor(variant=args.variant)
+        predictor = LayoutPredictor(variant='int8' if args.variant == 'receipt' else args.variant)
         pages = [dict(page=i, **run_pipeline(image, args.variant, predictor))
                  for i, image in enumerate(iter_pages(args.input, args.dpi), 1)]
         report = json.dumps({'pages': pages}, ensure_ascii=False, indent=2) + '\n'

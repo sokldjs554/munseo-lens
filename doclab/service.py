@@ -19,7 +19,7 @@ LOOPBACK_NAMES = {'localhost', '127.0.0.1', '::1'}
 @lru_cache(maxsize=len(VARIANTS))
 def load_predictor(variant):
     from doclab.model import LayoutPredictor
-    return LayoutPredictor(variant=variant)
+    return LayoutPredictor(variant='int8' if variant == 'receipt' else variant)
 
 
 def is_local_origin(origin):
@@ -92,7 +92,9 @@ class Handler(BaseHTTPRequestHandler):
             if len(raw) != size:
                 return self.reply(400, {'error': 'Incomplete image payload.'})
             with Image.open(io.BytesIO(raw)) as image:
-                if image.format != IMAGE_FORMATS[mime]:
+                # Smartphone JPEGs may contain an auxiliary depth/HDR frame.
+                primary_mpo = variant == 'receipt' and mime == 'image/jpeg' and image.format == 'MPO'
+                if image.format != IMAGE_FORMATS[mime] and not primary_mpo:
                     return self.reply(415, {'error': 'Content-Type does not match image format.'})
                 try:
                     _check_size(*image.size)
