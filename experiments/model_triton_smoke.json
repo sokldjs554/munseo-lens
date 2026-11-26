@@ -1,0 +1,476 @@
+{
+  "model": "layout",
+  "transport": "Triton V2 HTTP",
+  "page": "val-receipt-000",
+  "roles": [
+    "title",
+    "field",
+    "field",
+    "item",
+    "item",
+    "item",
+    "item",
+    "total"
+  ],
+  "fp32_parity": true,
+  "python_frontend": "nvidia-pytriton 0.7.0",
+  "model_runtime": "ONNX Runtime 1.21.0 CPUExecutionProvider in Triton Python backend",
+  "check": "all paired output logits allclose, atol=rtol=1e-5",
+  "server_version": "2.51.0",
+  "benchmark": {
+    "unit": "ms per page batch, precropped tensors resident in client memory",
+    "requests_in_flight": 1,
+    "ort_intra_op_threads": 1,
+    "ort_inter_op_threads": 1,
+    "warmup_per_path": 12,
+    "timed_per_path": 72,
+    "validation_pages": 24,
+    "order": "same page on both paths, alternating which runs first",
+    "server_scope": "loopback HTTP client call including serialization, transport, scheduling, Python backend, ORT, return and decode",
+    "direct_scope": "in-process ORT session call including output retrieval",
+    "samples": [
+      {
+        "page": "val-receipt-000",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.214201,
+        "triton_http_ms": 2.452775
+      },
+      {
+        "page": "val-receipt-001",
+        "batch_lines": 7,
+        "triton_http_ms": 2.172776,
+        "direct_ort_ms": 0.170095
+      },
+      {
+        "page": "val-receipt-002",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.178738,
+        "triton_http_ms": 1.917273
+      },
+      {
+        "page": "val-receipt-003",
+        "batch_lines": 7,
+        "triton_http_ms": 2.032687,
+        "direct_ort_ms": 0.165178
+      },
+      {
+        "page": "val-receipt-004",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.139339,
+        "triton_http_ms": 2.119827
+      },
+      {
+        "page": "val-receipt-005",
+        "batch_lines": 8,
+        "triton_http_ms": 2.156472,
+        "direct_ort_ms": 0.211717
+      },
+      {
+        "page": "val-receipt-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.176224,
+        "triton_http_ms": 2.053698
+      },
+      {
+        "page": "val-receipt-007",
+        "batch_lines": 8,
+        "triton_http_ms": 2.001099,
+        "direct_ort_ms": 0.187281
+      },
+      {
+        "page": "val-receipt-008",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.160671,
+        "triton_http_ms": 2.263523
+      },
+      {
+        "page": "val-receipt-009",
+        "batch_lines": 8,
+        "triton_http_ms": 2.146397,
+        "direct_ort_ms": 0.283716
+      },
+      {
+        "page": "val-receipt-010",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.231327,
+        "triton_http_ms": 2.554379
+      },
+      {
+        "page": "val-receipt-011",
+        "batch_lines": 6,
+        "triton_http_ms": 2.571374,
+        "direct_ort_ms": 0.15346
+      },
+      {
+        "page": "val-invoice-000",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.18689,
+        "triton_http_ms": 1.999376
+      },
+      {
+        "page": "val-invoice-001",
+        "batch_lines": 6,
+        "triton_http_ms": 2.026047,
+        "direct_ort_ms": 0.185298
+      },
+      {
+        "page": "val-invoice-002",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.186519,
+        "triton_http_ms": 2.535961
+      },
+      {
+        "page": "val-invoice-003",
+        "batch_lines": 6,
+        "triton_http_ms": 2.166737,
+        "direct_ort_ms": 0.177105
+      },
+      {
+        "page": "val-invoice-004",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.18683,
+        "triton_http_ms": 2.069291
+      },
+      {
+        "page": "val-invoice-005",
+        "batch_lines": 7,
+        "triton_http_ms": 2.620407,
+        "direct_ort_ms": 0.191957
+      },
+      {
+        "page": "val-invoice-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.194511,
+        "triton_http_ms": 2.671584
+      },
+      {
+        "page": "val-invoice-007",
+        "batch_lines": 7,
+        "triton_http_ms": 2.129582,
+        "direct_ort_ms": 0.20022
+      },
+      {
+        "page": "val-invoice-008",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.18025,
+        "triton_http_ms": 2.443012
+      },
+      {
+        "page": "val-invoice-009",
+        "batch_lines": 8,
+        "triton_http_ms": 2.695811,
+        "direct_ort_ms": 0.188843
+      },
+      {
+        "page": "val-invoice-010",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.141722,
+        "triton_http_ms": 2.084134
+      },
+      {
+        "page": "val-invoice-011",
+        "batch_lines": 6,
+        "triton_http_ms": 2.385035,
+        "direct_ort_ms": 0.243264
+      },
+      {
+        "page": "val-receipt-000",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.216314,
+        "triton_http_ms": 2.191684
+      },
+      {
+        "page": "val-receipt-001",
+        "batch_lines": 7,
+        "triton_http_ms": 2.329021,
+        "direct_ort_ms": 0.191717
+      },
+      {
+        "page": "val-receipt-002",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.144016,
+        "triton_http_ms": 2.260598
+      },
+      {
+        "page": "val-receipt-003",
+        "batch_lines": 7,
+        "triton_http_ms": 2.343132,
+        "direct_ort_ms": 0.190676
+      },
+      {
+        "page": "val-receipt-004",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.164696,
+        "triton_http_ms": 2.086266
+      },
+      {
+        "page": "val-receipt-005",
+        "batch_lines": 8,
+        "triton_http_ms": 2.158144,
+        "direct_ort_ms": 0.191337
+      },
+      {
+        "page": "val-receipt-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.202564,
+        "triton_http_ms": 3.006496
+      },
+      {
+        "page": "val-receipt-007",
+        "batch_lines": 8,
+        "triton_http_ms": 2.44868,
+        "direct_ort_ms": 0.216835
+      },
+      {
+        "page": "val-receipt-008",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.171918,
+        "triton_http_ms": 2.560117
+      },
+      {
+        "page": "val-receipt-009",
+        "batch_lines": 8,
+        "triton_http_ms": 2.332206,
+        "direct_ort_ms": 0.213159
+      },
+      {
+        "page": "val-receipt-010",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.177336,
+        "triton_http_ms": 2.371875
+      },
+      {
+        "page": "val-receipt-011",
+        "batch_lines": 6,
+        "triton_http_ms": 2.120939,
+        "direct_ort_ms": 0.218187
+      },
+      {
+        "page": "val-invoice-000",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.162344,
+        "triton_http_ms": 2.251494
+      },
+      {
+        "page": "val-invoice-001",
+        "batch_lines": 6,
+        "triton_http_ms": 2.372986,
+        "direct_ort_ms": 0.154592
+      },
+      {
+        "page": "val-invoice-002",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.212178,
+        "triton_http_ms": 2.165535
+      },
+      {
+        "page": "val-invoice-003",
+        "batch_lines": 6,
+        "triton_http_ms": 2.538955,
+        "direct_ort_ms": 0.182123
+      },
+      {
+        "page": "val-invoice-004",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.164997,
+        "triton_http_ms": 1.993468
+      },
+      {
+        "page": "val-invoice-005",
+        "batch_lines": 7,
+        "triton_http_ms": 1.886758,
+        "direct_ort_ms": 0.235503
+      },
+      {
+        "page": "val-invoice-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.18715,
+        "triton_http_ms": 2.079737
+      },
+      {
+        "page": "val-invoice-007",
+        "batch_lines": 7,
+        "triton_http_ms": 2.180819,
+        "direct_ort_ms": 0.317766
+      },
+      {
+        "page": "val-invoice-008",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.179999,
+        "triton_http_ms": 2.027629
+      },
+      {
+        "page": "val-invoice-009",
+        "batch_lines": 8,
+        "triton_http_ms": 2.222141,
+        "direct_ort_ms": 0.208893
+      },
+      {
+        "page": "val-invoice-010",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.145017,
+        "triton_http_ms": 2.246557
+      },
+      {
+        "page": "val-invoice-011",
+        "batch_lines": 6,
+        "triton_http_ms": 2.41518,
+        "direct_ort_ms": 0.155083
+      },
+      {
+        "page": "val-receipt-000",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.182544,
+        "triton_http_ms": 2.06833
+      },
+      {
+        "page": "val-receipt-001",
+        "batch_lines": 7,
+        "triton_http_ms": 2.034669,
+        "direct_ort_ms": 0.169414
+      },
+      {
+        "page": "val-receipt-002",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.140891,
+        "triton_http_ms": 1.97519
+      },
+      {
+        "page": "val-receipt-003",
+        "batch_lines": 7,
+        "triton_http_ms": 2.031715,
+        "direct_ort_ms": 0.192609
+      },
+      {
+        "page": "val-receipt-004",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.179339,
+        "triton_http_ms": 2.42223
+      },
+      {
+        "page": "val-receipt-005",
+        "batch_lines": 8,
+        "triton_http_ms": 1.97502,
+        "direct_ort_ms": 0.196956
+      },
+      {
+        "page": "val-receipt-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.217185,
+        "triton_http_ms": 5.262397
+      },
+      {
+        "page": "val-receipt-007",
+        "batch_lines": 8,
+        "triton_http_ms": 4.601537,
+        "direct_ort_ms": 0.22671
+      },
+      {
+        "page": "val-receipt-008",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.174812,
+        "triton_http_ms": 3.184192
+      },
+      {
+        "page": "val-receipt-009",
+        "batch_lines": 8,
+        "triton_http_ms": 2.432886,
+        "direct_ort_ms": 0.197746
+      },
+      {
+        "page": "val-receipt-010",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.175923,
+        "triton_http_ms": 2.093208
+      },
+      {
+        "page": "val-receipt-011",
+        "batch_lines": 6,
+        "triton_http_ms": 4.096399,
+        "direct_ort_ms": 0.203775
+      },
+      {
+        "page": "val-invoice-000",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.178879,
+        "triton_http_ms": 2.276131
+      },
+      {
+        "page": "val-invoice-001",
+        "batch_lines": 6,
+        "triton_http_ms": 1.788791,
+        "direct_ort_ms": 0.184156
+      },
+      {
+        "page": "val-invoice-002",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.182033,
+        "triton_http_ms": 1.873858
+      },
+      {
+        "page": "val-invoice-003",
+        "batch_lines": 6,
+        "triton_http_ms": 1.892787,
+        "direct_ort_ms": 0.151958
+      },
+      {
+        "page": "val-invoice-004",
+        "batch_lines": 7,
+        "direct_ort_ms": 0.164727,
+        "triton_http_ms": 1.859017
+      },
+      {
+        "page": "val-invoice-005",
+        "batch_lines": 7,
+        "triton_http_ms": 1.912977,
+        "direct_ort_ms": 0.16668
+      },
+      {
+        "page": "val-invoice-006",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.221562,
+        "triton_http_ms": 1.964655
+      },
+      {
+        "page": "val-invoice-007",
+        "batch_lines": 7,
+        "triton_http_ms": 2.076843,
+        "direct_ort_ms": 0.16711
+      },
+      {
+        "page": "val-invoice-008",
+        "batch_lines": 8,
+        "direct_ort_ms": 0.178828,
+        "triton_http_ms": 1.884765
+      },
+      {
+        "page": "val-invoice-009",
+        "batch_lines": 8,
+        "triton_http_ms": 1.905906,
+        "direct_ort_ms": 0.191387
+      },
+      {
+        "page": "val-invoice-010",
+        "batch_lines": 6,
+        "direct_ort_ms": 0.141873,
+        "triton_http_ms": 1.941399
+      },
+      {
+        "page": "val-invoice-011",
+        "batch_lines": 6,
+        "triton_http_ms": 3.507086,
+        "direct_ort_ms": 0.154582
+      }
+    ],
+    "summary": {
+      "direct_ort_ms": {
+        "p50": 0.18335,
+        "p95": 0.2332062
+      },
+      "triton_http_ms": {
+        "p50": 2.166136,
+        "p95": 3.329494300000001
+      }
+    }
+  }
+}

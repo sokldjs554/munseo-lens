@@ -1,0 +1,221 @@
+{
+  "torch_version": "2.6.0+cpu",
+  "onnx_version": "1.17.0",
+  "onnxruntime_version": "1.21.0",
+  "python": "3.12.14",
+  "architecture": "x86_64",
+  "threads": 1,
+  "batch_size": 8,
+  "warmup": 30,
+  "repetitions": 240,
+  "quant_calibration_train_views": 384,
+  "roles": [
+    "title",
+    "field",
+    "item",
+    "total"
+  ],
+  "backends": {
+    "baseline": {
+      "lines": 331,
+      "accuracy": 0.9637462235649547,
+      "macro_f1": 0.9598108459592383,
+      "f1": {
+        "title": 0.9894736842105263,
+        "field": 0.9680851063829787,
+        "item": 0.9686411149825784,
+        "total": 0.9130434782608695
+      },
+      "confusion": [
+        [
+          47,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          91,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          139,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          42
+        ]
+      ],
+      "by_quality": {
+        "blur": 1.0,
+        "clean": 1.0,
+        "low_res": 0.9636363636363636,
+        "occlusion": 1.0,
+        "skew": 0.875,
+        "small_print": 0.9454545454545454
+      },
+      "model_bytes": 56002,
+      "p50_ms": 0.42709899997817047,
+      "p95_ms": 0.6464433999809669,
+      "batch_throughput_lines_per_second": 17564.87972563889
+    },
+    "improved": {
+      "lines": 331,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "f1": {
+        "title": 1.0,
+        "field": 1.0,
+        "item": 1.0,
+        "total": 1.0
+      },
+      "confusion": [
+        [
+          48,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          139,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          48
+        ]
+      ],
+      "by_quality": {
+        "blur": 1.0,
+        "clean": 1.0,
+        "low_res": 1.0,
+        "occlusion": 1.0,
+        "skew": 1.0,
+        "small_print": 1.0
+      },
+      "model_bytes": 56002,
+      "p50_ms": 0.4394929999875785,
+      "p95_ms": 0.7053782999804524,
+      "batch_throughput_lines_per_second": 16413.452965264678
+    },
+    "onnx": {
+      "lines": 331,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "f1": {
+        "title": 1.0,
+        "field": 1.0,
+        "item": 1.0,
+        "total": 1.0
+      },
+      "confusion": [
+        [
+          48,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          139,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          48
+        ]
+      ],
+      "by_quality": {
+        "blur": 1.0,
+        "clean": 1.0,
+        "low_res": 1.0,
+        "occlusion": 1.0,
+        "skew": 1.0,
+        "small_print": 1.0
+      },
+      "model_bytes": 54995,
+      "argmax_agreement_with_pytorch": 1.0,
+      "max_abs_logit_difference": 7.62939453125e-06,
+      "p50_ms": 0.16088049997620146,
+      "p95_ms": 0.26050410000095753,
+      "batch_throughput_lines_per_second": 44251.644536640924
+    },
+    "int8": {
+      "lines": 331,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "f1": {
+        "title": 1.0,
+        "field": 1.0,
+        "item": 1.0,
+        "total": 1.0
+      },
+      "confusion": [
+        [
+          48,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          139,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          48
+        ]
+      ],
+      "by_quality": {
+        "blur": 1.0,
+        "clean": 1.0,
+        "low_res": 1.0,
+        "occlusion": 1.0,
+        "skew": 1.0,
+        "small_print": 1.0
+      },
+      "model_bytes": 28127,
+      "argmax_agreement_with_pytorch": 1.0,
+      "max_abs_logit_difference": 0.42807769775390625,
+      "p50_ms": 0.20397550002826392,
+      "p95_ms": 0.3399920500129382,
+      "batch_throughput_lines_per_second": 34270.71166991859
+    }
+  },
+  "processor": "AMD EPYC 9V74 80-Core Processor"
+}
