@@ -1,0 +1,86 @@
+{
+  "attribution": "HumynLabs, Korean Receipts Dataset",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "modification": "Original photos cropped; all pixels outside two manually reviewed value boxes replaced with a solid color. Inference used complete originals.",
+  "examples": [
+    {
+      "id": "receipt-02",
+      "image": "receipt-02.png",
+      "source_url": "https://huggingface.co/datasets/HumynLabs/Korean_Receipts_Dataset/blob/656cef561f4b8ff22e46d6785bc2807e78af99a1/Kgen_Korean%20Receipts_1005_2.JPEG",
+      "width": 652,
+      "height": 210,
+      "source_viewport": [
+        344,
+        1241,
+        996,
+        1451
+      ],
+      "fields": {
+        "date": {
+          "box": [
+            167,
+            144,
+            325,
+            181
+          ],
+          "reference": "2025-10-05",
+          "v1": "abstained",
+          "v2": "wrong",
+          "learned": "abstained"
+        },
+        "amount": {
+          "box": [
+            526,
+            45,
+            629,
+            112
+          ],
+          "reference": 14000,
+          "v1": "abstained",
+          "v2": "exact",
+          "learned": "abstained"
+        }
+      }
+    },
+    {
+      "id": "receipt-06",
+      "image": "receipt-06.png",
+      "source_url": "https://huggingface.co/datasets/HumynLabs/Korean_Receipts_Dataset/blob/656cef561f4b8ff22e46d6785bc2807e78af99a1/Kgen_Korean%20Receipts_1005_6.JPEG",
+      "width": 661,
+      "height": 385,
+      "source_viewport": [
+        386,
+        537,
+        1047,
+        922
+      ],
+      "fields": {
+        "date": {
+          "box": [
+            174,
+            50,
+            335,
+            95
+          ],
+          "reference": "2025-10-05",
+          "v1": "abstained",
+          "v2": "exact",
+          "learned": "abstained"
+        },
+        "amount": {
+          "box": [
+            458,
+            320,
+            638,
+            357
+          ],
+          "reference": 31400,
+          "v1": "abstained",
+          "v2": "exact",
+          "learned": "abstained"
+        }
+      }
+    }
+  ]
+}

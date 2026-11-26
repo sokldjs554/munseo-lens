@@ -1,0 +1,360 @@
+{
+  "runtime": "Headless Chromium, Tesseract.js + ONNX Runtime Web FP32, local static HTTP site",
+  "browser": "156.0.8078.79",
+  "photo_frozen_sha256": "fc8f55e34b7caea91c2af53fa6daed9876aa461e1f2fe285f5043d6c18698401",
+  "vendor_manifest_sha256": "9c632ebb2301aa932c96dd13aeea7dea2d6483229df880e6c7a6ca813946ef8f",
+  "reference_sha256": "295f37938672a9bb33a86b154bac72bc7de6f3ea0e0692d315c21bf4f4d6f057",
+  "scope": "External holdout on frozen browser code; native holdout results were already available. New browser context for each image; timings include local asset loading but exclude remote source JPEG download. Browser predictions were never used to modify the frozen code.",
+  "all_images": {
+    "browser_photo": {
+      "date": {
+        "exact": 13,
+        "wrong": 1,
+        "abstained": 1,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.8666666666666667
+      },
+      "amount": {
+        "exact": 9,
+        "wrong": 1,
+        "abstained": 5,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.6
+      },
+      "both_exact": {
+        "correct": 8,
+        "denominator": 15
+      },
+      "exact_and_localized": {
+        "correct": 3,
+        "denominator": 4
+      }
+    }
+  },
+  "independent": {
+    "browser_photo": {
+      "date": {
+        "exact": 11,
+        "wrong": 1,
+        "abstained": 0,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.9166666666666666
+      },
+      "amount": {
+        "exact": 7,
+        "wrong": 1,
+        "abstained": 4,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.5833333333333334
+      },
+      "both_exact": {
+        "correct": 6,
+        "denominator": 12
+      },
+      "exact_and_localized": {
+        "correct": 3,
+        "denominator": 4
+      }
+    }
+  },
+  "timing": {
+    "file_to_ready_ms": {
+      "median_ms": 11837,
+      "min_ms": 8951,
+      "max_ms": 15898,
+      "images": 15
+    },
+    "ocr_ms": {
+      "median_ms": 10143,
+      "min_ms": 7419,
+      "max_ms": 14023,
+      "images": 15
+    },
+    "layout_with_preprocessing_ms": {
+      "median_ms": 45,
+      "min_ms": 37,
+      "max_ms": 71,
+      "images": 15
+    }
+  },
+  "rows": [
+    {
+      "filename": "Kgen_Korean Receipts_1005_14.JPEG",
+      "group": "sale-14",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 12368,
+        "ocr_ms": 10517,
+        "layout_with_preprocessing_ms": 50
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_15.JPEG",
+      "group": "sale-15",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 12188,
+        "ocr_ms": 10587,
+        "layout_with_preprocessing_ms": 54
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_16.JPEG",
+      "group": "sale-16",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 11982,
+        "ocr_ms": 10293,
+        "layout_with_preprocessing_ms": 52
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_17.JPEG",
+      "group": "sale-17",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 10331,
+        "ocr_ms": 8988,
+        "layout_with_preprocessing_ms": 40
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_18.JPEG",
+      "group": "sale-18",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 9645,
+        "ocr_ms": 8146,
+        "layout_with_preprocessing_ms": 44
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_19.JPEG",
+      "group": "sale-19",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 13842,
+        "ocr_ms": 12423,
+        "layout_with_preprocessing_ms": 45
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_2.JPEG",
+      "group": "sale-02",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact",
+          "exact_and_localized": true
+        },
+        "amount": {
+          "status": "abstained",
+          "exact_and_localized": false
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 8951,
+        "ocr_ms": 7419,
+        "layout_with_preprocessing_ms": 37
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_20.JPEG",
+      "group": "sale-20",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 10640,
+        "ocr_ms": 9248,
+        "layout_with_preprocessing_ms": 46
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_3.JPEG",
+      "group": "same-sale-03-05",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "wrong"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 9497,
+        "ocr_ms": 8083,
+        "layout_with_preprocessing_ms": 38
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_4.JPEG",
+      "group": "pilot-01",
+      "independent_representative": false,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 12174,
+        "ocr_ms": 10762,
+        "layout_with_preprocessing_ms": 42
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_5.JPEG",
+      "group": "same-sale-03-05",
+      "independent_representative": false,
+      "browser_photo": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 13284,
+        "ocr_ms": 11951,
+        "layout_with_preprocessing_ms": 45
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_6.JPEG",
+      "group": "sale-06",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact",
+          "exact_and_localized": true
+        },
+        "amount": {
+          "status": "exact",
+          "exact_and_localized": true
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 11837,
+        "ocr_ms": 10143,
+        "layout_with_preprocessing_ms": 46
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_7.JPEG",
+      "group": "sale-07",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 11470,
+        "ocr_ms": 9742,
+        "layout_with_preprocessing_ms": 51
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_8.JPEG",
+      "group": "sale-08",
+      "independent_representative": true,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "wrong"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 15898,
+        "ocr_ms": 14023,
+        "layout_with_preprocessing_ms": 71
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_9.JPEG",
+      "group": "possible-pilot-10",
+      "independent_representative": false,
+      "browser_photo": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "timing": {
+        "file_to_ready_ms": 9809,
+        "ocr_ms": 8287,
+        "layout_with_preprocessing_ms": 42
+      }
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "all_images": {
+    "v1": {
+      "date": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 15,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.0
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 15,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.0
+      },
+      "both_exact": {
+        "correct": 0,
+        "denominator": 15
+      },
+      "exact_and_localized": {
+        "correct": 0,
+        "denominator": 4
+      }
+    },
+    "v2": {
+      "date": {
+        "exact": 12,
+        "wrong": 1,
+        "abstained": 2,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.8
+      },
+      "amount": {
+        "exact": 11,
+        "wrong": 1,
+        "abstained": 3,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.7333333333333333
+      },
+      "both_exact": {
+        "correct": 9,
+        "denominator": 15
+      },
+      "exact_and_localized": {
+        "correct": 3,
+        "denominator": 4
+      }
+    },
+    "learned": {
+      "date": {
+        "exact": 4,
+        "wrong": 0,
+        "abstained": 11,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.26666666666666666
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 15,
+        "unscorable": 0,
+        "denominator": 15,
+        "accuracy": 0.0
+      },
+      "both_exact": {
+        "correct": 0,
+        "denominator": 15
+      },
+      "exact_and_localized": {
+        "correct": 0,
+        "denominator": 4
+      }
+    }
+  },
+  "independent": {
+    "v1": {
+      "date": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 12,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.0
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 12,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.0
+      },
+      "both_exact": {
+        "correct": 0,
+        "denominator": 12
+      },
+      "exact_and_localized": {
+        "correct": 0,
+        "denominator": 4
+      }
+    },
+    "v2": {
+      "date": {
+        "exact": 10,
+        "wrong": 1,
+        "abstained": 1,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.8333333333333334
+      },
+      "amount": {
+        "exact": 9,
+        "wrong": 1,
+        "abstained": 2,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.75
+      },
+      "both_exact": {
+        "correct": 7,
+        "denominator": 12
+      },
+      "exact_and_localized": {
+        "correct": 3,
+        "denominator": 4
+      }
+    },
+    "learned": {
+      "date": {
+        "exact": 4,
+        "wrong": 0,
+        "abstained": 8,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.3333333333333333
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 12,
+        "unscorable": 0,
+        "denominator": 12,
+        "accuracy": 0.0
+      },
+      "both_exact": {
+        "correct": 0,
+        "denominator": 12
+      },
+      "exact_and_localized": {
+        "correct": 0,
+        "denominator": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "filename": "Kgen_Korean Receipts_1005_14.JPEG",
+      "group": "sale-14",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_15.JPEG",
+      "group": "sale-15",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_16.JPEG",
+      "group": "sale-16",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_17.JPEG",
+      "group": "sale-17",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_18.JPEG",
+      "group": "sale-18",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_19.JPEG",
+      "group": "sale-19",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_2.JPEG",
+      "group": "sale-02",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained",
+          "exact_and_localized": false
+        },
+        "amount": {
+          "status": "abstained",
+          "exact_and_localized": false
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "wrong",
+          "exact_and_localized": false
+        },
+        "amount": {
+          "status": "exact",
+          "exact_and_localized": true
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained",
+          "exact_and_localized": false
+        },
+        "amount": {
+          "status": "abstained",
+          "exact_and_localized": false
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_20.JPEG",
+      "group": "sale-20",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_3.JPEG",
+      "group": "same-sale-03-05",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_4.JPEG",
+      "group": "pilot-01",
+      "independent_representative": false,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_5.JPEG",
+      "group": "same-sale-03-05",
+      "independent_representative": false,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_6.JPEG",
+      "group": "sale-06",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained",
+          "exact_and_localized": false
+        },
+        "amount": {
+          "status": "abstained",
+          "exact_and_localized": false
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact",
+          "exact_and_localized": true
+        },
+        "amount": {
+          "status": "exact",
+          "exact_and_localized": true
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained",
+          "exact_and_localized": false
+        },
+        "amount": {
+          "status": "abstained",
+          "exact_and_localized": false
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_7.JPEG",
+      "group": "sale-07",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_8.JPEG",
+      "group": "sale-08",
+      "independent_representative": true,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "wrong"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_9.JPEG",
+      "group": "possible-pilot-10",
+      "independent_representative": false,
+      "v1": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      },
+      "v2": {
+        "date": {
+          "status": "exact"
+        },
+        "amount": {
+          "status": "exact"
+        }
+      },
+      "learned": {
+        "date": {
+          "status": "abstained"
+        },
+        "amount": {
+          "status": "abstained"
+        }
+      }
+    }
+  ]
+}

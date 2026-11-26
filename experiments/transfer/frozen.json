@@ -1,0 +1,22 @@
+{
+  "v1_commit": "4570b13cbba35988b82e5ec2dcdb3988cef7767f",
+  "v1_pipeline_sha256": "7bb74261052e52c1d23f64c7a45f2efa27d233a90476a3f10c66958a6778e575",
+  "tessdata_sha256": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+  "files": {
+    "doclab/receipt.py": "44f7c80a8a0fde2bec0879c93326664747e534a587f0917664fadfc523fef05e",
+    "doclab/pipeline.py": "7b2193a230997cc8cf69cbbb3d67ade9dba2e552005ac610d3b5a5d0a71988ca",
+    "doclab/learned_kie.py": "98a3caa1e0ca5c5041fe3d98dad8b0bf5384bdfc6f78a747b7f718cb91b0b0a0",
+    "models/kie_ranker.onnx": "cea574b6896870f34b3089e52a655bdb1549501f0bd6e1f1d06745b15b7ffa4f",
+    "models/kie_config.json": "0bd8c014e1090fe93c9e1deb87726fce046145fba83b88f9395ad3d0dc763a10",
+    "assets/tessdata/eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "doclab/model.py": "75b43eb78d10eae7eaeed52ec5ad6b5bac4df92935dff04c3946ecaeb38e6d9b",
+    "models/layout.int8.onnx": "43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd"
+  },
+  "tesseract": "tesseract 5.5.0",
+  "versions": {
+    "onnxruntime": "1.21.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "PIL": "13.0.0"
+  }
+}

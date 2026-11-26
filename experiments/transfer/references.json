@@ -1,0 +1,107 @@
+[
+  {
+    "filename": "Kgen_Korean Receipts_1005_14.JPEG",
+    "group": "sale-14",
+    "independent_representative": true,
+    "date": "2025-10-01",
+    "total": 25500
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_15.JPEG",
+    "group": "sale-15",
+    "independent_representative": true,
+    "date": "2025-10-01",
+    "total": 10800
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_16.JPEG",
+    "group": "sale-16",
+    "independent_representative": true,
+    "date": "2025-10-01",
+    "total": 10530
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_17.JPEG",
+    "group": "sale-17",
+    "independent_representative": true,
+    "date": "2025-10-04",
+    "total": 7000
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_18.JPEG",
+    "group": "sale-18",
+    "independent_representative": true,
+    "date": "2025-10-04",
+    "total": 14500
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_19.JPEG",
+    "group": "sale-19",
+    "independent_representative": true,
+    "date": "2025-10-03",
+    "total": 7500
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_2.JPEG",
+    "group": "sale-02",
+    "independent_representative": true,
+    "date": "2025-10-05",
+    "total": 14000
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_20.JPEG",
+    "group": "sale-20",
+    "independent_representative": true,
+    "date": "2025-10-01",
+    "total": 17300
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_3.JPEG",
+    "group": "same-sale-03-05",
+    "independent_representative": true,
+    "date": "2025-09-21",
+    "total": 157600
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_4.JPEG",
+    "group": "pilot-01",
+    "independent_representative": false,
+    "date": "2025-10-03",
+    "total": 60000
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_5.JPEG",
+    "group": "same-sale-03-05",
+    "independent_representative": false,
+    "date": "2025-09-21",
+    "total": 157600
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_6.JPEG",
+    "group": "sale-06",
+    "independent_representative": true,
+    "date": "2025-10-05",
+    "total": 31400
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_7.JPEG",
+    "group": "sale-07",
+    "independent_representative": true,
+    "date": "2025-10-05",
+    "total": 13000
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_8.JPEG",
+    "group": "sale-08",
+    "independent_representative": true,
+    "date": "2025-10-05",
+    "total": 23200
+  },
+  {
+    "filename": "Kgen_Korean Receipts_1005_9.JPEG",
+    "group": "possible-pilot-10",
+    "independent_representative": false,
+    "date": "2025-10-03",
+    "total": 3120
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "dataset": "HumynLabs/Korean_Receipts_Dataset",
+  "revision": "656cef561f4b8ff22e46d6785bc2807e78af99a1",
+  "fields": {
+    "date": "Transaction date on receipt as YYYY-MM-DD (20YY for a two-digit printed year).",
+    "total": "Explicit final transaction total, amount due, or amount paid after discounts, in integer KRW. Omit cash tendered, change, subtotals and tax components."
+  },
+  "scoring": "Single visually annotated reference per field before inference. Mark unavailable for missing or illegible values; exclude only that field from its denominator. Exact canonical value match. No selection or parameter changes after inspecting predictions.",
+  "selection": "Every remaining JPEG, excluding all five files in the original pilot. Lexicographic order. No substitutions.",
+  "filenames": [
+    "Kgen_Korean Receipts_1005_14.JPEG",
+    "Kgen_Korean Receipts_1005_15.JPEG",
+    "Kgen_Korean Receipts_1005_16.JPEG",
+    "Kgen_Korean Receipts_1005_17.JPEG",
+    "Kgen_Korean Receipts_1005_18.JPEG",
+    "Kgen_Korean Receipts_1005_19.JPEG",
+    "Kgen_Korean Receipts_1005_2.JPEG",
+    "Kgen_Korean Receipts_1005_20.JPEG",
+    "Kgen_Korean Receipts_1005_3.JPEG",
+    "Kgen_Korean Receipts_1005_4.JPEG",
+    "Kgen_Korean Receipts_1005_5.JPEG",
+    "Kgen_Korean Receipts_1005_6.JPEG",
+    "Kgen_Korean Receipts_1005_7.JPEG",
+    "Kgen_Korean Receipts_1005_8.JPEG",
+    "Kgen_Korean Receipts_1005_9.JPEG"
+  ],
+  "deduplication": "Group near-duplicate views of the same transaction after visual review of date, total, line items and document layout; exclude test groups containing a pilot receipt from unique-transaction metrics. Also report every image.",
+  "baseline": "Original INT8 generic mode, 43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd",
+  "candidate": "Locked receipt transfer mode selected without access to these 15 images or labels. One comparison on this holdout.",
+  "sealed_reference_sha256": "295f37938672a9bb33a86b154bac72bc7de6f3ea0e0692d315c21bf4f4d6f057",
+  "sealed_evidence_sha256": "22ec42c8caf4475cea86b1e5169341ae4e059a100a4af698dce0677a18a03060",
+  "group_scoring": "By filename, and separately once per unique non-pilot transaction (first lexicographic member). Exclude even possible pilot transaction matches from the independent subset.",
+  "localization": "Two examples chosen before inference. Mark visible occurrences of true date and final total on original pixel coordinates. A hit requires exact extracted text and predicted evidence region covering the center of at least one marked value box."
+}
