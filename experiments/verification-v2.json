@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "date_kst": "2026-11-26",
+  "python": {
+    "pytest_passed": 29,
+    "passed_subtests": 256
+  },
+  "chromium": {
+    "version": "156.0.8078.79",
+    "stored_review": {
+      "sample_model_pairs": 208,
+      "masked_external_cases": 2,
+      "viewport_widths": [
+        360,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "interactions": [
+        "paired model values",
+        "zoom",
+        "source row",
+        "keyboard",
+        "touch",
+        "raw artifact download"
+      ]
+    },
+    "live": {
+      "tests": [
+        "two OCR modes",
+        "rotation to source pixel coordinates",
+        "large upload scaling",
+        "invalid/blank/retry",
+        "downloaded JSON",
+        "same-origin requests"
+      ],
+      "live_synthetic_images": 48,
+      "photo_development_images": 5,
+      "photo_locked_holdout_images": 15,
+      "holdout_unique_transactions": 12
+    }
+  },
+  "sha256": {
+    "data/manifest.json": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+    "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028",
+    "models/layout.int8.onnx": "43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd",
+    "models/kie_ranker.onnx": "cea574b6896870f34b3089e52a655bdb1549501f0bd6e1f1d06745b15b7ffa4f",
+    "models/kie_config.json": "0bd8c014e1090fe93c9e1deb87726fce046145fba83b88f9395ad3d0dc763a10",
+    "doclab/receipt.py": "44f7c80a8a0fde2bec0879c93326664747e534a587f0917664fadfc523fef05e",
+    "demo/forms-v2.json": "ca7a89a4d12bddcfb996bb5c5efe1e471da3883487922da89d6049ca7da66c9e",
+    "demo/showcase.json": "83268ad3fbc5d05f8a14e822e102c221640190d9c584ac176a9b370bedc4b8dd",
+    "demo/transfer/examples.json": "773c5bfb5c443ab257a6b4f18e7ad63324d23276fc65fccfc42b64b58c68e760",
+    "experiments/transfer/results.json": "751cc8826cbe40ac6b838b80e5f2b7b91ac8b0ce86c14b87148700ea8b1cc977",
+    "experiments/transfer/browser_results.json": "99a7fcc0a3a0bdb0dcbbce8c16e45d7d0f87c0bac63c2f05bc6c0d3a7426a8cc",
+    "demo/live/assets.json": "9c632ebb2301aa932c96dd13aeea7dea2d6483229df880e6c7a6ca813946ef8f"
+  }
+}

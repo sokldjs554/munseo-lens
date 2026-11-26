@@ -1,56 +1,58 @@
-# 문서렌즈 · Munseo Lens
+# 문서렌즈 · Munseo Lens v2
 
-한국어 영수증·청구서의 **원본 행 → 인식한 글자와 좌표 → 행 역할 → 발행처·발행일·합계**를 따라가며 오류를 검수하는 문서 이해 실험이다. 학습한 컴포넌트는 행 역할 분류기다. OCR은 Tesseract의 한국어 가중치를 재사용했고, 핵심 정보 추출은 근거 행을 반환하는 규칙으로 구현했다.
+한국어 문서 한 장에서 **어떤 값이 추출됐고 원문의 어느 줄이 그 근거인지** 확인하는 문서 이해 프로젝트다. 인쇄 양식에는 OCR·학습형 행 분류·필드 선택을 연결하고, 휴대전화 영수증에는 여러 OCR 판독에서 거래일과 최종 결제액을 고르는 경로를 제공한다.
 
-[공개 검수 데모](https://munseo-lens-lab.ykh13571.chatgpt.site/) · [실험 보고서 및 공고 대조표](REPORT.md) · [원본 판정](experiments/predictions.json) · [데이터 및 라이선스](docs/rights.md)
+[내 이미지로 실행](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [검수실](https://munseo-lens-lab.ykh13571.chatgpt.site/) · [공고 요건 대조표와 실험 보고서](REPORT.md)
 
-합성 최종 평가 48장에서 학습 데이터 보강 후 레이아웃 F1은 **0.673 → 0.952**, 필드 완전일치는 **96/144 → 103/144**였다. 필드 추출 규칙을 고정해 비교하면 레이아웃 개선만으로 맞힌 필드 수는 늘지 않았다. 외부 영수증 사진 5장의 INT8 평가에서는 날짜와 금액을 각각 **0/5** 추출했다. [교차 실험](experiments/ablation.json) · [외부 평가](docs/external.md)
+| 보고 싶은 것 | 재현 자료 |
+|---|---|
+| 처음 보는 한국어 영수증에서 실제로 읽은 값 | [거래 중복을 점검한 사진 평가](docs/transfer.md), [각 사진의 결과](experiments/transfer/results.json) |
+| 어떤 데이터를 학습했고 무엇이 달라졌는지 | [한국어 문서 252장 데이터 카드](docs/data.md), [행 역할 CNN·비교 ViT](docs/model.md), [학습형 KIE](docs/learned-kie.md) |
+| 양자화·서빙의 크기, 정확도와 시간 | [ONNX와 Triton](docs/model.md), [HTTP 벤치마크](experiments/http_benchmark.json) |
+| UI에 표시된 결과의 출처 | [브라우저 실추론 검증](docs/browser.md), [합성 예제 원본](docs/showcase.md), [제품·검수 도구 조사](docs/design.md) |
+| 참고한 기존 구현·법적 이용 범위 | [기존 저장소 6개와 공고](docs/prior-work.md), [자산별 출처·이용 조건](docs/rights.md) |
 
-## 이미지 한 장 실행
+## 실행
 
-검증 환경은 Linux x86-64, Python 3.12, Tesseract 5.5.0 CPU다. Tesseract 5 실행 파일을 PATH에 둔다. Debian 계열의 패키지 이름은 `tesseract-ocr`이며 데이터 재생성에는 `fonts-noto-cjk`도 필요하다. 학습한 가중치, 한국어 언어 파일 및 샘플 이미지를 릴리스에 포함했다.
+Python 3.12, Tesseract 5 실행 파일이 필요하다. CPython 3.12.14, Tesseract 5.5.0, Linux x86-64 CPU에서 검증했다. 한국어·영어 OCR 언어 파일과 학습된 ONNX 모델을 포함한다. 합성 데이터를 다시 렌더링할 때는 Noto Sans CJK KR Regular가 필요하다.
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
 python -m pip install -r requirements-dev.txt
-python -m doclab.pipeline data/images/test-receipt-004.png --variant onnx --output result.json
+python -m doclab.forms demo/showcase/studio-statement.png --output form.json
+python -m doclab.pipeline demo/live/receipt-photo-example.jpg --variant receipt --output photo.json
+python -m pytest -q
 ```
 
-`result.json`에는 페이지마다 OCR 글자·픽셀 좌표·인식 신뢰도, 모델이 붙인 행 역할, 세 필드의 값·근거 행 번호·경고가 들어 있다. 같은 명령에 PDF를 주면 각 페이지를 150 DPI로 렌더링한다. [CLI·HTTP 사용법과 스키마](docs/runtime.md)
+두 CLI 모두 PDF를 주면 페이지별로 읽는다. `doclab.forms`는 빈 필드를 신경망으로 보완하고, `--variant receipt`는 종이 영역 및 방향 추정, 한·영 OCR, 거래 의미와 여러 판독의 일치 여부를 사용한다. JSON에는 원본 좌표·행 역할·값·근거 인덱스·경고가 들어 있다. 로컬 HTTP는 `python -m doclab.service`로 시작하고 `POST /predict?variant=receipt`에 PNG/JPEG/WebP 바이트를 보낸다. [입출력 형식](docs/runtime.md) · [사진 판독 방식](docs/receipt.md)
 
-## 재현 순서
-
-저장된 결과를 검토하려면 공개 데모 또는 이 저장소의 `demo/`를 정적 HTTP로 열면 된다. 다음 명령은 저장소 루트에서 실행하며, 학습·평가 스크립트는 해당 모델과 실험 파일을 다시 쓴다.
+## 재현
 
 ```bash
-python -m pytest -q
-python -m doclab.data
 python train.py
 python -m experiments.model_vit
 python evaluate.py
-python ablate.py
+python train_learned_kie.py --ocr-cache /tmp/munseo-kie-ocr.json
+python experiments/forms/select.py
+python experiments/forms/evaluate.py
+python experiments/paired/run.py
 python benchmark_service.py
-python experiments/external/check.py
+python experiments/transfer/check.py
 ```
 
-외부 평가는 배포 시 고정한 INT8 파일의 SHA-256을 검증한다. 다른 도구체인에서 재학습해 파일 해시가 달라졌다면 배포 원본 모델로 해당 평가를 재현한다. Triton은 전용 환경에서 실행한다. [모델·서빙 재현 방법](docs/model.md)
+학습·평가 명령은 해당 모델과 결과 파일을 갱신한다. 외부 재현 스크립트는 공개 릴리스에서 고정한 모델과 자료의 해시를 검증하므로, 도구 버전이 다른 환경에서는 배포 모델을 보존한 별도 체크아웃에서 실행한다. 최초 학습 재현에는 `data/manifest.json` 및 252장 PNG가 이미 준비되어 있다. Triton의 별도 실행 환경과 가중치 보정 설정은 모델 문서에 있다.
+
+## 로컬 웹 데모
 
 ```bash
-python -m playwright install chromium
-python tests/browser_review.py --artifact demo
+python scripts/prepare_browser.py
 python -m http.server 8080 --directory demo
 ```
 
-`--artifact` 검사는 실제 Chromium에서 디렉터리 파일을 요청에 응답시키며, 공개 URL을 인수로 주면 해당 배포도 검사한다. 로컬 HTTP 추론은 `python -m doclab.service`로 시작한다. 공개 데모에서는 48장에 대해 저장해 둔 결과를 전환한다.
+`http://localhost:8080/`에서 문서별 저장 결과를 검수하고 `/live/`에서 직접 이미지를 처리한다. 브라우저용 엔진은 버전과 해시를 고정해 같은 출처에서 제공한다. 방문자가 고른 이미지와 OCR 텍스트는 기기 안에서만 처리한다. 두 브라우저 모드는 네이티브 Python과 별도 구현이며 각각의 측정값을 사용한다.
 
-## 리뷰 순서
+공개 릴리스 전체를 재생성하려면 깨끗한 태그 체크아웃에서 브라우저 의존성을 준비하고 `python scripts/build_release.py /tmp/munseo-release --tag v2.0.0`을 실행한다. 이 명령은 실험 근거 페이지, 데모, 전체 소스 ZIP과 Git 번들을 만든다. 커밋 이력이 필요한 경우 공개 사이트에서 내려받은 `munseo-lens.bundle`을 `git clone munseo-lens.bundle munseo-lens`로 연다.
 
-1. [데이터 카드](docs/data.md)와 [분할·라벨 검사](tests/test_data.py)에서 누수와 정답 생성 조건을 확인한다.
-2. [PyTorch 학습기](train.py), [CNN 구조](doclab/torch_layout.py), [ViT 실험](experiments/model_vit.py)에서 두 모델의 입력과 선택 기준을 대조한다.
-3. [파이프라인](doclab/pipeline.py), [평가 구현](doclab/metrics.py), [품질별 결과](experiments/metrics.json)에서 검출 실패와 분류 오류가 점수에 포함되는 방식을 확인한다.
-4. [오류 목록](experiments/failures.json)에서 문서 ID를 고른 뒤 데모에서 같은 원본과 추출값을 검토한다.
-5. [기존 저장소 조사](docs/prior-work.md), [화면 레퍼런스](docs/design.md), [외부 검증](docs/external.md)에서 참고 범위와 실험의 한계를 확인한다.
-
-**기여 기록**. 사용자는 지원 직무, 기존 저장소, 조사 및 검증 요구사항을 제시했다. 이번 릴리스의 코드 작성, 합성 데이터 구축, 공개 사진 전사, 학습, 평가, 테스트 및 배포는 Codex가 수행했다.
+**기여 범위.** 사용자는 지원 직무와 문제 정의, 선행 저장소, 평가·디자인 요구 및 재작업을 요청했다. 이 릴리스의 구현·데이터 주석·학습·검증·배포는 Codex가 수행했다.

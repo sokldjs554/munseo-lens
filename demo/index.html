@@ -1,89 +1,191 @@
 <!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#152547">
-  <meta name="description" content="문서 원본에서 OCR 인식 영역과 필드의 근거를 찾고, 모델별 평가 결과를 비교하는 문서 검수실">
-  <title>문서 검수실 · 문서렌즈</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%23ff744e'/%3E%3Cpath d='M9 19V10h9m12 0h9v9m0 10v9h-9m-12 0H9v-9M16 24h16' fill='none' stroke='%23152547' stroke-width='4'/%3E%3C/svg%3E">
-  <script src="review.js" defer></script>
-</head>
-<body>
-  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5M7 12h10"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5"/></symbol>
-    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 10v10"/></symbol>
-    <symbol id="i-text" viewBox="0 0 24 24"><path d="m3 18 5-13 5 13m-8-4h6m4-4h6m-6 4h5m-5 4h6"/></symbol>
-    <symbol id="i-fields" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h3m3 0h4M7 15h3m3 0h4"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zm0 5 9 5 9-5m-18 5 9 5 9-5"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-11v1"/></symbol>
-  </svg>
-  <a class="skip" href="#review">검수 화면으로 건너뛰기</a>
-  <header>
-    <div class="mast">
-      <a href="#top" class="brand" aria-label="문서렌즈 홈">
-        <span class="mark"><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg></span>
-        <span>문서렌즈</span><span class="brand-en" lang="en">Munseo Lens</span>
-      </a>
-      <a class="data-link" href="results.json" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>결과 JSON</a>
-    </div>
-  </header>
-  <main id="top">
-    <section class="intro" aria-labelledby="title">
-      <div>
-        <div class="source"><span class="status-square"></span><span id="source">저장된 추론 결과</span></div>
-        <h1 id="title">문서 검수실<span>.</span></h1>
-        <p>같은 문서에서 모델별 인식 결과를 비교하고, 추출된 필드의 근거를 확인하세요.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta
+      name="description"
+      content="영수증과 청구서의 모델별 추출값을 원본 이미지와 대조하는 한국어 문서 AI 검수 워크스페이스"
+    />
+    <title>문서 검수실 · 문서렌즈</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%233139be'/%3E%3Cg stroke='white' stroke-width='2.5' fill='none'%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7'/%3E%3Ccircle cx='20' cy='20' r='6'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <script src="review.js" defer></script>
+  </head>
+  <body id="top">
+    <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-lens" viewBox="0 0 24 24">
+        <path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5" />
+        <circle cx="12" cy="12" r="4.2" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M4 14v6h16v-6M12 16V4m-5 5 5-5 5 5" />
+      </symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24">
+        <path d="m16 16 5 5" />
+        <circle cx="10.5" cy="10.5" r="6.5" />
+      </symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24">
+        <path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5" />
+        <rect x="8" y="8" width="8" height="8" rx="1" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5" />
+      </symbol>
+      <symbol id="i-stacks" viewBox="0 0 24 24">
+        <path d="M3 7 12 3l9 4-9 4zm0 5 9 4 9-4m-18 5 9 4 9-4" />
+      </symbol>
+      <symbol id="i-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="7" />
+        <circle cx="12" cy="12" r="2" />
+        <path d="M12 2v4m0 12v4M2 12h4m12 0h4" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" /></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-7" /></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24">
+        <path d="m10 14 4-4m-5 0 3-3a4 4 0 0 1 6 6l-3 3m0-2-3 3a4 4 0 0 1-6-6l3-3" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#review">문서 검수로 건너뛰기</a>
+    <header>
+      <div class="mast wrap">
+        <a class="brand" href="#top"
+          ><span class="mark"
+            ><svg class="icon"><use href="#i-lens" /></svg></span
+          ><span>문서렌즈</span><span class="brand-en" lang="en">Munseo Lens</span></a
+        >
+        <nav class="mast-nav" aria-label="주 메뉴">
+          <a href="#review" aria-current="page">검수실</a><a href="#benchmark">평가 지표</a
+          ><a href="report.html">실험 보고서</a>
+        </nav>
+        <a class="live-link" href="live/"
+          ><svg class="icon"><use href="#i-upload" /></svg>내 문서 분석</a
+        >
       </div>
-      <div class="sample-control">
-        <label for="document-select">검수할 샘플</label>
-        <div class="sample-select"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><select id="document-select" disabled><option>샘플 불러오는 중…</option></select></div>
-      </div>
-    </section>
-    <div class="load-state" role="status" id="loading">평가 결과를 불러오고 있습니다.</div>
-    <div id="app" hidden>
-      <section class="metrics-section" aria-label="선택 모델의 전체 테스트셋 평가 지표">
-        <div class="metrics-head"><h2>테스트셋 평가</h2><span id="metrics-model"></span><span id="sample-count" class="sample-count"></span></div>
-        <div id="metrics" class="metrics"></div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <h1>문서 검수실<span>.</span></h1>
+          <p>문서 위에서 근거를 찾고, 두 모델이 읽은 값을 비교하세요.</p>
+        </div>
+        <div class="source-chip"><i></i>저장된 추론 결과</div>
       </section>
-      <div class="review-toolbar" id="review">
-        <h2>문서 검수</h2>
-        <div class="model-control"><span id="model-label">추론 모델</span><div id="models" class="model-group" role="group" aria-labelledby="model-label"></div></div>
-      </div>
-      <section class="review-grid" aria-label="문서 원본과 추출 결과">
-        <section class="panel original">
-          <div class="panel-title">
-            <h3><svg class="icon" aria-hidden="true"><use href="#i-scan"/></svg>원본 문서</h3>
-            <label class="toggle"><input id="boxes-toggle" type="checkbox" checked><span class="track" aria-hidden="true"></span>영역 표시</label>
-          </div>
-          <div class="scan-bed">
-            <div class="scan-meta"><span id="file-name"></span><span id="page-size"></span></div>
-            <div class="paper" id="paper">
-              <img id="document-image" alt="선택한 검수 문서 원본">
-              <div id="boxes" aria-label="인식 영역"></div>
+      <p id="loading" role="status">검수 문서를 불러오고 있습니다.</p>
+      <div id="app" hidden>
+        <section id="review" class="workbench" aria-label="문서 검수 워크스페이스">
+          <section class="collection">
+            <div class="section-heading">
+              <h2>문서 컬렉션</h2>
+              <span id="collection-count" class="counter"></span>
+            </div>
+            <label class="sr" for="collection-select">문서 모음</label>
+            <select id="collection-select"></select>
+            <div id="quick-cases" class="quick-cases"></div>
+            <div class="all-samples">
+              <label for="document-select">전체 샘플 찾기</label
+              ><select id="document-select"></select>
+            </div>
+          </section>
+          <section class="canvas-panel" aria-labelledby="canvas-title">
+            <div class="canvas-head">
+              <div>
+                <div class="canvas-label">
+                  <svg class="icon"><use href="#i-file" /></svg><span id="doc-family"></span
+                  ><span class="sep">/</span><span id="doc-quality"></span>
+                </div>
+                <h2 id="canvas-title"></h2>
+              </div>
+              <label class="toggle"
+                ><input id="boxes-toggle" type="checkbox" checked /><span aria-hidden="true"></span
+                >영역</label
+              >
+            </div>
+            <div
+              id="stage"
+              class="stage"
+              tabindex="0"
+              aria-label="원본 문서. 확대하면 스크롤로 이동할 수 있습니다."
+            >
+              <div id="stage-inner" class="stage-inner">
+                <div id="paper" class="paper">
+                  <img id="document-image" alt="" />
+                  <div id="boxes" aria-label="문서 영역"></div>
+                </div>
+              </div>
+            </div>
+            <div class="canvas-foot">
+              <div class="zoom" role="group" aria-label="원본 확대와 축소">
+                <button type="button" id="zoom-out" aria-label="축소">−</button
+                ><output id="zoom-level">100%</output
+                ><button type="button" id="zoom-in" aria-label="확대">+</button><b></b
+                ><button id="zoom-fit" type="button" title="화면 맞춤" aria-label="화면 맞춤">
+                  <svg class="icon"><use href="#i-frame" /></svg>
+                </button>
+              </div>
+              <span id="page-size"></span>
+            </div>
+          </section>
+          <section class="inspection" aria-labelledby="inspection-title">
+            <div class="inspection-head">
+              <div class="section-heading">
+                <h2 id="inspection-title">추출 결과 검수</h2>
+                <svg class="icon"><use href="#i-lens" /></svg>
+              </div>
+              <div
+                id="models"
+                class="model-group"
+                role="group"
+                aria-label="원본에 표시할 근거 모델"
+              ></div>
+            </div>
+            <div id="views" class="views" role="group" aria-label="검수 항목"></div>
+            <div class="inspector-body" id="inspection-content"></div>
+            <div id="selection" class="selection" aria-live="polite"></div>
+          </section>
+        </section>
+        <div class="source-note" id="source-note"></div>
+        <section class="benchmark" id="benchmark" aria-labelledby="bench-heading">
+          <div class="bench-title">
+            <svg class="icon"><use href="#i-chart" /></svg>
+            <div>
+              <h2 id="bench-heading">테스트셋 평가</h2>
+              <span id="metric-source"></span>
             </div>
           </div>
-          <div class="legend"><span><i></i>인식 영역</span><span><i class="picked"></i>선택 영역</span><span id="quality"></span></div>
+          <div id="metrics" class="metrics"></div>
         </section>
-        <section class="panel inspection">
-          <div class="panel-title"><h3><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>추출 결과</h3><span class="model-tag" id="current-model"></span></div>
-          <div id="views" class="views" role="group" aria-label="검수 내용"></div>
-          <div class="inspector-body"><div id="inspection-content"></div></div>
-          <div class="selection" id="selection" aria-live="polite"></div>
-        </section>
-      </section>
-      <details class="method" id="method">
-        <summary><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>지표와 검수 방법</summary>
-        <p>위 지표는 선택한 모델로 테스트셋 전체를 평가한 값입니다. 문자 오류율(CER)은 글자를 고치거나 더하거나 지워야 하는 횟수를 기준 글자 수로 나눈 값으로, 낮을수록 좋습니다. 레이아웃 F1은 역할이 같고 IoU가 0.5 이상인 영역을 일대일로 짝지어 정밀도와 재현율을 종합하며, 필드 일치율(KIE EM)은 정답과 일치한 필드의 비율입니다. 두 값은 높을수록 좋습니다.</p>
-        <p>샘플을 고른 뒤 모델을 전환하면 같은 원본을 기준으로 비교할 수 있습니다. 필드 또는 텍스트 행을 선택하면 연결된 원본 영역이 강조됩니다. 공개 샘플 화면은 저장해 둔 추론 출력을 불러옵니다.</p>
-      </details>
-    </div>
-  </main>
-  <footer><span>문서렌즈 <span lang="en">Munseo Lens</span></span><nav aria-label="프로젝트 자료" id="proof-links"></nav></footer>
-</body>
+        <details class="method">
+          <summary>지표 산출 방식과 검수 자료</summary>
+          <p id="synthetic-method">
+            문자 오류율(CER)은 공백을 제외한 글자의 삽입·삭제·교체 횟수를 정답 글자 수로 나눈
+            값입니다. 레이아웃 F1은 같은 역할에서 IoU가 0.5 이상인 검출 영역을 정답과 일대일로
+            짝지어 구합니다. 필드 일치율(KIE EM)은 발행처·발행일·총액이 각각 정답과 정확히 일치한
+            비율입니다.
+          </p>
+          <p id="photo-method" hidden>
+            실물 전이 평가는 개발에 사용하지 않은 독립 영수증에서 측정했습니다. 발행일과 총액은 각각
+            정답과 정확히 일치한 문서 수이며, 두 필드 일치는 같은 문서의 발행일과 총액을 모두 맞힌
+            경우입니다. 추출을 보류한 문서도 분모에 포함됩니다.
+          </p>
+          <div class="materials">
+            <a id="raw-metrics" href="results.json" download>평가 결과 JSON</a
+            ><a href="report.html">실험 보고서</a><a href="munseo-lens.zip" download>소스 ZIP</a>
+          </div>
+        </details>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span class="foot-brand">문서렌즈 <span lang="en">Munseo Lens</span></span
+      ><a href="live/">내 문서 분석</a><a href="report.html">실험 보고서</a
+      ><a href="munseo-lens.zip" download>소스 ZIP</a>
+    </footer>
+  </body>
 </html>
