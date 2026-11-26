@@ -1,0 +1,100 @@
+{
+  "scope": "Five previously known development photos. Only statuses and timing are retained. No independent holdout.",
+  "browser": "156.0.8078.79",
+  "reference_sha256": "424a3cbdcc018c5b81b09e6b127f146e404a4b516984ae64790f458e0d64557d",
+  "frozen_sha256": "fc8f55e34b7caea91c2af53fa6daed9876aa461e1f2fe285f5043d6c18698401",
+  "n": 5,
+  "rows": [
+    {
+      "source_id": "1",
+      "form": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 3510
+      },
+      "photo": {
+        "date": "exact",
+        "amount": "exact",
+        "ocr_ms": 8459
+      }
+    },
+    {
+      "source_id": "10",
+      "form": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 2390
+      },
+      "photo": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 8351
+      }
+    },
+    {
+      "source_id": "11",
+      "form": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 4341
+      },
+      "photo": {
+        "date": "exact",
+        "amount": "exact",
+        "ocr_ms": 11743
+      }
+    },
+    {
+      "source_id": "12",
+      "form": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 1920
+      },
+      "photo": {
+        "date": "exact",
+        "amount": "abstained",
+        "ocr_ms": 7592
+      }
+    },
+    {
+      "source_id": "13",
+      "form": {
+        "date": "abstained",
+        "amount": "abstained",
+        "ocr_ms": 2375
+      },
+      "photo": {
+        "date": "exact",
+        "amount": "exact",
+        "ocr_ms": 11501
+      }
+    }
+  ],
+  "summary": {
+    "form": {
+      "date": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5
+      },
+      "amount": {
+        "exact": 0,
+        "wrong": 0,
+        "abstained": 5
+      }
+    },
+    "photo": {
+      "date": {
+        "exact": 4,
+        "wrong": 0,
+        "abstained": 1
+      },
+      "amount": {
+        "exact": 3,
+        "wrong": 0,
+        "abstained": 2
+      }
+    }
+  }
+}

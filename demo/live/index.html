@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f3ea">
+<title>내 문서 분석 · 문서렌즈</title>
+<link rel="stylesheet" href="./live.css"><script type="module" src="./app.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%233139be'/%3E%3Cg stroke='white' stroke-width='2.5' fill='none'%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7'/%3E%3Ccircle cx='20' cy='20' r='6'/%3E%3C/g%3E%3C/svg%3E"></head>
+<body>
+<header><nav><a class="brand" href="../"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="4.2"/></svg></span>문서렌즈</a><a class="back" href="../">← 저장된 평가 보기</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow"><i></i> 브라우저 실시간 추론</p><h1>내 문서 분석</h1><p>한국어 영수증이나 거래 문서 한 장에서 발행처·날짜·합계를 읽고,<br class="desktop"> 인식한 값을 원본의 줄과 대조하세요.</p></section>
+<div class="workspace">
+<section class="paper input"><div class="sectionhead"><h2>분석할 이미지</h2><span>PNG · JPEG</span></div>
+<fieldset id="mode"><legend>분석 방식</legend><label><input type="radio" name="mode" value="form" checked> 영수증·청구서 서식</label><label><input type="radio" name="mode" value="photo"> 영수증 사진 <small>브라우저</small></label></fieldset><p id="modehint">한글 필드명이 적힌 반듯한 문서를 한 번 읽습니다.</p><div id="drop"><div class="upload-icon" aria-hidden="true">↑</div><strong>문서 사진을 여기에 놓으세요</strong>
+<p id="limit">최대 8 MB · 600만 화소</p><div class="actions"><label for="file" class="choose">파일 선택<input type="file" id="file" accept="image/jpeg,image/png"></label><button id="example">예제로 실행</button></div></div>
+<div class="privacy"><span aria-hidden="true">●</span><div><b>이미지는 기기 안에서 처리합니다</b><br><span id="sizeinfo">처음 실행하면 분석 엔진과 모델 약 8.3 MB를 받습니다.</span></div></div>
+<div id="preview" hidden><div class="sectionhead"><h3>원본과 인식 위치</h3><span id="dimensions"></span></div><p class="filename" id="filename"></p><div id="figure"><canvas id="canvas" aria-label="선택한 문서 이미지"></canvas><div id="boxes"></div></div></div></section>
+<section class="paper result" aria-labelledby="resultheading"><div class="sectionhead"><h2 id="resultheading">추출 결과</h2><span id="badge">입력 대기</span></div>
+<div id="status" role="status" aria-live="polite">파일을 선택하면 분석을 시작합니다.</div><progress hidden id="progress" max="100" value="0" aria-label="분석 진행률"></progress>
+<div id="values"></div><div id="warnings" hidden></div>
+<details id="detail" hidden><summary>인식한 줄 <span id="count"></span></summary><ol id="lines"></ol></details>
+<div class="resultfoot" hidden id="resultfoot"><button id="save">결과 JSON 받기 ↓</button><button id="clear">문서 지우기</button></div>
+</section></div>
+<p class="notes">한국어 인쇄 문서 한 페이지를 대상으로 합니다. 반사광, 가려진 글자, 복잡한 결제 내역 및 손글씨는 원본과 대조해 확인하세요.</p>
+</main><footer><span>문서렌즈 · 내 문서 분석</span><a href="about.html">모델·측정 범위 및 라이선스 ↗</a></footer>
+</body></html>

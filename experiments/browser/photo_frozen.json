@@ -1,0 +1,18 @@
+{
+  "stage": "Browser implementation frozen after synthetic tests, before browser pilot execution. The native photo algorithm already used the five development examples. No independent browser holdout evaluated.",
+  "allowed_ids": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "sha256": {
+    "demo/live/photo.js": "18224d964d2337052cd755da607ff4a6735c59f717e4b32a32c7c335ac23111e",
+    "demo/live/app.js": "3076e8f9719e3f2b93c64692f825e3e007c04e3bf56124d02f550fa1a9e721bb",
+    "demo/live/pipeline.js": "28ec1e23816456f4c1df77303560658d1d1ca9cbc68168dd2ab089265dace5bd",
+    "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028",
+    "assets/tessdata/kor.traineddata": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "assets/tessdata/eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "eng.traineddata.gz": {
+    "bytes": 1967599,
+    "sha256": "f1c22599ed6fd3eb821d87fdb43e09f98b61179a4abe38c43cfca2cdcb9f5ec2"
+  },
+  "kor.traineddata.gz": {
+    "bytes": 1106990,
+    "sha256": "117aa1421ffbc2cc32a5dce717f705b03ab78e6025a955cb4e291eb428e3ea7b"
+  },
+  "layout.onnx": {
+    "bytes": 54995,
+    "sha256": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028"
+  },
+  "ort-wasm-simd.wasm.gz": {
+    "bytes": 2873487,
+    "sha256": "9a59b82662c25e98668ea15b5ba9f66aa27750e29b90f84e3e6b1e9238565536"
+  },
+  "ort.wasm.min.js": {
+    "bytes": 145070,
+    "sha256": "654435ead2d823e56d5893ec53be49f6ddb7e827096561aae63501071470cf23"
+  },
+  "tesseract-core-simd-lstm.wasm.js": {
+    "bytes": 3954569,
+    "sha256": "9d7c43fb206dc9f48475228b46bf35f888fa9e6259da2e67d5a75c77049f2dc7"
+  },
+  "tesseract.min.js": {
+    "bytes": 62961,
+    "sha256": "10fff78484067759c43028a02a72d76d0b90eb17302bb23b58a9ec5410bc928b"
+  },
+  "tesseract.min.js.LICENSE.txt": {
+    "bytes": 149,
+    "sha256": "cdf963ced7d25a0f98901a547647b4d6e2dbe0197fd78c87a059a87b0e542fe2"
+  },
+  "worker.min.js": {
+    "bytes": 111162,
+    "sha256": "38645599043239c0eb6db08a6504a92dcdc292200535f3e9339cd77c4443b842"
+  },
+  "worker.min.js.LICENSE.txt": {
+    "bytes": 466,
+    "sha256": "45f54171aeaa1d10c0c1a66f374b7bba1f02472b1487fbe892eec04f840002ac"
+  }
+}

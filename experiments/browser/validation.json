@@ -1,0 +1,793 @@
+{
+  "browser": "156.0.8078.79",
+  "n": 48,
+  "scope": "Synthetic Korean receipts and invoices from the frozen 48-page v1 test split. Compared with saved native improved (PyTorch FP32) results; the browser uses FP32 ONNX. Agreement counts exact matches including abstentions. Field accuracy uses synthetic gold.",
+  "document_exact_agreement": {
+    "fields": 39,
+    "texts": 27,
+    "boxes": 45,
+    "roles": 46,
+    "evidence": 39,
+    "warnings": 34
+  },
+  "field_agreement": {
+    "issuer": 46,
+    "date": 44,
+    "amount": 44
+  },
+  "field_correct": {
+    "issuer": 30,
+    "date": 43,
+    "amount": 34
+  },
+  "documents": [
+    {
+      "id": "test-receipt-000",
+      "fields": {
+        "issuer": null,
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-001",
+      "fields": {
+        "issuer": null,
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-002",
+      "fields": {
+        "issuer": "다솜상사",
+        "date": null,
+        "amount": "32200"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-003",
+      "fields": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-004",
+      "fields": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": "1500"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-005",
+      "fields": {
+        "issuer": null,
+        "date": "2025-07-26",
+        "amount": "192100"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-006",
+      "fields": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-007",
+      "fields": {
+        "issuer": "누리문방        0",
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": false,
+        "warnings": true,
+        "texts": false,
+        "boxes": false,
+        "roles": false
+      }
+    },
+    {
+      "id": "test-receipt-008",
+      "fields": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-009",
+      "fields": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-010",
+      "fields": {
+        "issuer": "구름상점",
+        "date": null,
+        "amount": "245300"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-011",
+      "fields": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": "205400"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-012",
+      "fields": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-013",
+      "fields": {
+        "issuer": "조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": true,
+        "boxes": false,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-014",
+      "fields": {
+        "issuer": "여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-015",
+      "fields": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-016",
+      "fields": {
+        "issuer": "모래문방",
+        "date": null,
+        "amount": "319200"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-017",
+      "fields": {
+        "issuer": null,
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-018",
+      "fields": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-019",
+      "fields": {
+        "issuer": "구름공방   = -으",
+        "date": "2025-11-16",
+        "amount": "224500"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": false,
+        "roles": false
+      }
+    },
+    {
+      "id": "test-receipt-020",
+      "fields": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-021",
+      "fields": {
+        "issuer": "다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-022",
+      "fields": {
+        "issuer": "초롱들",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-receipt-023",
+      "fields": {
+        "issuer": "여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-000",
+      "fields": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-001",
+      "fields": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-002",
+      "fields": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-003",
+      "fields": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-004",
+      "fields": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-005",
+      "fields": {
+        "issuer": "새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-006",
+      "fields": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-007",
+      "fields": {
+        "issuer": null,
+        "date": "2025-01-17",
+        "amount": "931000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-008",
+      "fields": {
+        "issuer": "달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-009",
+      "fields": {
+        "issuer": "마루서점",
+        "date": null,
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-010",
+      "fields": {
+        "issuer": "” 울문방",
+        "date": "2025-08-11",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-011",
+      "fields": {
+        "issuer": null,
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-012",
+      "fields": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": "1058500"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-013",
+      "fields": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-014",
+      "fields": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-015",
+      "fields": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-016",
+      "fields": {
+        "issuer": null,
+        "date": "2025-10-11",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-017",
+      "fields": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-018",
+      "fields": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-019",
+      "fields": {
+        "issuer": null,
+        "date": "2024-01-11",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-020",
+      "fields": {
+        "issuer": "바람상회",
+        "date": "2023-09-02",
+        "amount": "652500"
+      },
+      "native_agreement": {
+        "fields": false,
+        "evidence": false,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-021",
+      "fields": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-022",
+      "fields": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": true,
+        "texts": true,
+        "boxes": true,
+        "roles": true
+      }
+    },
+    {
+      "id": "test-invoice-023",
+      "fields": {
+        "issuer": "구듭상사",
+        "date": "2023-03-15",
+        "amount": null
+      },
+      "native_agreement": {
+        "fields": true,
+        "evidence": true,
+        "warnings": false,
+        "texts": false,
+        "boxes": true,
+        "roles": true
+      }
+    }
+  ]
+}

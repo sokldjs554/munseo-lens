@@ -1,0 +1,1875 @@
+{
+  "documents": [
+    {
+      "id": "studio-statement",
+      "title": "온결제작소 납품 청구서",
+      "family": "invoice",
+      "quality": "clean",
+      "note": "두께가 다른 가로선, 금액 열과 품목 열, 부가 정보를 갖춘 납품 양식.",
+      "source": "추가 검수 샘플, 평가 48장 제외",
+      "template": "studio-statement",
+      "image": "showcase/studio-statement.png",
+      "width": 780,
+      "height": 948,
+      "fields": {
+        "issuer": "온결제작소",
+        "date": "2025-08-19",
+        "amount": "349800"
+      },
+      "sha256": "eb3bff418e8b2bc91b9dcb27d3ca4fd13e8410c6b3e663e5980582ea1326e666",
+      "runs": {
+        "baseline": {
+          "width": 780,
+          "height": 948,
+          "variant": "baseline",
+          "regions": [
+            {
+              "box": [
+                47,
+                35,
+                731,
+                64
+              ],
+              "text": "2, 01660 005                               400. 25-0819",
+              "confidence": 0.4892,
+              "role": "field"
+            },
+            {
+              "box": [
+                53,
+                126,
+                355,
+                186
+              ],
+              "text": "나프 처 구 서",
+              "confidence": 0.4571,
+              "role": "field"
+            },
+            {
+              "box": [
+                63,
+                154,
+                236,
+                186
+              ],
+              "text": "2 ㅇ",
+              "confidence": 0.3206,
+              "role": "field"
+            },
+            {
+              "box": [
+                52,
+                207,
+                169,
+                220
+              ],
+              "text": "50007 1001",
+              "confidence": 0.097,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                291,
+                270,
+                319
+              ],
+              "text": "발행처 온결제작소",
+              "confidence": 0.9329,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                346,
+                730,
+                371
+              ],
+              "text": "발행일 2025-08-19                               정산 구분 월별 납품",
+              "confidence": 0.9221,
+              "role": "item"
+            },
+            {
+              "box": [
+                56,
+                428,
+                723,
+                448
+              ],
+              "text": "품목                                수량         단가            금액",
+              "confidence": 0.8322,
+              "role": "total"
+            },
+            {
+              "box": [
+                57,
+                495,
+                724,
+                520
+              ],
+              "text": "아카이브 파일                      18       8500       153,000",
+              "confidence": 0.7512,
+              "role": "total"
+            },
+            {
+              "box": [
+                57,
+                569,
+                724,
+                593
+              ],
+              "text": "라벨 스티커 묶음                   24       3400        81600",
+              "confidence": 0.5551,
+              "role": "total"
+            },
+            {
+              "box": [
+                56,
+                643,
+                724,
+                667
+              ],
+              "text": "도면 보관함                  6 19,200     115,200",
+              "confidence": 0.7126,
+              "role": "item"
+            },
+            {
+              "box": [
+                448,
+                746,
+                700,
+                773
+              ],
+              "text": "ㅎㅎ                     으",
+              "confidence": 0.3467,
+              "role": "item"
+            },
+            {
+              "box": [
+                454,
+                750,
+                710,
+                790
+              ],
+              "text": "합계 349,800원",
+              "confidence": 0.927,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                839,
+                342,
+                858
+              ],
+              "text": "납품 완료 후 발행한 공급 내역입니다.",
+              "confidence": 0.924,
+              "role": "item"
+            },
+            {
+              "box": [
+                50,
+                906,
+                730,
+                923
+              ],
+              "text": "온결제작소 / 남품관리                                                   171",
+              "confidence": 0.8441,
+              "role": "item"
+            }
+          ],
+          "fields": {
+            "issuer": "온결제작소",
+            "date": null,
+            "amount": "349800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 11
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        },
+        "improved": {
+          "width": 780,
+          "height": 948,
+          "variant": "improved",
+          "regions": [
+            {
+              "box": [
+                47,
+                35,
+                731,
+                64
+              ],
+              "text": "2, 01660 005                               400. 25-0819",
+              "confidence": 0.4892,
+              "role": "field"
+            },
+            {
+              "box": [
+                53,
+                126,
+                355,
+                186
+              ],
+              "text": "나프 처 구 서",
+              "confidence": 0.4571,
+              "role": "field"
+            },
+            {
+              "box": [
+                63,
+                154,
+                236,
+                186
+              ],
+              "text": "2 ㅇ",
+              "confidence": 0.3206,
+              "role": "field"
+            },
+            {
+              "box": [
+                52,
+                207,
+                169,
+                220
+              ],
+              "text": "50007 1001",
+              "confidence": 0.097,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                291,
+                270,
+                319
+              ],
+              "text": "발행처 온결제작소",
+              "confidence": 0.9329,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                346,
+                730,
+                371
+              ],
+              "text": "발행일 2025-08-19                               정산 구분 월별 납품",
+              "confidence": 0.9221,
+              "role": "item"
+            },
+            {
+              "box": [
+                56,
+                428,
+                723,
+                448
+              ],
+              "text": "품목                                수량         단가            금액",
+              "confidence": 0.8322,
+              "role": "item"
+            },
+            {
+              "box": [
+                57,
+                495,
+                724,
+                520
+              ],
+              "text": "아카이브 파일                      18       8500       153,000",
+              "confidence": 0.7512,
+              "role": "item"
+            },
+            {
+              "box": [
+                57,
+                569,
+                724,
+                593
+              ],
+              "text": "라벨 스티커 묶음                   24       3400        81600",
+              "confidence": 0.5551,
+              "role": "item"
+            },
+            {
+              "box": [
+                56,
+                643,
+                724,
+                667
+              ],
+              "text": "도면 보관함                  6 19,200     115,200",
+              "confidence": 0.7126,
+              "role": "item"
+            },
+            {
+              "box": [
+                448,
+                746,
+                700,
+                773
+              ],
+              "text": "ㅎㅎ                     으",
+              "confidence": 0.3467,
+              "role": "total"
+            },
+            {
+              "box": [
+                454,
+                750,
+                710,
+                790
+              ],
+              "text": "합계 349,800원",
+              "confidence": 0.927,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                839,
+                342,
+                858
+              ],
+              "text": "납품 완료 후 발행한 공급 내역입니다.",
+              "confidence": 0.924,
+              "role": "total"
+            },
+            {
+              "box": [
+                50,
+                906,
+                730,
+                923
+              ],
+              "text": "온결제작소 / 남품관리                                                   171",
+              "confidence": 0.8441,
+              "role": "item"
+            }
+          ],
+          "fields": {
+            "issuer": "온결제작소",
+            "date": null,
+            "amount": "349800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 11
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        },
+        "int8": {
+          "width": 780,
+          "height": 948,
+          "variant": "int8",
+          "regions": [
+            {
+              "box": [
+                47,
+                35,
+                731,
+                64
+              ],
+              "text": "2, 01660 005                               400. 25-0819",
+              "confidence": 0.4892,
+              "role": "field"
+            },
+            {
+              "box": [
+                53,
+                126,
+                355,
+                186
+              ],
+              "text": "나프 처 구 서",
+              "confidence": 0.4571,
+              "role": "field"
+            },
+            {
+              "box": [
+                63,
+                154,
+                236,
+                186
+              ],
+              "text": "2 ㅇ",
+              "confidence": 0.3206,
+              "role": "field"
+            },
+            {
+              "box": [
+                52,
+                207,
+                169,
+                220
+              ],
+              "text": "50007 1001",
+              "confidence": 0.097,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                291,
+                270,
+                319
+              ],
+              "text": "발행처 온결제작소",
+              "confidence": 0.9329,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                346,
+                730,
+                371
+              ],
+              "text": "발행일 2025-08-19                               정산 구분 월별 납품",
+              "confidence": 0.9221,
+              "role": "item"
+            },
+            {
+              "box": [
+                56,
+                428,
+                723,
+                448
+              ],
+              "text": "품목                                수량         단가            금액",
+              "confidence": 0.8322,
+              "role": "item"
+            },
+            {
+              "box": [
+                57,
+                495,
+                724,
+                520
+              ],
+              "text": "아카이브 파일                      18       8500       153,000",
+              "confidence": 0.7512,
+              "role": "item"
+            },
+            {
+              "box": [
+                57,
+                569,
+                724,
+                593
+              ],
+              "text": "라벨 스티커 묶음                   24       3400        81600",
+              "confidence": 0.5551,
+              "role": "item"
+            },
+            {
+              "box": [
+                56,
+                643,
+                724,
+                667
+              ],
+              "text": "도면 보관함                  6 19,200     115,200",
+              "confidence": 0.7126,
+              "role": "item"
+            },
+            {
+              "box": [
+                448,
+                746,
+                700,
+                773
+              ],
+              "text": "ㅎㅎ                     으",
+              "confidence": 0.3467,
+              "role": "total"
+            },
+            {
+              "box": [
+                454,
+                750,
+                710,
+                790
+              ],
+              "text": "합계 349,800원",
+              "confidence": 0.927,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                839,
+                342,
+                858
+              ],
+              "text": "납품 완료 후 발행한 공급 내역입니다.",
+              "confidence": 0.924,
+              "role": "total"
+            },
+            {
+              "box": [
+                50,
+                906,
+                730,
+                923
+              ],
+              "text": "온결제작소 / 남품관리                                                   171",
+              "confidence": 0.8441,
+              "role": "item"
+            }
+          ],
+          "fields": {
+            "issuer": "온결제작소",
+            "date": null,
+            "amount": "349800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 11
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        }
+      }
+    },
+    {
+      "id": "market-slip",
+      "title": "해솔식료품 감열 영수증",
+      "family": "receipt",
+      "quality": "clean",
+      "note": "톱니 모양 절취선과 좁은 인쇄 폭을 가진 식료품점 감열 전표.",
+      "source": "추가 검수 샘플, 평가 48장 제외",
+      "template": "market-slip",
+      "image": "showcase/market-slip.png",
+      "width": 524,
+      "height": 834,
+      "fields": {
+        "issuer": "해솔식료품",
+        "date": "2025-09-12",
+        "amount": "26700"
+      },
+      "sha256": "27b6bfaaa3a816aa9e3c377572f416c04b859d4843fb1d6b65be05e51787bde4",
+      "runs": {
+        "baseline": {
+          "width": 524,
+          "height": 834,
+          "variant": "baseline",
+          "regions": [
+            {
+              "box": [
+                151,
+                71,
+                368,
+                98
+              ],
+              "text": "31소시근프",
+              "confidence": 0.5916,
+              "role": "item"
+            },
+            {
+              "box": [
+                152,
+                71,
+                372,
+                117
+              ],
+              "text": "해솔식료품",
+              "confidence": 0.8669,
+              "role": "field"
+            },
+            {
+              "box": [
+                188,
+                145,
+                336,
+                160
+              ],
+              "text": "14650 00007",
+              "confidence": 0.4312,
+              "role": "total"
+            },
+            {
+              "box": [
+                180,
+                227,
+                343,
+                255
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9243,
+              "role": "title"
+            },
+            {
+              "box": [
+                63,
+                297,
+                255,
+                321
+              ],
+              "text": "발행처 해솔식료품",
+              "confidence": 0.9454,
+              "role": "field"
+            },
+            {
+              "box": [
+                63,
+                342,
+                269,
+                366
+              ],
+              "text": "발행일 2025-09-12",
+              "confidence": 0.9219,
+              "role": "field"
+            },
+            {
+              "box": [
+                62,
+                415,
+                461,
+                434
+              ],
+              "text": "품목                수량      금액",
+              "confidence": 0.9698,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                460,
+                461,
+                485
+              ],
+              "text": "통밀 식빵                2  9.200",
+              "confidence": 0.5796,
+              "role": "field"
+            },
+            {
+              "box": [
+                62,
+                510,
+                461,
+                534
+              ],
+              "text": "무화과 잼                  1      7900",
+              "confidence": 0.4832,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                560,
+                461,
+                584
+              ],
+              "text": "귀리 우유             3    9600",
+              "confidence": 0.7315,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                637,
+                460,
+                677
+              ],
+              "text": "합계              26.700원",
+              "confidence": 0.8372,
+              "role": "item"
+            },
+            {
+              "box": [
+                153,
+                733,
+                370,
+                752
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.9501,
+              "role": "field"
+            }
+          ],
+          "fields": {
+            "issuer": "해솔식료품",
+            "date": "2025-09-12",
+            "amount": null
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": null
+          },
+          "warnings": [
+            "missing_amount"
+          ]
+        },
+        "improved": {
+          "width": 524,
+          "height": 834,
+          "variant": "improved",
+          "regions": [
+            {
+              "box": [
+                151,
+                71,
+                368,
+                98
+              ],
+              "text": "31소시근프",
+              "confidence": 0.5916,
+              "role": "item"
+            },
+            {
+              "box": [
+                152,
+                71,
+                372,
+                117
+              ],
+              "text": "해솔식료품",
+              "confidence": 0.8669,
+              "role": "total"
+            },
+            {
+              "box": [
+                188,
+                145,
+                336,
+                160
+              ],
+              "text": "14650 00007",
+              "confidence": 0.4312,
+              "role": "total"
+            },
+            {
+              "box": [
+                180,
+                227,
+                343,
+                255
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9243,
+              "role": "title"
+            },
+            {
+              "box": [
+                63,
+                297,
+                255,
+                321
+              ],
+              "text": "발행처 해솔식료품",
+              "confidence": 0.9454,
+              "role": "total"
+            },
+            {
+              "box": [
+                63,
+                342,
+                269,
+                366
+              ],
+              "text": "발행일 2025-09-12",
+              "confidence": 0.9219,
+              "role": "field"
+            },
+            {
+              "box": [
+                62,
+                415,
+                461,
+                434
+              ],
+              "text": "품목                수량      금액",
+              "confidence": 0.9698,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                460,
+                461,
+                485
+              ],
+              "text": "통밀 식빵                2  9.200",
+              "confidence": 0.5796,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                510,
+                461,
+                534
+              ],
+              "text": "무화과 잼                  1      7900",
+              "confidence": 0.4832,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                560,
+                461,
+                584
+              ],
+              "text": "귀리 우유             3    9600",
+              "confidence": 0.7315,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                637,
+                460,
+                677
+              ],
+              "text": "합계              26.700원",
+              "confidence": 0.8372,
+              "role": "item"
+            },
+            {
+              "box": [
+                153,
+                733,
+                370,
+                752
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.9501,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "해솔식료품",
+            "date": "2025-09-12",
+            "amount": null
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": null
+          },
+          "warnings": [
+            "missing_amount"
+          ]
+        },
+        "int8": {
+          "width": 524,
+          "height": 834,
+          "variant": "int8",
+          "regions": [
+            {
+              "box": [
+                151,
+                71,
+                368,
+                98
+              ],
+              "text": "31소시근프",
+              "confidence": 0.5916,
+              "role": "title"
+            },
+            {
+              "box": [
+                152,
+                71,
+                372,
+                117
+              ],
+              "text": "해솔식료품",
+              "confidence": 0.8669,
+              "role": "total"
+            },
+            {
+              "box": [
+                188,
+                145,
+                336,
+                160
+              ],
+              "text": "14650 00007",
+              "confidence": 0.4312,
+              "role": "total"
+            },
+            {
+              "box": [
+                180,
+                227,
+                343,
+                255
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9243,
+              "role": "title"
+            },
+            {
+              "box": [
+                63,
+                297,
+                255,
+                321
+              ],
+              "text": "발행처 해솔식료품",
+              "confidence": 0.9454,
+              "role": "total"
+            },
+            {
+              "box": [
+                63,
+                342,
+                269,
+                366
+              ],
+              "text": "발행일 2025-09-12",
+              "confidence": 0.9219,
+              "role": "field"
+            },
+            {
+              "box": [
+                62,
+                415,
+                461,
+                434
+              ],
+              "text": "품목                수량      금액",
+              "confidence": 0.9698,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                460,
+                461,
+                485
+              ],
+              "text": "통밀 식빵                2  9.200",
+              "confidence": 0.5796,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                510,
+                461,
+                534
+              ],
+              "text": "무화과 잼                  1      7900",
+              "confidence": 0.4832,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                560,
+                461,
+                584
+              ],
+              "text": "귀리 우유             3    9600",
+              "confidence": 0.7315,
+              "role": "item"
+            },
+            {
+              "box": [
+                62,
+                637,
+                460,
+                677
+              ],
+              "text": "합계              26.700원",
+              "confidence": 0.8372,
+              "role": "item"
+            },
+            {
+              "box": [
+                153,
+                733,
+                370,
+                752
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.9501,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "해솔식료품",
+            "date": "2025-09-12",
+            "amount": null
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": null
+          },
+          "warnings": [
+            "missing_amount"
+          ]
+        }
+      }
+    },
+    {
+      "id": "print-invoice",
+      "title": "여백인쇄소 작업 청구서",
+      "family": "invoice",
+      "quality": "crease",
+      "note": "접힌 종이의 빛과 그림자가 품목 표의 아래쪽을 가로지르는 작업 청구서.",
+      "source": "추가 검수 샘플, 평가 48장 제외",
+      "template": "print-invoice",
+      "image": "showcase/print-invoice.png",
+      "width": 748,
+      "height": 924,
+      "fields": {
+        "issuer": "여백인쇄소",
+        "date": "2025-10-08",
+        "amount": "187000"
+      },
+      "sha256": "4c0659cd3895544542ad044943a78cfebc958074320b976252ff630679c1a25c",
+      "runs": {
+        "baseline": {
+          "width": 748,
+          "height": 924,
+          "variant": "baseline",
+          "regions": [
+            {
+              "box": [
+                49,
+                44,
+                699,
+                92
+              ],
+              "text": "|  여백인쇄소                        작업번호 8-1032",
+              "confidence": 0.7412,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                156,
+                335,
+                212
+              ],
+              "text": "작업 청구서",
+              "confidence": 0.9676,
+              "role": "field"
+            },
+            {
+              "box": [
+                59,
+                163,
+                319,
+                213
+              ],
+              "text": "ㄱㄱ ㅇ     ^",
+              "confidence": 0.2294,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                249,
+                348,
+                271
+              ],
+              "text": "의뢰 내용 소책자 인쇄 및 납품",
+              "confidence": 0.9327,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                309,
+                698,
+                333
+              ],
+              "text": "발행처 여백인쇄소                            발행일 2025-10-08",
+              "confidence": 0.9255,
+              "role": "item"
+            },
+            {
+              "box": [
+                50,
+                565,
+                699,
+                631
+              ],
+              "text": "대96===-",
+              "confidence": 0.0,
+              "role": "item"
+            },
+            {
+              "box": [
+                422,
+                676,
+                686,
+                690
+              ],
+              "text": "ㅎ                   으",
+              "confidence": 0.7377,
+              "role": "field"
+            },
+            {
+              "box": [
+                424,
+                676,
+                696,
+                716
+              ],
+              "text": "합계 187,000원",
+              "confidence": 0.9141,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                770,
+                128,
+                790
+              ],
+              "text": "정산 메모",
+              "confidence": 0.9565,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                813,
+                429,
+                835
+              ],
+              "text": "검수 완료분에 대해 위와 같이 청구합니다.",
+              "confidence": 0.947,
+              "role": "field"
+            }
+          ],
+          "fields": {
+            "issuer": "여백인쇄소                            발행일 2025-10-08",
+            "date": null,
+            "amount": "187000"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 7
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        },
+        "improved": {
+          "width": 748,
+          "height": 924,
+          "variant": "improved",
+          "regions": [
+            {
+              "box": [
+                49,
+                44,
+                699,
+                92
+              ],
+              "text": "|  여백인쇄소                        작업번호 8-1032",
+              "confidence": 0.7412,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                156,
+                335,
+                212
+              ],
+              "text": "작업 청구서",
+              "confidence": 0.9676,
+              "role": "title"
+            },
+            {
+              "box": [
+                59,
+                163,
+                319,
+                213
+              ],
+              "text": "ㄱㄱ ㅇ     ^",
+              "confidence": 0.2294,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                249,
+                348,
+                271
+              ],
+              "text": "의뢰 내용 소책자 인쇄 및 납품",
+              "confidence": 0.9327,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                309,
+                698,
+                333
+              ],
+              "text": "발행처 여백인쇄소                            발행일 2025-10-08",
+              "confidence": 0.9255,
+              "role": "item"
+            },
+            {
+              "box": [
+                50,
+                565,
+                699,
+                631
+              ],
+              "text": "대96===-",
+              "confidence": 0.0,
+              "role": "item"
+            },
+            {
+              "box": [
+                422,
+                676,
+                686,
+                690
+              ],
+              "text": "ㅎ                   으",
+              "confidence": 0.7377,
+              "role": "total"
+            },
+            {
+              "box": [
+                424,
+                676,
+                696,
+                716
+              ],
+              "text": "합계 187,000원",
+              "confidence": 0.9141,
+              "role": "total"
+            },
+            {
+              "box": [
+                50,
+                770,
+                128,
+                790
+              ],
+              "text": "정산 메모",
+              "confidence": 0.9565,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                813,
+                429,
+                835
+              ],
+              "text": "검수 완료분에 대해 위와 같이 청구합니다.",
+              "confidence": 0.947,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "여백인쇄소                            발행일 2025-10-08",
+            "date": null,
+            "amount": "187000"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 7
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        },
+        "int8": {
+          "width": 748,
+          "height": 924,
+          "variant": "int8",
+          "regions": [
+            {
+              "box": [
+                49,
+                44,
+                699,
+                92
+              ],
+              "text": "|  여백인쇄소                        작업번호 8-1032",
+              "confidence": 0.7412,
+              "role": "field"
+            },
+            {
+              "box": [
+                51,
+                156,
+                335,
+                212
+              ],
+              "text": "작업 청구서",
+              "confidence": 0.9676,
+              "role": "title"
+            },
+            {
+              "box": [
+                59,
+                163,
+                319,
+                213
+              ],
+              "text": "ㄱㄱ ㅇ     ^",
+              "confidence": 0.2294,
+              "role": "field"
+            },
+            {
+              "box": [
+                50,
+                249,
+                348,
+                271
+              ],
+              "text": "의뢰 내용 소책자 인쇄 및 납품",
+              "confidence": 0.9327,
+              "role": "total"
+            },
+            {
+              "box": [
+                51,
+                309,
+                698,
+                333
+              ],
+              "text": "발행처 여백인쇄소                            발행일 2025-10-08",
+              "confidence": 0.9255,
+              "role": "item"
+            },
+            {
+              "box": [
+                50,
+                565,
+                699,
+                631
+              ],
+              "text": "대96===-",
+              "confidence": 0.0,
+              "role": "item"
+            },
+            {
+              "box": [
+                422,
+                676,
+                686,
+                690
+              ],
+              "text": "ㅎ                   으",
+              "confidence": 0.7377,
+              "role": "total"
+            },
+            {
+              "box": [
+                424,
+                676,
+                696,
+                716
+              ],
+              "text": "합계 187,000원",
+              "confidence": 0.9141,
+              "role": "total"
+            },
+            {
+              "box": [
+                50,
+                770,
+                128,
+                790
+              ],
+              "text": "정산 메모",
+              "confidence": 0.9565,
+              "role": "total"
+            },
+            {
+              "box": [
+                50,
+                813,
+                429,
+                835
+              ],
+              "text": "검수 완료분에 대해 위와 같이 청구합니다.",
+              "confidence": 0.947,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "여백인쇄소                            발행일 2025-10-08",
+            "date": null,
+            "amount": "187000"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": null,
+            "amount": 7
+          },
+          "warnings": [
+            "missing_date"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cafe-slip",
+      "title": "모과찻집 기울어진 전표",
+      "family": "receipt",
+      "quality": "skew_blur",
+      "note": "따뜻한 회색 바닥 위에 놓인 종이를 4.2도 기울이고 초점 흐림을 적용한 전표.",
+      "source": "추가 검수 샘플, 평가 48장 제외",
+      "template": "cafe-slip",
+      "image": "showcase/cafe-slip.png",
+      "width": 622,
+      "height": 902,
+      "fields": {
+        "issuer": "모과찻집",
+        "date": "2025-11-03",
+        "amount": "23800"
+      },
+      "sha256": "185333658e6e3b356c19d0d8087162db42f9a74c485c47d40ff0ee37105292d1",
+      "runs": {
+        "baseline": {
+          "width": 622,
+          "height": 902,
+          "variant": "baseline",
+          "regions": [
+            {
+              "box": [
+                270,
+                94,
+                301,
+                122
+              ],
+              "text": "88",
+              "confidence": 0.9612,
+              "role": "field"
+            },
+            {
+              "box": [
+                203,
+                138,
+                375,
+                192
+              ],
+              "text": "모과찾집",
+              "confidence": 0.6003,
+              "role": "field"
+            },
+            {
+              "box": [
+                237,
+                204,
+                351,
+                230
+              ],
+              "text": "사와 계절 과자",
+              "confidence": 0.8294,
+              "role": "total"
+            },
+            {
+              "box": [
+                216,
+                261,
+                381,
+                300
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9491,
+              "role": "item"
+            },
+            {
+              "box": [
+                93,
+                339,
+                263,
+                375
+              ],
+              "text": "발행처 모과찾집",
+              "confidence": 0.7684,
+              "role": "field"
+            },
+            {
+              "box": [
+                97,
+                383,
+                305,
+                420
+              ],
+              "text": "발행일 2025-11-03",
+              "confidence": 0.9201,
+              "role": "field"
+            },
+            {
+              "box": [
+                106,
+                483,
+                526,
+                536
+              ],
+              "text": "모과차                  2 = 11.200",
+              "confidence": 0.5181,
+              "role": "item"
+            },
+            {
+              "box": [
+                109,
+                524,
+                533,
+                589
+              ],
+              "text": "밤 양갱                  2     7600",
+              "confidence": 0.5128,
+              "role": "item"
+            },
+            {
+              "box": [
+                113,
+                573,
+                537,
+                639
+              ],
+              "text": "유자차                  1      5000",
+              "confidence": 0.5131,
+              "role": "item"
+            },
+            {
+              "box": [
+                118,
+                655,
+                541,
+                727
+              ],
+              "text": "합계                 23,800원",
+              "confidence": 0.6294,
+              "role": "item"
+            },
+            {
+              "box": [
+                226,
+                763,
+                444,
+                798
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.8939,
+              "role": "item"
+            }
+          ],
+          "fields": {
+            "issuer": "모과찾집",
+            "date": "2025-11-03",
+            "amount": "23800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": 9
+          },
+          "warnings": [
+            "low_confidence_amount"
+          ]
+        },
+        "improved": {
+          "width": 622,
+          "height": 902,
+          "variant": "improved",
+          "regions": [
+            {
+              "box": [
+                270,
+                94,
+                301,
+                122
+              ],
+              "text": "88",
+              "confidence": 0.9612,
+              "role": "field"
+            },
+            {
+              "box": [
+                203,
+                138,
+                375,
+                192
+              ],
+              "text": "모과찾집",
+              "confidence": 0.6003,
+              "role": "title"
+            },
+            {
+              "box": [
+                237,
+                204,
+                351,
+                230
+              ],
+              "text": "사와 계절 과자",
+              "confidence": 0.8294,
+              "role": "total"
+            },
+            {
+              "box": [
+                216,
+                261,
+                381,
+                300
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9491,
+              "role": "title"
+            },
+            {
+              "box": [
+                93,
+                339,
+                263,
+                375
+              ],
+              "text": "발행처 모과찾집",
+              "confidence": 0.7684,
+              "role": "field"
+            },
+            {
+              "box": [
+                97,
+                383,
+                305,
+                420
+              ],
+              "text": "발행일 2025-11-03",
+              "confidence": 0.9201,
+              "role": "field"
+            },
+            {
+              "box": [
+                106,
+                483,
+                526,
+                536
+              ],
+              "text": "모과차                  2 = 11.200",
+              "confidence": 0.5181,
+              "role": "item"
+            },
+            {
+              "box": [
+                109,
+                524,
+                533,
+                589
+              ],
+              "text": "밤 양갱                  2     7600",
+              "confidence": 0.5128,
+              "role": "item"
+            },
+            {
+              "box": [
+                113,
+                573,
+                537,
+                639
+              ],
+              "text": "유자차                  1      5000",
+              "confidence": 0.5131,
+              "role": "item"
+            },
+            {
+              "box": [
+                118,
+                655,
+                541,
+                727
+              ],
+              "text": "합계                 23,800원",
+              "confidence": 0.6294,
+              "role": "item"
+            },
+            {
+              "box": [
+                226,
+                763,
+                444,
+                798
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.8939,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "모과찾집",
+            "date": "2025-11-03",
+            "amount": "23800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": 9
+          },
+          "warnings": [
+            "low_confidence_amount"
+          ]
+        },
+        "int8": {
+          "width": 622,
+          "height": 902,
+          "variant": "int8",
+          "regions": [
+            {
+              "box": [
+                270,
+                94,
+                301,
+                122
+              ],
+              "text": "88",
+              "confidence": 0.9612,
+              "role": "field"
+            },
+            {
+              "box": [
+                203,
+                138,
+                375,
+                192
+              ],
+              "text": "모과찾집",
+              "confidence": 0.6003,
+              "role": "title"
+            },
+            {
+              "box": [
+                237,
+                204,
+                351,
+                230
+              ],
+              "text": "사와 계절 과자",
+              "confidence": 0.8294,
+              "role": "total"
+            },
+            {
+              "box": [
+                216,
+                261,
+                381,
+                300
+              ],
+              "text": "구매영수증",
+              "confidence": 0.9491,
+              "role": "title"
+            },
+            {
+              "box": [
+                93,
+                339,
+                263,
+                375
+              ],
+              "text": "발행처 모과찾집",
+              "confidence": 0.7684,
+              "role": "field"
+            },
+            {
+              "box": [
+                97,
+                383,
+                305,
+                420
+              ],
+              "text": "발행일 2025-11-03",
+              "confidence": 0.9201,
+              "role": "field"
+            },
+            {
+              "box": [
+                106,
+                483,
+                526,
+                536
+              ],
+              "text": "모과차                  2 = 11.200",
+              "confidence": 0.5181,
+              "role": "item"
+            },
+            {
+              "box": [
+                109,
+                524,
+                533,
+                589
+              ],
+              "text": "밤 양갱                  2     7600",
+              "confidence": 0.5128,
+              "role": "item"
+            },
+            {
+              "box": [
+                113,
+                573,
+                537,
+                639
+              ],
+              "text": "유자차                  1      5000",
+              "confidence": 0.5131,
+              "role": "item"
+            },
+            {
+              "box": [
+                118,
+                655,
+                541,
+                727
+              ],
+              "text": "합계                 23,800원",
+              "confidence": 0.6294,
+              "role": "item"
+            },
+            {
+              "box": [
+                226,
+                763,
+                444,
+                798
+              ],
+              "text": "구매해 주셔서 감사합니다.",
+              "confidence": 0.8939,
+              "role": "total"
+            }
+          ],
+          "fields": {
+            "issuer": "모과찾집",
+            "date": "2025-11-03",
+            "amount": "23800"
+          },
+          "evidence": {
+            "issuer": 4,
+            "date": 5,
+            "amount": 9
+          },
+          "warnings": [
+            "low_confidence_amount"
+          ]
+        }
+      }
+    }
+  ]
+}
