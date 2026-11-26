@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#122345" />
+    <meta
+      name="description"
+      content="문서렌즈의 이전·현재 검수 화면을 같은 크기에서 대조하고, 문서 AI 제품의 공식 화면과 구현 근거를 확인하세요."
+    />
+    <title>검수 화면 비교 · 문서렌즈</title>
+    <link rel="stylesheet" href="study.css" />
+    <script defer src="study.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="../">문서렌즈</a><a href="../">검수실</a
+        ><a href="../report.html">실험 보고서</a>
+      </nav>
+    </header>
+    <main>
+      <h1>검수 화면 비교</h1>
+      <p class="lead">
+        같은 청구서를 열었을 때, 인쇄된 날짜를 읽고 모델이 놓친 자리를 얼마나
+        쉽게 찾을 수 있을까?
+      </p>
+      <section aria-labelledby="screens">
+        <div class="toolbar">
+          <h2 id="screens">화면 대조</h2>
+          <label
+            >화면 크기
+            <select id="device">
+              <option value="desktop">PC · 1440 × 900</option>
+              <option value="mobile">모바일 · 390 × 844</option>
+            </select></label
+          >
+        </div>
+        <div class="pair">
+          <figure>
+            <div class="caption">
+              <label for="ref">비교 대상</label
+              ><select id="ref">
+                <option value="before">이전 문서렌즈</option>
+                <option value="uipath">UiPath Validation Station</option>
+                <option value="azure">Azure Document Intelligence</option>
+                <option value="kdl">한국딥러닝 DEEP Agent</option>
+                <option value="doctr">docTR</option>
+              </select>
+            </div>
+            <a
+              id="source-open"
+              href="../docs/screens/before.png"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                id="source"
+                alt="이전 버전의 첫 화면"
+                src="../docs/screens/before.png"
+            /></a>
+            <figcaption id="source-caption">
+              이전 버전의 기본 배율. 이미지를 누르면 원본 크기로 열립니다.
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="caption">
+              <strong>현재 문서렌즈</strong><a href="../">검수실 열기 ↗</a>
+            </div>
+            <a
+              id="current-open"
+              href="../docs/screens/desktop.png"
+              target="_blank"
+              rel="noopener"
+              ><img
+                id="current"
+                alt="현재 버전의 첫 화면"
+                src="../docs/screens/desktop.png"
+            /></a>
+            <figcaption>
+              같은 테스트 문서의 첫 화면. 이미지를 누르면 원본 크기로 열립니다.
+            </figcaption>
+          </figure>
+        </div>
+        <p id="observation" class="finding" aria-live="polite"></p>
+        <p class="method">
+          문서렌즈의 두 캡처는 Chromium에서 같은 문서와 기기 배율 1로
+          측정했습니다. 다른 제품은 제작사가 공개한 고정 화면입니다. 비교
+          대상에서 선택하면 해당 제작사의 서버에서 이미지를 엽니다.
+          <a href="../docs/screens/viewport-measurements.json"
+            >다섯 화면 크기의 측정 원본 ↗</a
+          >
+        </p>
+      </section>
+      <section class="cases" aria-labelledby="tasks">
+        <h2 id="tasks">실제 검수에서 달라지는 점</h2>
+        <article>
+          <h3>날짜 한 자리가 틀렸을 때</h3>
+          <div>
+            <p>
+              실물 영수증 02에서는 날짜가 있는 줄을 찾고도 연도를 틀렸습니다.
+              선택한 날짜의 인쇄 글자, 모델이 읽은 2026-10-05, 사람이 전사한
+              2025-10-05를 한 자리씩 대조할 수 있습니다.
+            </p>
+            <a href="../?doc=receipt-02&amp;model=v2&amp;field=date"
+              >실제 오독 열기 →</a
+            >
+          </div>
+        </article>
+        <article>
+          <h3>문서 전체 구조를 볼 때</h3>
+          <div>
+            <p>
+              필드 검수에는 선택한 근거만 표시합니다. 인식한 줄 전체의 위치와
+              역할을 보려면 영역 표시를 켭니다. docTR는 이보다 더 깊이 들어가
+              검출기 열지도까지 표시합니다.
+            </p>
+            <a
+              href="https://github.com/mindee/doctr/blob/1434fdedfba0be92de8ff4a8c3e3942efcc7345f/demo/app.py#L80-L142"
+              >docTR 데모 구현 ↗</a
+            >
+          </div>
+        </article>
+        <article>
+          <h3>서로 다른 결과를 채점할 때</h3>
+          <div>
+            <p>
+              영수증 합계의 완전 일치, OCR 글자 오류율, 표 안의 셀 구조 복원은
+              서로 다른 질문입니다. Docling은 표 구조와 레이아웃을 따로
+              평가합니다. 문서렌즈는 글자·행 영역·필드 값을 따로 보고하며 셀
+              병합은 평가하지 않았습니다.
+            </p>
+            <a href="../docs/open-source-review.html"
+              >구현과 평가 단위 대조 →</a
+            >
+          </div>
+        </article>
+      </section>
+      <footer>
+        <a href="../docs/design.html">국내외 제품별 화면과 출처</a
+        ><a href="../report.html">공고 요건별 코드·테스트</a
+        ><a href="../live/">내 이미지로 실행</a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,27 +1,192 @@
 <!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f3ea">
-<title>내 문서 분석 · 문서렌즈</title>
-<link rel="stylesheet" href="./live.css"><script type="module" src="./app.js"></script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%233139be'/%3E%3Cg stroke='white' stroke-width='2.5' fill='none'%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7'/%3E%3Ccircle cx='20' cy='20' r='6'/%3E%3C/g%3E%3C/svg%3E"></head>
-<body>
-<header><nav><a class="brand" href="../"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="4.2"/></svg></span>문서렌즈</a><a class="back" href="../">← 저장된 평가 보기</a></nav></header>
-<main>
-<section class="intro"><p class="eyebrow"><i></i> 브라우저 실시간 추론</p><h1>내 문서 분석</h1><p>한국어 영수증이나 거래 문서 한 장에서 발행처·날짜·합계를 읽고,<br class="desktop"> 인식한 값을 원본의 줄과 대조하세요.</p></section>
-<div class="workspace">
-<section class="paper input"><div class="sectionhead"><h2>분석할 이미지</h2><span>PNG · JPEG</span></div>
-<fieldset id="mode"><legend>분석 방식</legend><label><input type="radio" name="mode" value="form" checked> 영수증·청구서 서식</label><label><input type="radio" name="mode" value="photo"> 영수증 사진 <small>브라우저</small></label></fieldset><p id="modehint">한글 필드명이 적힌 반듯한 문서를 한 번 읽습니다.</p><div id="drop"><div class="upload-icon" aria-hidden="true">↑</div><strong>문서 사진을 여기에 놓으세요</strong>
-<p id="limit">최대 8 MB · 600만 화소</p><div class="actions"><label for="file" class="choose">파일 선택<input type="file" id="file" accept="image/jpeg,image/png"></label><button id="example">예제로 실행</button></div></div>
-<div class="privacy"><span aria-hidden="true">●</span><div><b>이미지는 기기 안에서 처리합니다</b><br><span id="sizeinfo">처음 실행하면 분석 엔진과 모델 약 8.3 MB를 받습니다.</span></div></div>
-<div id="preview" hidden><div class="sectionhead"><h3>원본과 인식 위치</h3><span id="dimensions"></span></div><p class="filename" id="filename"></p><div id="figure"><canvas id="canvas" aria-label="선택한 문서 이미지"></canvas><div id="boxes"></div></div></div></section>
-<section class="paper result" aria-labelledby="resultheading"><div class="sectionhead"><h2 id="resultheading">추출 결과</h2><span id="badge">입력 대기</span></div>
-<div id="status" role="status" aria-live="polite">파일을 선택하면 분석을 시작합니다.</div><progress hidden id="progress" max="100" value="0" aria-label="분석 진행률"></progress>
-<div id="values"></div><div id="warnings" hidden></div>
-<details id="detail" hidden><summary>인식한 줄 <span id="count"></span></summary><ol id="lines"></ol></details>
-<div class="resultfoot" hidden id="resultfoot"><button id="save">결과 JSON 받기 ↓</button><button id="clear">문서 지우기</button></div>
-</section></div>
-<p class="notes">한국어 인쇄 문서 한 페이지를 대상으로 합니다. 반사광, 가려진 글자, 복잡한 결제 내역 및 손글씨는 원본과 대조해 확인하세요.</p>
-</main><footer><span>문서렌즈 · 내 문서 분석</span><a href="about.html">모델·측정 범위 및 라이선스 ↗</a></footer>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#17232c" />
+    <title>내 문서 분석 · 문서렌즈</title>
+    <link rel="stylesheet" href="./live.css" />
+    <script type="module" src="./app.js"></script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23263fba'/%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7' fill='none' stroke='white' stroke-width='2.5'/%3E%3Ccircle cx='20' cy='20' r='6' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body class="live-editor">
+    <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="lens" viewBox="0 0 24 24">
+        <path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5" />
+        <circle cx="12" cy="12" r="4.2" />
+      </symbol>
+      <symbol id="upload" viewBox="0 0 24 24">
+        <path d="M4 15v5h16v-5M12 15V4m-5 5 5-5 5 5" />
+      </symbol>
+      <symbol id="shield" viewBox="0 0 24 24">
+        <path d="m12 3 8 3v6c0 4.5-4 7.2-8 9-4-1.8-8-4.5-8-9V6z" />
+        <path d="m8 12 2.6 2.7 5.4-6" />
+      </symbol>
+      <symbol id="file-icon" viewBox="0 0 24 24">
+        <path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8m-8 4h5" />
+      </symbol>
+      <symbol id="right" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="target" viewBox="0 0 24 24">
+        <path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5M8 12h8" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#workspace">분석 화면으로 건너뛰기</a>
+    <header class="mast">
+      <nav aria-label="주 메뉴">
+        <a class="brand" href="../"
+          ><span class="mark"
+            ><svg class="icon"><use href="#lens" /></svg></span
+          >문서렌즈 <em lang="en">Munseo Lens</em></a
+        >
+        <div class="navlinks">
+          <a href="../">문서 검수실</a><a href="about.html">모델 안내</a
+          ><a href="./" aria-current="page">내 문서 분석</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <h1>내 문서 분석</h1>
+          <p>한국어 영수증과 청구서에서 읽은 값을 원본과 대조하세요.</p>
+        </div>
+        <span class="private"
+          ><svg class="icon"><use href="#shield" /></svg>기기 내 처리</span
+        >
+      </section>
+      <div class="workbench" id="workspace">
+        <div class="source-panel">
+          <div class="toolbar">
+            <fieldset id="mode">
+              <legend>분석 모드</legend>
+              <div class="segments">
+                <label
+                  ><input type="radio" name="mode" value="form" checked /><span
+                    >서식 문서</span
+                  ></label
+                ><label
+                  ><input type="radio" name="mode" value="photo" /><span
+                    >영수증 사진</span
+                  ></label
+                >
+              </div>
+            </fieldset>
+            <p id="modehint">
+              한글 필드명이 인쇄된 영수증·청구서에 적합합니다.
+            </p>
+          </div>
+          <div class="desk">
+            <section id="drop" aria-label="이미지 선택 및 드래그 앤 드롭">
+              <div class="drop-art" aria-hidden="true">
+                <div class="sample-sheet">
+                  <img src="../samples/test-receipt-006.png" alt="" /><i></i>
+                </div>
+                <span class="corner c1"></span><span class="corner c2"></span
+                ><span class="corner c3"></span><span class="corner c4"></span>
+              </div>
+              <div class="upload-title">
+                <h2>문서 이미지를 놓으세요</h2>
+                <p>
+                  PNG · JPEG <span>／</span>
+                  <span id="limit">최대 8 MB · 600만 화소</span>
+                </p>
+              </div>
+              <div class="actions">
+                <label for="file" class="choose"
+                  ><svg class="icon"><use href="#upload" /></svg
+                  ><span>파일 선택</span
+                  ><input
+                    type="file"
+                    id="file"
+                    accept="image/jpeg,image/png" /></label
+                ><button id="example" type="button">
+                  예제로 실행 <svg class="icon"><use href="#right" /></svg>
+                </button>
+              </div>
+            </section>
+            <section id="preview" hidden>
+              <div class="docbar">
+                <div class="document">
+                  <svg class="icon"><use href="#file-icon" /></svg
+                  ><strong id="filename"></strong><span id="dimensions"></span>
+                </div>
+                <div class="zoom" aria-label="원본 배율">
+                  <button id="zoom-fit" aria-pressed="true">맞춤</button
+                  ><button id="zoom-pixel" aria-pressed="false">1:1</button>
+                </div>
+              </div>
+              <div id="surface" tabindex="0" aria-label="원본 이미지 영역">
+                <div id="figure">
+                  <canvas id="canvas" hidden aria-hidden="true"></canvas
+                  ><img id="source-image" alt="선택한 문서 원본" />
+                  <div id="boxes"></div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="privacy">
+            <svg class="icon"><use href="#shield" /></svg>
+            <div>
+              <strong>이미지와 인식값은 현재 탭에만 머뭅니다.</strong>
+              <p id="sizeinfo">
+                처음 실행하면 분석 엔진과 모델 약 8.3 MB를 받습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+        <section class="inspector" aria-labelledby="resultheading">
+          <div class="inspector-head">
+            <h2 id="resultheading">추출 결과</h2>
+            <span id="badge">입력 대기</span>
+          </div>
+          <div id="status" role="status" aria-live="polite">
+            파일을 선택하면 분석을 시작합니다.
+          </div>
+          <progress
+            id="progress"
+            hidden
+            max="100"
+            value="0"
+            aria-label="분석 진행률"
+          ></progress>
+          <div id="values"></div>
+          <section id="evidence-panel" hidden aria-labelledby="evidence-title">
+            <div class="crophead">
+              <h3 id="evidence-title">
+                <svg class="icon"><use href="#target" /></svg>원본 근거
+              </h3>
+              <span id="evidence-number"></span>
+            </div>
+            <div id="crop-frame">
+              <canvas
+                id="crop"
+                aria-label="선택한 줄의 원본 이미지 확대"
+              ></canvas>
+            </div>
+            <p id="evidence-text"></p>
+            <small id="evidence-meta"></small>
+          </section>
+          <div id="warnings" hidden></div>
+          <details id="detail" hidden>
+            <summary>인식한 모든 줄 <span id="count"></span></summary>
+            <ol id="lines"></ol>
+          </details>
+          <div class="resultfoot" hidden id="resultfoot">
+            <button id="save">결과 JSON 받기 ↓</button
+            ><button id="clear">문서 지우기</button>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <span>문서렌즈 <i>/</i> 내 문서 분석</span
+      ><a href="about.html">모델·측정 범위 및 라이선스 ↗</a>
+    </footer>
+  </body>
+</html>

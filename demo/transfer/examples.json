@@ -3,6 +3,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "modification": "Original photos cropped; all pixels outside two manually reviewed value boxes replaced with a solid color. Inference used complete originals.",
+  "coordinates": "field.box is the displayed human value box relative to the redacted crop. Model evidence_box_original is the selected OCR line on the complete oriented image. evidence_covers_reference accepts any pre-annotated occurrence of the same date or final amount. evidence_covers_displayed checks only the printed occurrence visible in the crop.",
   "examples": [
     {
       "id": "receipt-02",
@@ -10,6 +11,8 @@
       "source_url": "https://huggingface.co/datasets/HumynLabs/Korean_Receipts_Dataset/blob/656cef561f4b8ff22e46d6785bc2807e78af99a1/Kgen_Korean%20Receipts_1005_2.JPEG",
       "width": 652,
       "height": 210,
+      "source_width": 1536,
+      "source_height": 2048,
       "source_viewport": [
         344,
         1241,
@@ -27,7 +30,44 @@
           "reference": "2025-10-05",
           "v1": "abstained",
           "v2": "wrong",
-          "learned": "abstained"
+          "learned": "abstained",
+          "browser_photo": "exact",
+          "predictions": {
+            "v1": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "v2": {
+              "value": "2026-10-05",
+              "evidence_box_original": [
+                364,
+                1390,
+                799,
+                1425
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": true
+            },
+            "learned": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "browser_photo": {
+              "value": "2025-10-05",
+              "evidence_box_original": [
+                363,
+                1390,
+                799,
+                1425
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": true
+            }
+          }
         },
         "amount": {
           "box": [
@@ -39,7 +79,39 @@
           "reference": 14000,
           "v1": "abstained",
           "v2": "exact",
-          "learned": "abstained"
+          "learned": "abstained",
+          "browser_photo": "abstained",
+          "predictions": {
+            "v1": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "v2": {
+              "value": "14000",
+              "evidence_box_original": [
+                360,
+                1216,
+                966,
+                1249
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": false
+            },
+            "learned": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "browser_photo": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            }
+          }
         }
       }
     },
@@ -49,6 +121,8 @@
       "source_url": "https://huggingface.co/datasets/HumynLabs/Korean_Receipts_Dataset/blob/656cef561f4b8ff22e46d6785bc2807e78af99a1/Kgen_Korean%20Receipts_1005_6.JPEG",
       "width": 661,
       "height": 385,
+      "source_width": 1536,
+      "source_height": 2048,
       "source_viewport": [
         386,
         537,
@@ -66,7 +140,44 @@
           "reference": "2025-10-05",
           "v1": "abstained",
           "v2": "exact",
-          "learned": "abstained"
+          "learned": "abstained",
+          "browser_photo": "exact",
+          "predictions": {
+            "v1": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "v2": {
+              "value": "2025-10-05",
+              "evidence_box_original": [
+                412,
+                1128,
+                808,
+                1160
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": false
+            },
+            "learned": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "browser_photo": {
+              "value": "2025-10-05",
+              "evidence_box_original": [
+                394,
+                594,
+                1090,
+                632
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": true
+            }
+          }
         },
         "amount": {
           "box": [
@@ -78,7 +189,44 @@
           "reference": 31400,
           "v1": "abstained",
           "v2": "exact",
-          "learned": "abstained"
+          "learned": "abstained",
+          "browser_photo": "exact",
+          "predictions": {
+            "v1": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "v2": {
+              "value": "31400",
+              "evidence_box_original": [
+                404,
+                845,
+                1019,
+                892
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": true
+            },
+            "learned": {
+              "value": null,
+              "evidence_box_original": null,
+              "evidence_covers_reference": null,
+              "evidence_covers_displayed": null
+            },
+            "browser_photo": {
+              "value": "31400",
+              "evidence_box_original": [
+                415,
+                994,
+                830,
+                1025
+              ],
+              "evidence_covers_reference": true,
+              "evidence_covers_displayed": false
+            }
+          }
         }
       }
     }

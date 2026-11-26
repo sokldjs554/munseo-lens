@@ -53,18 +53,20 @@
 이 환경에서 사진 15장의 파일 입력부터 결과가 준비될 때까지 걸린 시간은 중앙값 11.84초, 범위 8.95–15.90초였다. 앱이 따로 측정한 사진 OCR 단계의 중앙값은 10.14초였다. 각 사진은 새 브라우저 컨텍스트에서 한 번 실행했다. 전자의 측정에는 로컬 자산 로딩과 테스트 도구의 완료 감지 시간도 포함된다. 원본 다운로드는 측정 구간 밖에서 수행했다. [브라우저 자산 동결 기록](../experiments/browser/photo_frozen.json) · [브라우저 평가 코드](../experiments/transfer/browser_check.py)
 
 ```sh
-python experiments/transfer/browser_check.py --chromium /usr/bin/chromium
+git worktree add --detach ../munseo-v2.0.0 v2.0.0
+python ../munseo-v2.0.0/scripts/prepare_browser.py
+python ../munseo-v2.0.0/experiments/transfer/browser_check.py --chromium /usr/bin/chromium
 ```
 
 ## 재현과 해석 범위
 
-저장소 루트에서 실행한다. Git 실행 파일로 임시 복사본에 역방향 패치를 적용하고 기존 추출기 원본의 SHA-256이 맞는지 검사하므로 소스 ZIP에서도 재현할 수 있다. 프로젝트 OCR 모델과 Tesseract 실행 파일, 한국어·영어 언어 파일, 런타임 의존성이 필요하다. 첫 명령은 해시를 확인한 뒤 원본을 임시 폴더에만 저장한다. `--images`로 같은 원본을 보관한 로컬 폴더를 지정할 수도 있다. 두 번째 명령은 수동 승인된 영역에서 공개 이미지를 재생성한다.
+저장소 루트에서 실행한다. Git 실행 파일로 임시 복사본에 역방향 패치를 적용하고 기존 추출기 원본의 SHA-256이 맞는지 검사하므로 소스 ZIP에서도 재현할 수 있다. 프로젝트 OCR 모델과 Tesseract 실행 파일, 한국어·영어 언어 파일, 런타임 의존성이 필요하다. 첫 명령은 해시를 확인한 뒤 원본을 임시 폴더에만 저장한다. `--images`로 같은 원본을 보관한 로컬 폴더를 지정할 수도 있다. 두 번째 명령은 위에서 준비한 v2.0.0 태그의 브라우저 앱으로 직접 추론하고, 공개를 위해 검수한 날짜와 금액 영역으로 예제 두 건을 재생성한다. ZIP으로 받은 경우 공개 Git 번들을 별도 디렉터리에 복제해 해당 태그의 소스를 준비할 수 있다.
 
 ```sh
 python experiments/transfer/check.py
-python experiments/transfer/build_examples.py
+python experiments/transfer/build_examples.py --frozen-root ../munseo-v2.0.0 --chromium /usr/bin/chromium
 ```
 
-올린 결과 파일에는 정답 여부·기권 여부·지정된 근거 영역과의 일치 여부만 저장했다. 잘못 읽은 전화·카드·거래 식별자가 금액으로 노출되는 상황을 막기 위해 임의의 OCR 예측 숫자는 공개하지 않는다. [동결한 환경과 모델](../experiments/transfer/frozen.json) · [문서별 판정](../experiments/transfer/results.json) · [평가 코드](../experiments/transfer/check.py)
+15장 전체 평가 원본에는 정답 여부·기권 여부·지정된 근거 영역과의 일치 여부만 저장했다. 잘못 읽은 전화·카드·거래 식별자가 금액으로 노출되는 상황을 막기 위해 임의의 OCR 예측 숫자는 공개하지 않는다. 공개용 예제 두 건은 별도로 동결판에서 재실행해 검수한 날짜·금액·근거 좌표만 제공한다. [동결한 환경과 모델](../experiments/transfer/frozen.json) · [문서별 판정](../experiments/transfer/results.json) · [평가 코드](../experiments/transfer/check.py)
 
 원본은 HumynLabs의 *Korean Receipts Dataset* (CC BY 4.0)이다. 제공자는 수집 사진과 모의 영수증을 모두 언급하며 개별 제작 방식은 표시하지 않았다. 같은 제공자, 유사한 촬영 배경과 반복되는 상점·양식을 공유하는 소규모 표본이다. 독립 거래 집계에서도 촬영 환경과 상점 간 독립성까지 보장되지는 않는다. [원본과 리비전](https://huggingface.co/datasets/HumynLabs/Korean_Receipts_Dataset/tree/656cef561f4b8ff22e46d6785bc2807e78af99a1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

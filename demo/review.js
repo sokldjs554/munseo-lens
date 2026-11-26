@@ -90,10 +90,31 @@ function evidence(key) {
   const index = run().evidence?.[key];
   return Number.isInteger(index) && run().regions[index] ? index : null;
 }
+function syncUrl() {
+  if (!state.doc) return;
+  const url = new URL(location.href);
+  url.searchParams.set("doc", state.doc.id);
+  url.searchParams.set("model", state.model);
+  if (state.field) url.searchParams.set("field", state.field);
+  else url.searchParams.delete("field");
+  if (url.href !== location.href) history.replaceState(null, "", url);
+}
+function revealBox() {
+  const node = el("boxes").querySelector(".selected");
+  if (!node) return;
+  const stage = el("stage"),
+    frame = stage.getBoundingClientRect(),
+    rect = node.getBoundingClientRect();
+  if (rect.top < frame.top + 15 || rect.bottom > frame.bottom - 10)
+    stage.scrollTop += rect.top - frame.top - (stage.clientHeight - rect.height) / 2;
+  if (rect.left < frame.left || rect.right > frame.right)
+    stage.scrollLeft += rect.left - frame.left - (stage.clientWidth - rect.width) / 2;
+}
 function chooseField(key) {
   state.field = key;
   state.region = evidence(key);
   updateSelection();
+  revealBox();
 }
 function selectRegion(index, fromCanvas = false) {
   state.region = index;
@@ -102,62 +123,157 @@ function selectRegion(index, fromCanvas = false) {
     state.view = state.field ? "fields" : "text";
     state.filter = "all";
     renderContent();
+    const pane = el("inspection-content");
     const row = state.field
-      ? el("inspection-content").querySelector('[data-field="' + state.field + '"]')
-      : el("inspection-content").querySelector('[data-region="' + index + '"]');
+      ? pane.querySelector('[data-field="' + state.field + '"]')
+      : pane.querySelector('[data-region="' + index + '"]');
     if (row)
-      el("inspection-content").scrollTop +=
-        row.getBoundingClientRect().top - el("inspection-content").getBoundingClientRect().top - 8;
+      pane.scrollTop += row.getBoundingClientRect().top - pane.getBoundingClientRect().top - 8;
   }
   updateSelection();
+  if (!fromCanvas) revealBox();
 }
-
+function paintCrop() {
+  const crop = el("evidence-crop");
+  const img = el("document-image");
+  const region = state.doc && run().regions[state.region];
+  if (!crop || !region || !img.complete || img.naturalWidth !== state.doc.width) return;
+  const [x1, y1, x2, y2] = region.box;
+  const w = x2 - x1,
+    h = y2 - y1;
+  if (w <= 0 || h <= 0) return;
+  crop.width = w;
+  crop.height = h;
+  crop.dataset.sourceBox = region.box.join(",");
+  crop.getContext("2d").drawImage(img, x1, y1, w, h, 0, 0, w, h);
+  crop.style.width = w * Math.max(0.28, Math.min(3, 39 / h)) + "px";
+  crop.hidden = false;
+}
+function mismatches() {
+  const found = [];
+  for (const doc of state.groups[state.group]) {
+    const active = doc.runs[state.model];
+    if (!active) continue;
+    for (const [key, reference] of Object.entries(doc.fields)) {
+      const differs = isPhoto() ? active.fields[key] !== "exact" : active.fields[key] !== reference;
+      if (differs) found.push({ doc, key });
+    }
+  }
+  return found;
+}
+function nextIssue() {
+  const issues = mismatches();
+  if (!issues.length) return;
+  const current = issues.findIndex((x) => x.doc === state.doc && x.key === state.field);
+  const next =
+    current >= 0
+      ? issues[(current + 1) % issues.length]
+      : (issues.find((x) => x.doc === state.doc) ?? issues[0]);
+  if (next.doc !== state.doc) setDocument(next.doc);
+  state.view = "errors";
+  renderContent();
+  chooseField(next.key);
+}
+function stepDoc(delta) {
+  const docs = state.groups[state.group],
+    index = docs.indexOf(state.doc);
+  setDocument(docs[(index + delta + docs.length) % docs.length]);
+}
 function updateSelection() {
+  const region = run().regions[state.region];
+  const name = state.field
+    ? labels.fields[state.field]
+    : region
+      ? getName(labels.roles, region.role)
+      : "인식 행";
+  const differs = state.field && !fieldMatches(state.field);
   document.querySelectorAll("[data-region]").forEach((node) => {
     const chosen = Number(node.dataset.region) === state.region;
     node.classList.toggle("selected", chosen);
     node.setAttribute("aria-pressed", String(chosen));
+    if (node.classList.contains("box")) {
+      node.hidden = !chosen && !el("boxes-toggle").checked;
+      if (chosen) {
+        node.dataset.label = (isPhoto() ? "정답 · " : "") + name + (differs ? " · 불일치" : "");
+        node.dataset.mismatch = String(Boolean(differs));
+      }
+    }
   });
   document.querySelectorAll("[data-field]").forEach((node) => {
     const chosen = node.dataset.field === state.field;
     node.classList.toggle("selected", chosen);
     node.setAttribute("aria-pressed", String(chosen));
   });
-  const region = run().regions[state.region];
   const top = element("div", "selection-top");
-  const prefix = isPhoto() ? "정답 위치" : "선택 근거";
-  const heading = state.field
-    ? labels.fields[state.field]
-    : region
-      ? getName(labels.roles, region.role)
-      : "영역";
-  top.append(icon("target"), element("strong", "", prefix + " · " + heading));
-  if (region) top.append(element("span", "coord", "[" + region.box.join(", ") + "] px"));
-  const text = region
-    ? region.text || "인식된 텍스트 없음"
-    : "이 필드에 연결된 근거 영역이 없습니다.";
-  el("selection").replaceChildren(top, element("span", "selection-text", text));
-  const span = run().span_evidence?.[state.field]?.normalized_line_span;
-  if (Array.isArray(span))
-    el("selection").append(
+  top.append(element("h3", "", name));
+  if (state.field)
+    top.append(
       element(
         "span",
+        "selection-status" + (differs ? " warn" : ""),
+        differs ? "정답 불일치" : "정답 일치",
+      ),
+    );
+  const host = el("selection");
+  host.replaceChildren(top);
+  const crop = element("canvas");
+  crop.id = "evidence-crop";
+  crop.hidden = true;
+  if (region) {
+    const head = element("div", "crop-head");
+    head.append(
+      icon("target"),
+      element("span", "", isPhoto() ? "원본 픽셀 · 정답 영역" : "원본 픽셀 · 선택 근거"),
+      element("span", "coord", "[" + region.box.join(", ") + "] px"),
+    );
+    const stage = element("div", "crop-stage");
+    stage.append(crop);
+    crop.setAttribute("aria-label", name + "의 실제 문서 픽셀");
+    const line = element("div", "source-line");
+    line.append(
+      element("small", "", isPhoto() ? "정답" : "인식 행"),
+      element("span", "selection-text", region.text || "빈 텍스트"),
+    );
+    const jump = button("위치 보기", "jump", () => {
+      const box = el("boxes").querySelector(".selected");
+      if (!box) return;
+      revealBox();
+      box.focus({ preventScroll: true });
+      box.scrollIntoView({ block: "nearest", inline: "nearest" });
+    });
+    line.append(jump);
+    host.append(head, stage, line);
+    paintCrop();
+    const provenance = state.doc.annotations?.[state.field]?.predictions?.[state.model];
+    if (isPhoto() && provenance?.evidence_box_original) {
+      const evidenceText =
+        "모델 선택 행 · 원본 사진 [" + provenance.evidence_box_original.join(", ") + "] px";
+      host.append(element("small", "span-note", evidenceText));
+      if (provenance.evidence_covers_displayed === false)
+        host.append(
+          element(
+            "small",
+            "span-note",
+            "모델이 선택한 행은 표시된 정답 영역과 다른 위치에 있습니다.",
+          ),
+        );
+    }
+  } else {
+    const missing = element("div", "no-proof");
+    missing.append(element("span", "selection-text", "검출된 근거 영역이 없습니다."), crop);
+    host.append(missing);
+  }
+  const span = run().span_evidence?.[state.field]?.normalized_line_span;
+  if (Array.isArray(span))
+    host.append(
+      element(
+        "small",
         "span-note",
         "학습 모델이 선택한 정규화 문자열 범위 [" + span.join(", ") + ")",
       ),
     );
-  if (region) {
-    const jump = button("원본 위치 보기", "jump", () => {
-      el("boxes-toggle").checked = true;
-      el("boxes").hidden = false;
-      const box = el("boxes").querySelector(".selected");
-      if (box) {
-        box.focus({ preventScroll: true });
-        box.scrollIntoView({ block: "center", inline: "nearest" });
-      }
-    });
-    el("selection").append(jump);
-  }
+  el("next-issue").disabled = !mismatches().length;
+  syncUrl();
 }
 
 function renderBoxes() {
@@ -189,11 +305,16 @@ function resizePaper() {
     (stage.clientWidth - pad) / state.doc.width,
     (stage.clientHeight - pad) / state.doc.height,
   );
-  const width = Math.max(1, state.doc.width * scale * state.zoom);
+  const fitWidth = Math.max(1, state.doc.width * scale);
+  const readableWidth = Math.min(
+    stage.clientWidth - pad,
+    Math.max(fitWidth, Math.min(610, state.doc.width)),
+  );
+  const width = (state.fitPage ? fitWidth : readableWidth) * state.zoom;
   el("paper").style.width = width + "px";
   el("paper").style.height = (width * state.doc.height) / state.doc.width + "px";
   el("zoom-level").textContent = Math.round(state.zoom * 100) + "%";
-  el("zoom-level").title = "화면 맞춤 기준 배율";
+  el("zoom-level").title = state.fitPage ? "페이지 맞춤 기준 배율" : "읽기 너비 기준 배율";
   el("zoom-in").disabled = state.zoom >= 3;
   el("zoom-out").disabled = state.zoom <= 0.75;
 }
@@ -230,7 +351,14 @@ function fieldCard(key) {
     const val = state.doc.runs[variant]?.fields[key];
     const col = element("span", variant === state.model ? "active-comp" : "");
     col.dataset.column = variant;
-    const value = isPhoto() ? getName(labels.status, val) : fieldValue(key, val);
+    const actual = state.doc.annotations?.[key]?.predictions?.[variant];
+    const value = isPhoto()
+      ? actual
+        ? actual.value == null
+          ? "추출 보류"
+          : fieldValue(key, actual.value)
+        : getName(labels.status, val)
+      : fieldValue(key, val);
     col.append(
       element("span", "comp-name", labels.models[variant]),
       element("span", "comp-val", value),
@@ -321,6 +449,14 @@ function renderContent() {
   if (state.view === "text") showText(content);
   else {
     const fields = state.view === "errors" ? mismatch : fieldKeys();
+    if (fields.length) {
+      const header = element("div", "table-head");
+      header.append(
+        element("span", "", "필드"),
+        ...comparison().map((key) => element("span", "", labels.models[key])),
+      );
+      content.append(header);
+    }
     const list = element("div", "field-list");
     list.append(...fields.map(fieldCard));
     content.append(list);
@@ -449,11 +585,18 @@ function setDocument(doc) {
           : modelKeys()[0];
   state.view = "fields";
   state.zoom = 1;
+  state.fitPage = false;
   el("document-select").value = doc.id;
   for (const node of el("quick-cases").children)
     node.setAttribute("aria-pressed", String(node.dataset.case === doc.id));
   el("canvas-title").textContent = titleFor(doc);
-  el("doc-family").textContent = isPhoto() ? "실물 영수증" : getName(labels.families, doc.family);
+  const groupDocs = state.groups[state.group];
+  el("doc-position").textContent =
+    String(groupDocs.indexOf(doc) + 1).padStart(2, "0") +
+    " / " +
+    String(groupDocs.length).padStart(2, "0");
+  el("doc-collection").textContent = isPhoto() ? "실물 검증 자료" : labels.groups[state.group];
+  el("doc-family").textContent = getName(labels.families, doc.family);
   el("doc-quality").textContent = qualityFor(doc);
   const img = el("document-image");
   img.width = doc.width;
@@ -527,7 +670,10 @@ function setGroup(key) {
   const cases = featured(docs);
   el("quick-cases").replaceChildren(
     ...cases.map((doc) => {
-      const card = button("", "case", () => setDocument(doc));
+      const card = button("", "case", () => {
+        setDocument(doc);
+        el("case-dialog").close();
+      });
       card.dataset.case = doc.id;
       const thumb = element("span", "thumb");
       const img = element("img");
@@ -559,6 +705,7 @@ function photoDocument(raw, index) {
   const runFor = (values) => ({ regions: regionRows, fields: values, evidence, warnings: [] });
   return {
     ...raw,
+    annotations: raw.fields,
     title: raw.title ?? "실물 영수증 " + (raw.id?.split("-").pop() ?? index + 1),
     family: "receipt",
     image: new URL(raw.image, new URL("transfer/", location.href)).href,
@@ -607,12 +754,28 @@ async function init() {
     ),
   );
   selector.addEventListener("change", () => setGroup(selector.value));
-  el("document-select").addEventListener("change", (e) =>
-    setDocument(state.groups[state.group].find((doc) => doc.id === e.target.value)),
-  );
-  el("boxes-toggle").addEventListener("change", (e) => {
-    el("boxes").hidden = !e.target.checked;
+  el("document-select").addEventListener("change", (e) => {
+    setDocument(state.groups[state.group].find((doc) => doc.id === e.target.value));
+    if (el("case-dialog").open) el("case-dialog").close();
   });
+  el("boxes-toggle").addEventListener("change", updateSelection);
+  el("case-picker").disabled = false;
+  el("case-picker").addEventListener("click", () => el("case-dialog").showModal());
+  el("picker-close").addEventListener("click", () => el("case-dialog").close());
+  el("case-dialog").addEventListener("click", (e) => {
+    if (
+      e.target === el("case-dialog") &&
+      (e.clientX < el("case-dialog").getBoundingClientRect().left ||
+        e.clientX > el("case-dialog").getBoundingClientRect().right ||
+        e.clientY < el("case-dialog").getBoundingClientRect().top ||
+        e.clientY > el("case-dialog").getBoundingClientRect().bottom)
+    )
+      el("case-dialog").close();
+  });
+  el("doc-prev").addEventListener("click", () => stepDoc(-1));
+  el("doc-next").addEventListener("click", () => stepDoc(1));
+  el("next-issue").addEventListener("click", nextIssue);
+  el("document-image").addEventListener("load", paintCrop);
   for (const [key, label] of Object.entries(labels.views)) {
     const tab = button(label, "", () => {
       state.view = key;
@@ -625,11 +788,26 @@ async function init() {
   }
   el("zoom-out").addEventListener("click", () => changeZoom(state.zoom - 0.25));
   el("zoom-in").addEventListener("click", () => changeZoom(state.zoom + 0.25));
-  el("zoom-fit").addEventListener("click", () => changeZoom(1));
+  el("zoom-fit").addEventListener("click", () => {
+    state.fitPage = true;
+    changeZoom(1);
+  });
   new ResizeObserver(resizePaper).observe(el("stage"));
   el("loading").hidden = true;
   el("app").hidden = false;
-  setGroup(Object.keys(state.groups)[0]);
+  const requested = new URL(location.href).searchParams;
+  const firstGroup =
+    Object.entries(state.groups).find(([, docs]) =>
+      docs.some((doc) => doc.id === requested.get("doc")),
+    )?.[0] ?? Object.keys(state.groups)[0];
+  setGroup(firstGroup);
+  const doc = state.groups[firstGroup].find((doc) => doc.id === requested.get("doc"));
+  if (doc) {
+    if (state.doc !== doc) setDocument(doc);
+    if (modelKeys().includes(requested.get("model"))) state.model = requested.get("model");
+    renderRun(requested.get("field"));
+    revealBox();
+  }
 }
 init().catch((error) => {
   el("app").hidden = true;

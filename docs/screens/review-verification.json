@@ -1,0 +1,29 @@
+{
+  "chromium": "156.0.8078.79",
+  "synthetic_document_model_pairs": 208,
+  "synthetic_fields_compared_per_pair": 3,
+  "photo_examples": 2,
+  "photo_models": [
+    "v1",
+    "v2"
+  ],
+  "viewports_css_px_wide": [
+    360,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "verified_interactions": [
+    "modal keyboard activation, focus containment, Escape dismissal",
+    "case thumbnails, collection search, previous/next wrap",
+    "model pairs, exact displayed values, errors, metrics and region counts",
+    "pixel-for-pixel RGBA crop against original image, missing evidence state",
+    "zoom, fit, role filter, bidirectional region/field selection",
+    "one selected overlay by default, show/hide all",
+    "next discrepancy and canonical query",
+    "touch selection and keyboard focus on original evidence",
+    "photo source and reference boxes vs model-selected original-image coordinates",
+    "deep link to a real photographed date with mismatched prediction and correct reference"
+  ]
+}

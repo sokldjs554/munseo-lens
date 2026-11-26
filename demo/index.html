@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#f8f7f2" />
+    <meta name="theme-color" content="#17232c" />
     <meta
       name="description"
       content="영수증과 청구서의 모델별 추출값을 원본 이미지와 대조하는 한국어 문서 AI 검수 워크스페이스"
@@ -54,15 +54,28 @@
       </symbol>
     </svg>
     <a class="skip" href="#review">문서 검수로 건너뛰기</a>
-    <header>
-      <div class="mast wrap">
-        <a class="brand" href="#top"
+    <header class="command">
+      <div class="command-inner">
+        <a class="brand" href="./"
           ><span class="mark"
             ><svg class="icon"><use href="#i-lens" /></svg></span
-          ><span>문서렌즈</span><span class="brand-en" lang="en">Munseo Lens</span></a
+          ><strong>문서렌즈</strong><em lang="en">Munseo Lens</em></a
         >
-        <nav class="mast-nav" aria-label="주 메뉴">
-          <a href="#review" aria-current="page">검수실</a><a href="#benchmark">평가 지표</a
+        <span class="nav-divider"></span>
+        <button
+          id="case-picker"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="case-dialog"
+          disabled
+        >
+          <svg class="icon"><use href="#i-stacks" /></svg>문서 선택<span
+            aria-hidden="true"
+            class="chevron"
+          ></span>
+        </button>
+        <nav aria-label="작업 도구">
+          <a href="#benchmark">평가 지표</a><a href="study/">설계 비교</a
           ><a href="report.html">실험 보고서</a>
         </nav>
         <a class="live-link" href="live/"
@@ -70,49 +83,54 @@
         >
       </div>
     </header>
-    <main class="wrap">
-      <section class="intro">
+    <dialog id="case-dialog" aria-labelledby="picker-heading">
+      <header>
         <div>
-          <h1>문서 검수실<span>.</span></h1>
-          <p>문서 위에서 근거를 찾고, 두 모델이 읽은 값을 비교하세요.</p>
+          <small>문서렌즈</small>
+          <h2 id="picker-heading">검수 문서 선택</h2>
         </div>
-        <div class="source-chip"><i></i>저장된 추론 결과</div>
-      </section>
+        <button class="close-dialog" id="picker-close" aria-label="선택창 닫기">×</button>
+      </header>
+      <div class="collection">
+        <div class="picker-control">
+          <label for="collection-select">컬렉션</label><span class="sr" id="collection-count"></span
+          ><select id="collection-select"></select>
+        </div>
+        <div id="quick-cases" class="quick-cases"></div>
+        <div class="picker-control">
+          <label for="document-select">전체 문서</label
+          ><select id="document-select"></select>
+        </div>
+      </div>
+    </dialog>
+    <main>
       <p id="loading" role="status">검수 문서를 불러오고 있습니다.</p>
       <div id="app" hidden>
         <section id="review" class="workbench" aria-label="문서 검수 워크스페이스">
-          <section class="collection">
-            <div class="section-heading">
-              <h2>문서 컬렉션</h2>
-              <span id="collection-count" class="counter"></span>
-            </div>
-            <label class="sr" for="collection-select">문서 모음</label>
-            <select id="collection-select"></select>
-            <div id="quick-cases" class="quick-cases"></div>
-            <div class="all-samples">
-              <label for="document-select">전체 샘플 찾기</label
-              ><select id="document-select"></select>
-            </div>
-          </section>
           <section class="canvas-panel" aria-labelledby="canvas-title">
             <div class="canvas-head">
-              <div>
+              <div class="doc-summary">
                 <div class="canvas-label">
-                  <svg class="icon"><use href="#i-file" /></svg><span id="doc-family"></span
-                  ><span class="sep">/</span><span id="doc-quality"></span>
+                  <span id="doc-collection"></span><span class="divider">/</span
+                  ><span id="doc-family"></span><span class="divider">/</span
+                  ><span id="doc-quality"></span>
                 </div>
-                <h2 id="canvas-title"></h2>
+                <h1 id="canvas-title"></h1>
               </div>
-              <label class="toggle"
-                ><input id="boxes-toggle" type="checkbox" checked /><span aria-hidden="true"></span
-                >영역</label
-              >
+              <div class="case-stepper" role="group" aria-label="컬렉션 안에서 문서 이동">
+                <button id="doc-prev" aria-label="이전 문서" title="이전 문서">
+                  <span aria-hidden="true">‹</span></button
+                ><output id="doc-position"></output
+                ><button id="doc-next" aria-label="다음 문서" title="다음 문서">
+                  <span aria-hidden="true">›</span>
+                </button>
+              </div>
             </div>
             <div
               id="stage"
               class="stage"
               tabindex="0"
-              aria-label="원본 문서. 확대하면 스크롤로 이동할 수 있습니다."
+              aria-label="원본 문서. 스크롤로 이동할 수 있습니다."
             >
               <div id="stage-inner" class="stage-inner">
                 <div id="paper" class="paper">
@@ -122,36 +140,39 @@
               </div>
             </div>
             <div class="canvas-foot">
-              <div class="zoom" role="group" aria-label="원본 확대와 축소">
-                <button type="button" id="zoom-out" aria-label="축소">−</button
+              <div class="zoom" role="group" aria-label="원본 배율">
+                <button id="zoom-out" aria-label="축소">−</button
                 ><output id="zoom-level">100%</output
-                ><button type="button" id="zoom-in" aria-label="확대">+</button><b></b
-                ><button id="zoom-fit" type="button" title="화면 맞춤" aria-label="화면 맞춤">
+                ><button id="zoom-in" aria-label="확대">+</button><span></span
+                ><button id="zoom-fit" aria-label="화면 맞춤" title="화면 맞춤">
                   <svg class="icon"><use href="#i-frame" /></svg>
                 </button>
               </div>
               <span id="page-size"></span>
+              <label class="toggle"
+                ><input id="boxes-toggle" type="checkbox" /><span
+                  class="track"
+                  aria-hidden="true"
+                ></span
+                >전체 영역</label
+              >
             </div>
           </section>
           <section class="inspection" aria-labelledby="inspection-title">
-            <div class="inspection-head">
-              <div class="section-heading">
-                <h2 id="inspection-title">추출 결과 검수</h2>
-                <svg class="icon"><use href="#i-lens" /></svg>
-              </div>
-              <div
-                id="models"
-                class="model-group"
-                role="group"
-                aria-label="원본에 표시할 근거 모델"
-              ></div>
+            <div class="inspector-top">
+              <h2 id="inspection-title">필드 검수</h2>
+              <span class="stored">저장된 추론</span>
             </div>
-            <div id="views" class="views" role="group" aria-label="검수 항목"></div>
-            <div class="inspector-body" id="inspection-content"></div>
+            <div id="models" class="model-group" role="group" aria-label="검수 모델"></div>
             <div id="selection" class="selection" aria-live="polite"></div>
+            <div class="list-heading">
+              <div id="views" class="views" role="group" aria-label="검수 항목"></div>
+              <button id="next-issue" title="다음 불일치 필드 찾기">다음 불일치</button>
+            </div>
+            <div class="inspector-body" id="inspection-content"></div>
           </section>
         </section>
-        <div class="source-note" id="source-note"></div>
+        <div id="source-note" class="source-note"></div>
         <section class="benchmark" id="benchmark" aria-labelledby="bench-heading">
           <div class="bench-title">
             <svg class="icon"><use href="#i-chart" /></svg>
@@ -182,10 +203,10 @@
         </details>
       </div>
     </main>
-    <footer class="wrap">
-      <span class="foot-brand">문서렌즈 <span lang="en">Munseo Lens</span></span
-      ><a href="live/">내 문서 분석</a><a href="report.html">실험 보고서</a
-      ><a href="munseo-lens.zip" download>소스 ZIP</a>
+    <footer>
+      <span>문서렌즈 <em lang="en">Munseo Lens</em></span
+      ><a href="study/">설계 비교</a><a href="report.html">실험 보고서</a
+      ><a href="munseo-lens.zip" download>소스 ZIP</a><a href="live/">내 문서 분석</a>
     </footer>
   </body>
 </html>

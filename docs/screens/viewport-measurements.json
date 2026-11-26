@@ -1,0 +1,208 @@
+{
+  "chromium": "156.0.8078.79",
+  "device_scale_factor": 1,
+  "method": "Default document/zoom, page top, CSS pixels. Rectangle-edge cells hit-tested at midpoints. Paper includes its OCR annotations and excludes unrelated occluding UI. Midline is the horizontal centerline of the viewport-clipped image. Counts include only boxes hit on visible paper. No evaluator interaction beforehand.",
+  "before": [
+    {
+      "viewport_css_px": [
+        360,
+        800
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 308,
+      "rendered_image_height_css_px": 374.3,
+      "image_top_css_px": 372,
+      "visible_midline_width_css_px": 308,
+      "max_visible_row_width_css_px": 308,
+      "visible_paper_area_css_px2": 115293,
+      "visible_paper_viewport_pct": 40,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 91350,
+      "visible_annotation_boxes": 14,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 332.4,
+      "rendered_image_height_css_px": 404,
+      "image_top_css_px": 368.4,
+      "visible_midline_width_css_px": 332.4,
+      "max_visible_row_width_css_px": 332.4,
+      "visible_paper_area_css_px2": 134286,
+      "visible_paper_viewport_pct": 40.8,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 106410,
+      "visible_annotation_boxes": 14,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        768,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 367,
+      "rendered_image_height_css_px": 446,
+      "image_top_css_px": 399.9,
+      "visible_midline_width_css_px": 367,
+      "max_visible_row_width_css_px": 367,
+      "visible_paper_area_css_px2": 163693,
+      "visible_paper_viewport_pct": 23.7,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 129212,
+      "visible_annotation_boxes": 14,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        1024,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 376.8,
+      "rendered_image_height_css_px": 458,
+      "image_top_css_px": 261.4,
+      "visible_midline_width_css_px": 376.8,
+      "max_visible_row_width_css_px": 376.8,
+      "visible_paper_area_css_px2": 172587,
+      "visible_paper_viewport_pct": 18.7,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 135859,
+      "visible_annotation_boxes": 14,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 363.7,
+      "rendered_image_height_css_px": 442,
+      "image_top_css_px": 296,
+      "visible_midline_width_css_px": 363.7,
+      "max_visible_row_width_css_px": 363.7,
+      "visible_paper_area_css_px2": 160736,
+      "visible_paper_viewport_pct": 12.4,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 126180,
+      "visible_annotation_boxes": 14,
+      "horizontal_page_overflow": false
+    }
+  ],
+  "after": [
+    {
+      "viewport_css_px": [
+        360,
+        800
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 334,
+      "rendered_image_height_css_px": 405.9,
+      "image_top_css_px": 127,
+      "visible_midline_width_css_px": 334,
+      "max_visible_row_width_css_px": 334,
+      "visible_paper_area_css_px2": 123914,
+      "visible_paper_viewport_pct": 43,
+      "visible_share_of_whole_paper_pct": 91.4,
+      "paper_outside_annotation_boxes_css_px2": 122779,
+      "visible_annotation_boxes": 1,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 364,
+      "rendered_image_height_css_px": 442.4,
+      "image_top_css_px": 127,
+      "visible_midline_width_css_px": 364,
+      "max_visible_row_width_css_px": 364,
+      "visible_paper_area_css_px2": 142728,
+      "visible_paper_viewport_pct": 43.4,
+      "visible_share_of_whole_paper_pct": 88.6,
+      "paper_outside_annotation_boxes_css_px2": 141389,
+      "visible_annotation_boxes": 1,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        768,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 402,
+      "rendered_image_height_css_px": 488.6,
+      "image_top_css_px": 237.7,
+      "visible_midline_width_css_px": 402,
+      "max_visible_row_width_css_px": 402,
+      "visible_paper_area_css_px2": 196408,
+      "visible_paper_viewport_pct": 28.4,
+      "visible_share_of_whole_paper_pct": 100,
+      "paper_outside_annotation_boxes_css_px2": 193698,
+      "visible_annotation_boxes": 1,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        1024,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 609,
+      "rendered_image_height_css_px": 740.2,
+      "image_top_css_px": 167,
+      "visible_midline_width_css_px": 609,
+      "max_visible_row_width_css_px": 609,
+      "visible_paper_area_css_px2": 399504,
+      "visible_paper_viewport_pct": 43.3,
+      "visible_share_of_whole_paper_pct": 88.6,
+      "paper_outside_annotation_boxes_css_px2": 394920,
+      "visible_annotation_boxes": 1,
+      "horizontal_page_overflow": false
+    },
+    {
+      "viewport_css_px": [
+        1440,
+        900
+      ],
+      "document_id": "studio-statement",
+      "rendered_image_width_css_px": 610,
+      "rendered_image_height_css_px": 741.4,
+      "image_top_css_px": 167,
+      "visible_midline_width_css_px": 610,
+      "max_visible_row_width_css_px": 610,
+      "visible_paper_area_css_px2": 400160,
+      "visible_paper_viewport_pct": 30.9,
+      "visible_share_of_whole_paper_pct": 88.5,
+      "paper_outside_annotation_boxes_css_px2": 395106,
+      "visible_annotation_boxes": 1,
+      "horizontal_page_overflow": false
+    }
+  ],
+  "desktop_change": {
+    "midline_width_css_px": 246.3,
+    "paper_area_ratio": 2.49,
+    "visible_annotation_box_delta": -13
+  },
+  "source_sha256": {
+    "before": {
+      "index.html": "ffd975acbcecf194ceae4f61255c75cc5f7c652930df409961e21f23fec9d21b",
+      "review.js": "23561d370592938ec3e56beb493ca08b637bff87b940031a78f219a867dd0d49",
+      "style.css": "8893598be47aa5d02cb5e90f7b293ad292d9d97a4a5b16d5b7b1fed4f17fd656",
+      "showcase/studio-statement.png": "eb3bff418e8b2bc91b9dcb27d3ca4fd13e8410c6b3e663e5980582ea1326e666"
+    },
+    "after": {
+      "index.html": "be4f7e1640430522a7e10d4a0e5092e96b26e95db73f05c759b6c8ba428347c8",
+      "review.js": "56cab2783857f47d2ebd2686387f4793b8391ffb667bba749f8ff7bd848d92c5",
+      "style.css": "e1ebe5deaa76113bf4f0854212b78a973547a6f04de60c61aadd605d8c4b957d",
+      "showcase/studio-statement.png": "eb3bff418e8b2bc91b9dcb27d3ca4fd13e8410c6b3e663e5980582ea1326e666"
+    }
+  }
+}
