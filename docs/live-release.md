@@ -14,6 +14,13 @@
 | 모바일에서 처음 열기 | [업로드 대기 화면](screens/live-v22/before-mobile.png) | [저장된 할인 영수증](screens/live-v22/after-mobile.png) |
 | 모바일에서 할인 영수증의 결제액 선택 | [기존 원문 링크를 누른 직후](screens/live-v22/before-photo-mobile.png) | [새 화면에서 금액을 누른 직후](screens/live-v22/after-photo-mobile.png) |
 
+같은 할인 영수증에서 금액을 누른 직후의 모바일 화면이다. 왼쪽은 v2.1.0, 오른쪽은 v2.2.0이다. 이미지를 누르면 원래 크기로 열린다.
+
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:720px">
+<figure style="margin:0"><figcaption>수정 전 · 확대 조각만 보임</figcaption><a href="screens/live-v22/before-photo-mobile.png"><img src="screens/live-v22/before-photo-mobile.png" alt="기존 화면. 합계 값과 확대 조각이 보이지만 영수증의 합계 줄은 화면 위로 사라졌다." width="390" height="844" style="width:100%;height:auto" loading="lazy"></a></figure>
+<figure style="margin:0"><figcaption>수정 후 · 원본 줄과 값 함께 표시</figcaption><a href="screens/live-v22/after-photo-mobile.png"><img src="screens/live-v22/after-photo-mobile.png" alt="개편 화면. 원본 영수증의 합계 줄과 선택된 15,000원, 아래의 확대 근거가 함께 보인다." width="390" height="844" style="width:100%;height:auto" loading="lazy"></a></figure>
+</div>
+
 ## 어떤 자료로 검증했나
 
 | 직접 열 수 있는 문서 | 기대 동작 | 저장한 실행 결과 |
@@ -30,6 +37,10 @@
 기존 공개 버전에서는 모바일에서 할인 영수증의 금액 링크를 눌렀을 때 원본 강조 줄의 가시 면적이 0%였다. 새 화면의 로컬 배포 검사에서는 원본 강조 줄·선택 필드·확대 조각이 각각 100% 표시됐다. 같은 390 × 844 화면에서 클릭 직후 측정했고, 중간에 스크롤을 추가하지 않았다. DOM 요소가 있다고 판정하는 데 그치지 않고 화면 위에서 실제로 보이는 사각형과 가려짐을 검사했다. [기존 공개 페이지의 클릭 측정](screens/live-v22/before-host-interaction.json) · [로컬 배포 전 반복 검사 원본](screens/live-v22/local.json)
 
 Chromium에서 네 예제를 PC에서 각각 두 번, 모바일에서 각각 한 번 저장 결과로 열고 실제 엔진으로 다시 실행했다. 필드 값, 경고, 근거 인덱스와 원본 상자, 확대 조각의 픽셀을 비교했다. 360 × 640에서도 세 필드를 눌러 가시성을 확인했다. 첫 화면에서 엔진을 내려받지 않는지, 첫 직접 실행에 준비 진행 상태가 뜨는지, 예제를 빠르게 바꾸거나 실패 응답이 뒤늦게 와도 이전 결과와 좌표가 남지 않는지도 검사했다. [검사 코드](../tests/live_workbench.py) · [금액 충돌의 모바일 화면](screens/live-v22/after-conflict-mobile.png)
+
+공개 주소에서도 같은 네 건을 저장 결과로 12회, 직접 추론으로 12회 검사했다. 네 문서의 값, 경고, 근거 인덱스와 원본 상자가 저장 결과와 일치했고, 모바일에서 결제액을 누른 뒤 강조 줄과 필드 값, 확대 조각이 모두 화면 안에 남았다. 첫 다운로드 진행 표시, 파일 교체, 빈 파일·손상 이미지 처리, 지연된 이전 응답과 네트워크 오류 후 복구도 확인했다. PC와 모바일 크기는 Chromium의 실제 브라우저 창 및 터치 에뮬레이션으로 검사했다. [공개 주소에서 얻은 반복 검사 JSON](screens/live-v22/hosted.json)
+
+공개 검사는 Sites 배포 5에서 수행해 이 기록과 화면 비교를 v2.2.0 최종 보고에 포함했다. 두 빌드의 검수기 HTML·스타일·스크립트·예제 및 런타임 목록 8개가 같은 SHA-256이라는 점을 확인했다. 동결된 예제는 브라우저 UI에서 내려받은 원본 JSON이다. 새 추론의 시간은 기기와 캐시 상태에 따라 달라진다.
 
 ## 사용한 모델과 실험
 
