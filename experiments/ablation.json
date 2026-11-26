@@ -1,0 +1,46 @@
+[
+  {
+    "layout_model": "baseline",
+    "parser": "baseline",
+    "field_correct": {
+      "issuer": 30,
+      "date": 36,
+      "amount": 30
+    },
+    "documents": 48,
+    "field_em": 0.6666666666666666
+  },
+  {
+    "layout_model": "baseline",
+    "parser": "improved",
+    "field_correct": {
+      "issuer": 30,
+      "date": 41,
+      "amount": 32
+    },
+    "documents": 48,
+    "field_em": 0.7152777777777778
+  },
+  {
+    "layout_model": "improved",
+    "parser": "baseline",
+    "field_correct": {
+      "issuer": 30,
+      "date": 36,
+      "amount": 30
+    },
+    "documents": 48,
+    "field_em": 0.6666666666666666
+  },
+  {
+    "layout_model": "improved",
+    "parser": "improved",
+    "field_correct": {
+      "issuer": 30,
+      "date": 41,
+      "amount": 32
+    },
+    "documents": 48,
+    "field_em": 0.7152777777777778
+  }
+]

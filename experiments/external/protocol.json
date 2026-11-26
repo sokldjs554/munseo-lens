@@ -1,0 +1,20 @@
+{
+  "dataset": "HumynLabs/Korean_Receipts_Dataset",
+  "revision": "656cef561f4b8ff22e46d6785bc2807e78af99a1",
+  "selection": "First five .JPEG filenames in ascending lexicographic order at the pinned revision, with no substitutions.",
+  "filenames": [
+    "Kgen_Korean Receipts_1005_1.JPEG",
+    "Kgen_Korean Receipts_1005_10.JPEG",
+    "Kgen_Korean Receipts_1005_11.JPEG",
+    "Kgen_Korean Receipts_1005_12.JPEG",
+    "Kgen_Korean Receipts_1005_13.JPEG"
+  ],
+  "fields": {
+    "date": "Transaction date on receipt as YYYY-MM-DD (20YY for a two-digit printed year).",
+    "total": "Explicit final transaction total, amount due, or amount paid after discounts, in integer KRW. Omit cash tendered, change, subtotals and tax components."
+  },
+  "scoring": "Single visually annotated reference per field before inference. Mark unavailable for missing or illegible values; exclude only that field from its denominator. Exact canonical value match. No selection or parameter changes after inspecting predictions.",
+  "variant": "int8",
+  "model_sha256": "43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd",
+  "kor_sha256": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2"
+}

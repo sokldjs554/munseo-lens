@@ -1,0 +1,888 @@
+{
+  "protocol": "Loopback HTTP/1.0; concurrency 1; 1 warm-up per backend, 12 pages x 3 rounds per backend, rotating backend order. PNG bytes in memory through full JSON read; excludes model load, response parsing, training and WAN.",
+  "cpu_threads": 1,
+  "stats": {
+    "baseline": {
+      "p50_ms": 139.6017075,
+      "p95_ms": 168.98800625
+    },
+    "improved": {
+      "p50_ms": 138.8821795,
+      "p95_ms": 175.8543075
+    },
+    "onnx": {
+      "p50_ms": 140.20779,
+      "p95_ms": 159.8192965
+    },
+    "int8": {
+      "p50_ms": 139.5792905,
+      "p95_ms": 168.47389900000002
+    }
+  },
+  "requests": [
+    {
+      "id": "test-invoice-000",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 194.284238
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 148.757498
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 143.699033
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 158.836121
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 152.490829
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 154.113008
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 159.468603
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 159.990045
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 158.710658
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 144.863333
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 161.023806
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 162.710512
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 142.649576
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 144.535992
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 126.2331
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 121.137088
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 117.729684
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 123.94706
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 133.284456
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 117.884305
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 159.203915
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 155.10731
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 165.534615
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 163.671832
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 150.251867
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 138.72534
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 125.31904
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 129.317154
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 119.77054
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 115.303415
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 114.220393
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 113.841791
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 112.146217
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 108.669449
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 101.134749
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 124.766259
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 153.401655
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 158.973615
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 197.087884
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 154.358613
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 139.859003
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 121.909109
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 127.449823
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 119.423626
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 1,
+      "variant": "int8",
+      "ms": 163.022089
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 1,
+      "variant": "baseline",
+      "ms": 150.762482
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 1,
+      "variant": "improved",
+      "ms": 143.210762
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 1,
+      "variant": "onnx",
+      "ms": 143.081894
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 171.996229
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 148.675772
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 158.587858
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 157.555596
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 144.920778
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 149.323037
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 144.698345
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 142.250303
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 150.928441
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 184.936529
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 159.720765
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 162.356341
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 133.110751
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 134.317228
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 129.727754
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 131.373828
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 120.252627
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 123.928646
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 116.485329
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 117.536891
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 152.870409
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 148.589178
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 153.474964
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 187.428543
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 129.106827
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 137.217234
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 123.373535
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 130.392029
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 115.31581
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 121.658913
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 116.246307
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 126.911219
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 99.59449
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 109.258837
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 94.406109
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 96.447164
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 133.440772
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 136.353544
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 139.844334
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 153.209482
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 130.882595
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 112.356243
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 111.973908
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 125.00449
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 2,
+      "variant": "baseline",
+      "ms": 139.359081
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 2,
+      "variant": "improved",
+      "ms": 147.402867
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 2,
+      "variant": "onnx",
+      "ms": 138.482658
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 2,
+      "variant": "int8",
+      "ms": 146.387312
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 154.984843
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 177.291751
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 149.478566
+    },
+    {
+      "id": "test-invoice-000",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 154.214128
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 142.623409
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 141.197936
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 207.107825
+    },
+    {
+      "id": "test-invoice-001",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 168.912141
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 158.962189
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 150.187793
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 156.501449
+    },
+    {
+      "id": "test-invoice-002",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 148.974727
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 139.242877
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 129.831682
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 125.024583
+    },
+    {
+      "id": "test-invoice-003",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 146.732074
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 122.713
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 123.591576
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 121.735487
+    },
+    {
+      "id": "test-invoice-004",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 119.992006
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 160.432862
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 161.539179
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 153.528091
+    },
+    {
+      "id": "test-invoice-005",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 156.169422
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 129.158925
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 126.045702
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 123.282268
+    },
+    {
+      "id": "test-receipt-000",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 125.563587
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 111.758841
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 119.054014
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 116.63233
+    },
+    {
+      "id": "test-receipt-001",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 122.221129
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 106.635908
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 109.384943
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 111.484129
+    },
+    {
+      "id": "test-receipt-002",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 138.521482
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 158.583586
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 133.843947
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 133.453212
+    },
+    {
+      "id": "test-receipt-003",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 140.556577
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 132.192467
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 121.178587
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 155.275445
+    },
+    {
+      "id": "test-receipt-004",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 119.953506
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 3,
+      "variant": "improved",
+      "ms": 150.297434
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 3,
+      "variant": "onnx",
+      "ms": 144.714468
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 3,
+      "variant": "int8",
+      "ms": 140.433241
+    },
+    {
+      "id": "test-receipt-005",
+      "repeat": 3,
+      "variant": "baseline",
+      "ms": 145.642249
+    }
+  ]
+}

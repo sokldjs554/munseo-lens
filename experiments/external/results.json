@@ -1,0 +1,46 @@
+{
+  "variant": "int8",
+  "model_sha256": "43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd",
+  "pipeline_source_sha256": "7bb74261052e52c1d23f64c7a45f2efa27d233a90476a3f10c66958a6778e575",
+  "tesseract": "tesseract 5.5.0",
+  "onnxruntime": "1.21.0",
+  "summary": {
+    "date": {
+      "correct": 0,
+      "denominator": 5,
+      "accuracy": 0.0
+    },
+    "total": {
+      "correct": 0,
+      "denominator": 5,
+      "accuracy": 0.0
+    }
+  },
+  "rows": [
+    {
+      "filename": "Kgen_Korean Receipts_1005_1.JPEG",
+      "date": "abstained_reference_seen",
+      "total": "abstained_reference_seen"
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_10.JPEG",
+      "date": "abstained_reference_unseen",
+      "total": "abstained_reference_unseen"
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_11.JPEG",
+      "date": "abstained_reference_unseen",
+      "total": "abstained_reference_unseen"
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_12.JPEG",
+      "date": "abstained_reference_unseen",
+      "total": "abstained_reference_unseen"
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_13.JPEG",
+      "date": "abstained_reference_seen",
+      "total": "abstained_reference_unseen"
+    }
+  ]
+}

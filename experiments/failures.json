@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "test-receipt-000",
+    "family": "receipt",
+    "quality": "clean",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 73,
+      "edits": 7,
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 1,
+      "field_fp": 0,
+      "field_fn": 1,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-001",
+    "family": "receipt",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 60,
+      "edits": 1,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-003",
+    "family": "receipt",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 82,
+      "edits": 3,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-004",
+    "family": "receipt",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 56,
+      "edits": 3,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-005",
+    "family": "receipt",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "date",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 15,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-007",
+    "family": "receipt",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 58,
+      "edits": 6,
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "title_tp": 0,
+      "title_fp": 0,
+      "title_fn": 1,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-008",
+    "family": "receipt",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 81,
+      "edits": 3,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-009",
+    "family": "receipt",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 70,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-010",
+    "family": "receipt",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [
+        "date"
+      ],
+      "onnx": [
+        "date"
+      ],
+      "int8": [
+        "date"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 83,
+      "edits": 4,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-011",
+    "family": "receipt",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 82,
+      "edits": 3,
+      "tp": 7,
+      "fp": 1,
+      "fn": 1,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 1,
+      "total_fp": 1,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-013",
+    "family": "receipt",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "date"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 58,
+      "edits": 3,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-014",
+    "family": "receipt",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [
+        "date"
+      ],
+      "onnx": [
+        "date"
+      ],
+      "int8": [
+        "date"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 69,
+      "edits": 2,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-015",
+    "family": "receipt",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 69,
+      "edits": 2,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-016",
+    "family": "receipt",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [
+        "date"
+      ],
+      "onnx": [
+        "date"
+      ],
+      "int8": [
+        "date"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 83,
+      "edits": 4,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-017",
+    "family": "receipt",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 68,
+      "edits": 6,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-019",
+    "family": "receipt",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 82,
+      "edits": 10,
+      "tp": 6,
+      "fp": 1,
+      "fn": 2,
+      "title_tp": 0,
+      "title_fp": 0,
+      "title_fn": 1,
+      "field_tp": 1,
+      "field_fp": 1,
+      "field_fn": 1,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-020",
+    "family": "receipt",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 68,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-receipt-021",
+    "family": "receipt",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 57,
+      "edits": 1,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-022",
+    "family": "receipt",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 2,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-receipt-023",
+    "family": "receipt",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "date"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 58,
+      "edits": 3,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-000",
+    "family": "invoice",
+    "quality": "clean",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-001",
+    "family": "invoice",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-003",
+    "family": "invoice",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 63,
+      "edits": 5,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-invoice-004",
+    "family": "invoice",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "date",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "date",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "date",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "date",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 77,
+      "edits": 21,
+      "tp": 4,
+      "fp": 1,
+      "fn": 3,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 1,
+      "field_fp": 0,
+      "field_fn": 1,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 0,
+      "total_fp": 1,
+      "total_fn": 1,
+      "issuer": 0,
+      "date": 0,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-005",
+    "family": "invoice",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 74,
+      "edits": 5,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-007",
+    "family": "invoice",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "amount"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 89,
+      "edits": 12,
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 1,
+      "field_fp": 1,
+      "field_fn": 1,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 2,
+      "total_tp": 1,
+      "total_fp": 1,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-008",
+    "family": "invoice",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [
+        "date"
+      ],
+      "onnx": [
+        "date"
+      ],
+      "int8": [
+        "date"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 62,
+      "edits": 2,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-009",
+    "family": "invoice",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [
+        "date",
+        "amount"
+      ],
+      "improved": [
+        "date",
+        "amount"
+      ],
+      "onnx": [
+        "date",
+        "amount"
+      ],
+      "int8": [
+        "date",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 63,
+      "edits": 11,
+      "tp": 5,
+      "fp": 1,
+      "fn": 1,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 1,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 1,
+      "total_fp": 1,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-010",
+    "family": "invoice",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 93,
+      "edits": 2,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-011",
+    "family": "invoice",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer"
+      ],
+      "improved": [
+        "issuer"
+      ],
+      "onnx": [
+        "issuer"
+      ],
+      "int8": [
+        "issuer"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 77,
+      "edits": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-012",
+    "family": "invoice",
+    "quality": "clean",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-013",
+    "family": "invoice",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 74,
+      "edits": 2,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-014",
+    "family": "invoice",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 79,
+      "edits": 17,
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "title_tp": 0,
+      "title_fp": 0,
+      "title_fn": 1,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 0,
+      "total_fp": 0,
+      "total_fn": 1,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-015",
+    "family": "invoice",
+    "quality": "blur",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 76,
+      "edits": 1,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-invoice-016",
+    "family": "invoice",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 63,
+      "edits": 17,
+      "tp": 3,
+      "fp": 1,
+      "fn": 3,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 1,
+      "field_fp": 0,
+      "field_fn": 1,
+      "item_tp": 1,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 0,
+      "total_fp": 1,
+      "total_fn": 1,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-017",
+    "family": "invoice",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [],
+      "improved": [],
+      "onnx": [],
+      "int8": []
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 62,
+      "edits": 2,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 1,
+      "whole_document_exact": 1
+    }
+  },
+  {
+    "id": "test-invoice-018",
+    "family": "invoice",
+    "quality": "clean",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 65,
+      "edits": 1,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-019",
+    "family": "invoice",
+    "quality": "skew",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 94,
+      "edits": 13,
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 1,
+      "field_fp": 2,
+      "field_fn": 1,
+      "item_tp": 3,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 0,
+      "total_fp": 0,
+      "total_fn": 1,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-020",
+    "family": "invoice",
+    "quality": "small_print",
+    "wrong_fields": {
+      "baseline": [
+        "date"
+      ],
+      "improved": [
+        "date"
+      ],
+      "onnx": [
+        "date"
+      ],
+      "int8": [
+        "date"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 62,
+      "edits": 2,
+      "tp": 5,
+      "fp": 1,
+      "fn": 1,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 1,
+      "item_fp": 0,
+      "item_fn": 1,
+      "total_tp": 1,
+      "total_fp": 1,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 0,
+      "amount": 1,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-022",
+    "family": "invoice",
+    "quality": "occlusion",
+    "wrong_fields": {
+      "baseline": [
+        "amount"
+      ],
+      "improved": [
+        "amount"
+      ],
+      "onnx": [
+        "amount"
+      ],
+      "int8": [
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 93,
+      "edits": 4,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 4,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 1,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  },
+  {
+    "id": "test-invoice-023",
+    "family": "invoice",
+    "quality": "low_res",
+    "wrong_fields": {
+      "baseline": [
+        "issuer",
+        "date",
+        "amount"
+      ],
+      "improved": [
+        "issuer",
+        "amount"
+      ],
+      "onnx": [
+        "issuer",
+        "amount"
+      ],
+      "int8": [
+        "issuer",
+        "amount"
+      ]
+    },
+    "improved_counts": {
+      "documents": 1,
+      "chars": 63,
+      "edits": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "title_tp": 1,
+      "title_fp": 0,
+      "title_fn": 0,
+      "field_tp": 2,
+      "field_fp": 0,
+      "field_fn": 0,
+      "item_tp": 2,
+      "item_fp": 0,
+      "item_fn": 0,
+      "total_tp": 1,
+      "total_fp": 0,
+      "total_fn": 0,
+      "issuer": 0,
+      "date": 1,
+      "amount": 0,
+      "whole_document_exact": 0
+    }
+  }
+]

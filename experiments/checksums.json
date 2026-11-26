@@ -1,0 +1,15 @@
+{
+  "models/baseline.pt": "092bd2cd22263cf7ac5b278da1f09af82676f179c5acf2219e0a0a2e76300904",
+  "models/improved.pt": "5bef5626fda44860e9505327eaa282ef29b532bc3e3db2127d4ce17dbf3d612d",
+  "models/layout.int8.onnx": "43b12c0eb7efafa7eb20005572fc1a1fa61cf2ed1ccbdc9c8dec923a140b03dd",
+  "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028",
+  "experiments/predictions.json": "2e4ca60b5aed5e00525cd94fc962d4ab1d277dab046b26bac981e65676b6a65e",
+  "experiments/metrics.json": "aac0f5bef68558a70f033dd9e2ff4c3c103052ad9cadf2503a68e8dd2a556486",
+  "experiments/model_training.json": "348e467c5484a8577168a95674ff2efdb5af5c28e6dde65d817ebba1d2732924",
+  "demo/results.json": "a2f76e62ddc1261c0a8bd57cb8f1e8736b8d5b71daa02d220adfd4ae4ec10024",
+  "data/manifest.json": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+  "assets/tessdata/kor.traineddata": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+  "experiments/external/results.json": "97d783f6210faed2d87586c3644b5dfb7c83032cbf68f2561b1010042212373a",
+  "experiments/model_triton_smoke.json": "756f5b932b10b75e59654189111851177444c7a264c60ae131b78a7908a1c253",
+  "experiments/http_benchmark.json": "0b4c91fb2a488dc9c5a7d534f8bd27c2b4ff1eec21cfd6105ec3e5192d5541a0"
+}

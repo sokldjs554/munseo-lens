@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "date_kst": "2026-11-26",
+  "unit_and_integration": {
+    "runner": "CPython 3.12.14 / pytest 9.2.0",
+    "passed": 14,
+    "passed_subtests": 252,
+    "scope": "data labels and split integrity, metrics, model inputs and runtimes, Tesseract, PDF, key fields, flags, HTTP"
+  },
+  "rerun": {
+    "commands": [
+      "python train.py",
+      "python evaluate.py"
+    ],
+    "byte_identical": [
+      "models/baseline.pt",
+      "models/improved.pt",
+      "models/layout.int8.onnx",
+      "models/layout.onnx",
+      "experiments/predictions.json",
+      "experiments/metrics.json",
+      "experiments/model_training.json",
+      "demo/results.json"
+    ],
+    "timings_may_vary": true
+  },
+  "browser": {
+    "build": "Chromium 156.0.8078.79",
+    "automated_mode": "Chromium requests fulfilled from the release static directory",
+    "documents": 48,
+    "variants_per_document": 3,
+    "viewport_widths": [
+      360,
+      390,
+      768,
+      1440
+    ],
+    "touch_emulation": "390 × 844, error card to amount evidence",
+    "screenshots": [
+      "docs/screens/desktop.png",
+      "docs/screens/mobile.png"
+    ]
+  },
+  "public_browser": {
+    "url": "https://munseo-lens-lab.ykh13571.chatgpt.site/",
+    "checked": "Opened the deployed site in shared Chrome, selected test-receipt-004, and confirmed the improved error view showed 1500 vs reference 18600. Full browser regression used the release directory. Managed local preview relay was unavailable."
+  },
+  "external_evaluation": {
+    "repeated": 2,
+    "result": "byte-identical"
+  },
+  "compute": "CPU only. No GPU TensorRT/vLLM run."
+}
