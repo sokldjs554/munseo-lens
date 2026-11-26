@@ -1,0 +1,76 @@
+{
+  "split": "synthetic test",
+  "ocr": "frozen v1 ONNX predictions on 48 final pages",
+  "exact_value_in_proposals": {
+    "issuer": 34,
+    "date": 44,
+    "amount": 32
+  },
+  "results": {
+    "v1_rules": {
+      "documents": 48,
+      "correct": 103,
+      "total": 144,
+      "field_em": 0.7152777777777778,
+      "per_field_correct": {
+        "issuer": 30,
+        "date": 41,
+        "amount": 32
+      },
+      "all_fields_correct": 16,
+      "abstentions": 30
+    },
+    "proposal_role_confidence": {
+      "documents": 48,
+      "correct": 74,
+      "total": 144,
+      "field_em": 0.5138888888888888,
+      "per_field_correct": {
+        "issuer": 0,
+        "date": 44,
+        "amount": 30
+      },
+      "all_fields_correct": 0,
+      "abstentions": 6
+    },
+    "neural_no_augmentation": {
+      "documents": 48,
+      "correct": 106,
+      "total": 144,
+      "field_em": 0.7361111111111112,
+      "per_field_correct": {
+        "issuer": 33,
+        "date": 43,
+        "amount": 30
+      },
+      "all_fields_correct": 21,
+      "abstentions": 30
+    },
+    "neural_augmented": {
+      "documents": 48,
+      "correct": 107,
+      "total": 144,
+      "field_em": 0.7430555555555556,
+      "per_field_correct": {
+        "issuer": 33,
+        "date": 44,
+        "amount": 30
+      },
+      "all_fields_correct": 20,
+      "abstentions": 30
+    },
+    "v1_fill_missing_with_neural": {
+      "documents": 48,
+      "correct": 109,
+      "total": 144,
+      "field_em": 0.7569444444444444,
+      "per_field_correct": {
+        "issuer": 33,
+        "date": 44,
+        "amount": 32
+      },
+      "all_fields_correct": 21,
+      "abstentions": 24
+    }
+  }
+}

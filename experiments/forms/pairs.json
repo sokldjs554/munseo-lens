@@ -1,0 +1,3140 @@
+{
+  "transitions": {
+    "empty_to_empty": 24,
+    "exact_to_exact": 103,
+    "wrong_to_wrong": 11,
+    "empty_to_exact": 6
+  },
+  "cases": [
+    {
+      "id": "test-receipt-000",
+      "quality": "clean",
+      "family": "receipt",
+      "fields": {
+        "issuer": "누리서림",
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 463.80344499993953,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-001",
+      "quality": "skew",
+      "family": "receipt",
+      "fields": {
+        "issuer": "바람문방",
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 375.411252000049,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2025-05-14",
+          "amount": "210000"
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-05-14",
+          "amount": "210000"
+        },
+        "resized_rules": {
+          "issuer": "바람문방",
+          "date": "2025-05-14",
+          "amount": "210000"
+        },
+        "resized_learned": {
+          "issuer": "바람문방",
+          "date": "2025-05-14",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": "2025-05-14",
+          "amount": "210000"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-002",
+      "quality": "small_print",
+      "family": "receipt",
+      "fields": {
+        "issuer": "다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 327.02173999996376,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "다솜상사",
+          "date": "2023-01-08",
+          "amount": "32200"
+        },
+        "native_learned": {
+          "issuer": "다솜상사",
+          "date": "2023-01-08",
+          "amount": "32200"
+        },
+        "resized_rules": {
+          "issuer": "다솜상사",
+          "date": "2023-01-08",
+          "amount": "32200"
+        },
+        "resized_learned": {
+          "issuer": "다솜상사",
+          "date": "2023-01-08",
+          "amount": "32200"
+        },
+        "native_hybrid": {
+          "issuer": "다솜상사",
+          "date": "2023-01-08",
+          "amount": "32200"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-003",
+      "quality": "blur",
+      "family": "receipt",
+      "fields": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 403.98743500009004,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "마루기획",
+          "date": "2024-06-14",
+          "amount": "265700"
+        },
+        "native_learned": {
+          "issuer": "마루기획",
+          "date": "2024-06-14",
+          "amount": "265700"
+        },
+        "resized_rules": {
+          "issuer": "마루기획",
+          "date": "2024-06-14",
+          "amount": "265700"
+        },
+        "resized_learned": {
+          "issuer": "마루기획",
+          "date": "2024-06-14",
+          "amount": "265700"
+        },
+        "native_hybrid": {
+          "issuer": "마루기획",
+          "date": "2024-06-14",
+          "amount": "265700"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-004",
+      "quality": "occlusion",
+      "family": "receipt",
+      "fields": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": "18600"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        }
+      },
+      "ms": 352.95639700007087,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람문방",
+          "date": "2023-12-29",
+          "amount": "1500"
+        },
+        "native_learned": {
+          "issuer": "바람문방",
+          "date": "2023-12-29",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "바람문방",
+          "date": "2023-12-29",
+          "amount": "1500"
+        },
+        "resized_learned": {
+          "issuer": "바람문방",
+          "date": "2023-12-29",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "바람문방",
+          "date": "2023-12-29",
+          "amount": "1500"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-005",
+      "quality": "low_res",
+      "family": "receipt",
+      "fields": {
+        "issuer": "구름서점",
+        "date": "2025-07-26",
+        "amount": "192100"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 439.90263900013815,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2025-07-26",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "구름서점",
+          "date": "2025-07-26",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "구름서점",
+          "date": "2025-07-26",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "구름서점",
+          "date": "2025-07-26",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "구름서점",
+          "date": "2025-07-26",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-receipt-006",
+      "quality": "clean",
+      "family": "receipt",
+      "fields": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 620.3981869998643,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "native_learned": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "resized_rules": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "resized_learned": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "native_hybrid": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-007",
+      "quality": "skew",
+      "family": "receipt",
+      "fields": {
+        "issuer": "누리문방",
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 509.41271100009544,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "누리문방        0",
+          "date": "2025-04-20",
+          "amount": "100600"
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-04-20",
+          "amount": "100600"
+        },
+        "resized_rules": {
+          "issuer": "누리문방",
+          "date": "2025-04-20",
+          "amount": "100600"
+        },
+        "resized_learned": {
+          "issuer": "누리문방",
+          "date": "2025-04-20",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "누리문방        0",
+          "date": "2025-04-20",
+          "amount": "100600"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-008",
+      "quality": "small_print",
+      "family": "receipt",
+      "fields": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 318.6184360001789,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "초롱제작소",
+          "date": "2024-03-02",
+          "amount": "158100"
+        },
+        "native_learned": {
+          "issuer": "초롱제작소",
+          "date": "2024-03-02",
+          "amount": "158100"
+        },
+        "resized_rules": {
+          "issuer": "초롱제작소",
+          "date": "2024-03-02",
+          "amount": "158100"
+        },
+        "resized_learned": {
+          "issuer": "초롱제작소",
+          "date": "2024-03-02",
+          "amount": "158100"
+        },
+        "native_hybrid": {
+          "issuer": "초롱제작소",
+          "date": "2024-03-02",
+          "amount": "158100"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-009",
+      "quality": "blur",
+      "family": "receipt",
+      "fields": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 364.5573210001203,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "산들제작소",
+          "date": "2025-06-02",
+          "amount": "102700"
+        },
+        "native_learned": {
+          "issuer": "산들제작소",
+          "date": "2025-06-02",
+          "amount": "102700"
+        },
+        "resized_rules": {
+          "issuer": "산들제작소",
+          "date": "2025-06-02",
+          "amount": "102700"
+        },
+        "resized_learned": {
+          "issuer": "산들제작소",
+          "date": "2025-06-02",
+          "amount": "102700"
+        },
+        "native_hybrid": {
+          "issuer": "산들제작소",
+          "date": "2025-06-02",
+          "amount": "102700"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-010",
+      "quality": "occlusion",
+      "family": "receipt",
+      "fields": {
+        "issuer": "구름상점",
+        "date": "2024-12-03",
+        "amount": "245300"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        }
+      },
+      "ms": 404.64394399987214,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "구름상점",
+          "date": null,
+          "amount": "245300"
+        },
+        "native_learned": {
+          "issuer": "구름상점",
+          "date": null,
+          "amount": "245300"
+        },
+        "resized_rules": {
+          "issuer": "구름상점",
+          "date": null,
+          "amount": "245300"
+        },
+        "resized_learned": {
+          "issuer": "구름상점",
+          "date": null,
+          "amount": "245300"
+        },
+        "native_hybrid": {
+          "issuer": "구름상점",
+          "date": null,
+          "amount": "245300"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-011",
+      "quality": "low_res",
+      "family": "receipt",
+      "fields": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": "205400"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 572.0648499996059,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "여울공방",
+          "date": "2024-12-12",
+          "amount": "205400"
+        },
+        "native_learned": {
+          "issuer": "여울공방",
+          "date": "2024-12-12",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "여울공방",
+          "date": "2024-12-12",
+          "amount": "205400"
+        },
+        "resized_learned": {
+          "issuer": "여울공방",
+          "date": "2024-12-12",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "여울공방",
+          "date": "2024-12-12",
+          "amount": "205400"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-012",
+      "quality": "clean",
+      "family": "receipt",
+      "fields": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 331.3975080000091,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "native_learned": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "resized_rules": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "resized_learned": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "native_hybrid": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-013",
+      "quality": "skew",
+      "family": "receipt",
+      "fields": {
+        "issuer": "초롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 315.0180669999827,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "조롱상점",
+          "date": "2024-07-14",
+          "amount": "57000"
+        },
+        "native_learned": {
+          "issuer": "조롱상점",
+          "date": "2024-07-14",
+          "amount": "57000"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2024-07-14",
+          "amount": "57000"
+        },
+        "resized_learned": {
+          "issuer": "초롱상점",
+          "date": "2024-07-14",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "조롱상점",
+          "date": "2024-07-14",
+          "amount": "57000"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-014",
+      "quality": "small_print",
+      "family": "receipt",
+      "fields": {
+        "issuer": "여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 277.63219000007666,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "여울상점",
+          "date": null,
+          "amount": "209000"
+        },
+        "native_learned": {
+          "issuer": "여울상점",
+          "date": "2024-02-28",
+          "amount": "209000"
+        },
+        "resized_rules": {
+          "issuer": "여울상점",
+          "date": "2024-02-28",
+          "amount": "209000"
+        },
+        "resized_learned": {
+          "issuer": "여울상점",
+          "date": "2024-02-28",
+          "amount": "209000"
+        },
+        "native_hybrid": {
+          "issuer": "여울상점",
+          "date": "2024-02-28",
+          "amount": "209000"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-015",
+      "quality": "blur",
+      "family": "receipt",
+      "fields": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 411.69844300020486,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "새벽서림",
+          "date": "2023-03-20",
+          "amount": "135100"
+        },
+        "native_learned": {
+          "issuer": "새벽서림",
+          "date": "2023-03-20",
+          "amount": "135100"
+        },
+        "resized_rules": {
+          "issuer": "새벽서림",
+          "date": "2023-03-20",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "새벽서림",
+          "date": "2023-03-20",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "새벽서림",
+          "date": "2023-03-20",
+          "amount": "135100"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-016",
+      "quality": "occlusion",
+      "family": "receipt",
+      "fields": {
+        "issuer": "모래문방",
+        "date": "2023-01-11",
+        "amount": "319200"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        }
+      },
+      "ms": 379.02680900015184,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "모래문방",
+          "date": null,
+          "amount": "319200"
+        },
+        "native_learned": {
+          "issuer": "모래문방",
+          "date": null,
+          "amount": "319200"
+        },
+        "resized_rules": {
+          "issuer": "모래문방",
+          "date": null,
+          "amount": "319200"
+        },
+        "resized_learned": {
+          "issuer": "모래문방",
+          "date": null,
+          "amount": "319200"
+        },
+        "native_hybrid": {
+          "issuer": "모래문방",
+          "date": null,
+          "amount": "319200"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-017",
+      "quality": "low_res",
+      "family": "receipt",
+      "fields": {
+        "issuer": "바람서림",
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 353.04958999995506,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2024-07-29",
+          "amount": "127100"
+        },
+        "native_learned": {
+          "issuer": "바람서림",
+          "date": "2024-07-29",
+          "amount": "127100"
+        },
+        "resized_rules": {
+          "issuer": "바람서림",
+          "date": "2024-07-29",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "바람서림",
+          "date": "2024-07-29",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "바람서림",
+          "date": "2024-07-29",
+          "amount": "127100"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-018",
+      "quality": "clean",
+      "family": "receipt",
+      "fields": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 323.2261429998289,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "native_learned": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "resized_rules": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "resized_learned": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "native_hybrid": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-019",
+      "quality": "skew",
+      "family": "receipt",
+      "fields": {
+        "issuer": "구름공방",
+        "date": "2025-11-16",
+        "amount": "224500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 546.1456060002092,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "구름공방     -ᅳ~ 으",
+          "date": "2025-11-16",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-11-16",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2025-11-16",
+          "amount": "224500"
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2025-11-16",
+          "amount": "224500"
+        },
+        "native_hybrid": {
+          "issuer": "구름공방     -ᅳ~ 으",
+          "date": "2025-11-16",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-receipt-020",
+      "quality": "small_print",
+      "family": "receipt",
+      "fields": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 315.59986299998855,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "모래상점",
+          "date": "2024-04-19",
+          "amount": "213400"
+        },
+        "native_learned": {
+          "issuer": "모래상점",
+          "date": "2024-04-19",
+          "amount": "213400"
+        },
+        "resized_rules": {
+          "issuer": "모래상점",
+          "date": "2024-04-19",
+          "amount": "213400"
+        },
+        "resized_learned": {
+          "issuer": "모래상점",
+          "date": "2024-04-19",
+          "amount": "213400"
+        },
+        "native_hybrid": {
+          "issuer": "모래상점",
+          "date": "2024-04-19",
+          "amount": "213400"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-021",
+      "quality": "blur",
+      "family": "receipt",
+      "fields": {
+        "issuer": "다솜상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 345.61747599991577,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "다슴상회",
+          "date": "2023-02-08",
+          "amount": "127800"
+        },
+        "native_learned": {
+          "issuer": "다슴상회",
+          "date": "2023-02-08",
+          "amount": "127800"
+        },
+        "resized_rules": {
+          "issuer": "다숨상회",
+          "date": "2023-02-08",
+          "amount": "127800"
+        },
+        "resized_learned": {
+          "issuer": "다숨상회",
+          "date": "2023-02-08",
+          "amount": "127800"
+        },
+        "native_hybrid": {
+          "issuer": "다슴상회",
+          "date": "2023-02-08",
+          "amount": "127800"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-022",
+      "quality": "occlusion",
+      "family": "receipt",
+      "fields": {
+        "issuer": "초롱문방",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 394.4395129997247,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "초롱등",
+          "date": "2025-06-13",
+          "amount": "95800"
+        },
+        "native_learned": {
+          "issuer": "초롱등",
+          "date": "2025-06-13",
+          "amount": "95800"
+        },
+        "resized_rules": {
+          "issuer": "초롱듭",
+          "date": "2025-06-13",
+          "amount": "95800"
+        },
+        "resized_learned": {
+          "issuer": "초롱듭",
+          "date": "2025-06-13",
+          "amount": "95800"
+        },
+        "native_hybrid": {
+          "issuer": "초롱등",
+          "date": "2025-06-13",
+          "amount": "95800"
+        }
+      }
+    },
+    {
+      "id": "test-receipt-023",
+      "quality": "low_res",
+      "family": "receipt",
+      "fields": {
+        "issuer": "여울상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 414.7564439999769,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "여물상회",
+          "date": "2024-10-23",
+          "amount": "70800"
+        },
+        "native_learned": {
+          "issuer": "여물상회",
+          "date": "2024-10-23",
+          "amount": "70800"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2024-10-23",
+          "amount": "70800"
+        },
+        "resized_learned": {
+          "issuer": "여물상회",
+          "date": "2024-10-23",
+          "amount": "70800"
+        },
+        "native_hybrid": {
+          "issuer": "여물상회",
+          "date": "2024-10-23",
+          "amount": "70800"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-000",
+      "quality": "clean",
+      "family": "invoice",
+      "fields": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": "1166000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 462.0106429997577,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": "1166000"
+        },
+        "resized_learned": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": "1166000"
+        },
+        "native_hybrid": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-001",
+      "quality": "skew",
+      "family": "invoice",
+      "fields": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": "1095500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 485.1501830003144,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "구름상사",
+          "date": "2024-09-30",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "구름상사",
+          "date": "2024-09-30",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2024-09-30",
+          "amount": "95500"
+        },
+        "resized_learned": {
+          "issuer": "구름상사",
+          "date": "2024-09-30",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "구름상사",
+          "date": "2024-09-30",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-002",
+      "quality": "small_print",
+      "family": "invoice",
+      "fields": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 387.5479210000776,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "초롱제작소",
+          "date": "2025-08-30",
+          "amount": "470000"
+        },
+        "native_learned": {
+          "issuer": "초롱제작소",
+          "date": "2025-08-30",
+          "amount": "470000"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2025-08-30",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2025-08-30",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "초롱제작소",
+          "date": "2025-08-30",
+          "amount": "470000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-003",
+      "quality": "blur",
+      "family": "invoice",
+      "fields": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 514.0828950002287,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "모래서점",
+          "date": "2025-05-20",
+          "amount": "620000"
+        },
+        "native_learned": {
+          "issuer": "모래서점",
+          "date": "2025-05-20",
+          "amount": "620000"
+        },
+        "resized_rules": {
+          "issuer": "모레서점",
+          "date": null,
+          "amount": "620000"
+        },
+        "resized_learned": {
+          "issuer": "모레서점",
+          "date": null,
+          "amount": "620000"
+        },
+        "native_hybrid": {
+          "issuer": "모래서점",
+          "date": "2025-05-20",
+          "amount": "620000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-004",
+      "quality": "occlusion",
+      "family": "invoice",
+      "fields": {
+        "issuer": "마루제작소",
+        "date": "2023-08-17",
+        "amount": "835000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "empty"
+        }
+      },
+      "ms": 446.0356210001919,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "마루제작소",
+          "date": null,
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "마루제작소",
+          "date": null,
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-005",
+      "quality": "low_res",
+      "family": "invoice",
+      "fields": {
+        "issuer": "새벽서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 447.03785799993057,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "새벅서점",
+          "date": "2025-08-19",
+          "amount": "129500"
+        },
+        "native_learned": {
+          "issuer": "새벅서점",
+          "date": "2025-08-19",
+          "amount": "129500"
+        },
+        "resized_rules": {
+          "issuer": "새벅서점",
+          "date": "2025-08-19",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "새벅서점",
+          "date": "2025-08-19",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "새벅서점",
+          "date": "2025-08-19",
+          "amount": "129500"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-006",
+      "quality": "clean",
+      "family": "invoice",
+      "fields": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 452.74159700011296,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "native_learned": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "resized_rules": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "resized_learned": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "native_hybrid": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-007",
+      "quality": "skew",
+      "family": "invoice",
+      "fields": {
+        "issuer": "구름서점",
+        "date": "2025-01-17",
+        "amount": "931000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 521.6362950000075,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2025-01-17",
+          "amount": "931000"
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-01-17",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "구름서점",
+          "date": "2025-01-17",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "구름서점",
+          "date": "2025-01-17",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": "2025-01-17",
+          "amount": "931000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-008",
+      "quality": "small_print",
+      "family": "invoice",
+      "fields": {
+        "issuer": "달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 368.9854059998652,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "달빛기획",
+          "date": null,
+          "amount": "216000"
+        },
+        "native_learned": {
+          "issuer": "달빛기획",
+          "date": "2024-01-04",
+          "amount": "216000"
+        },
+        "resized_rules": {
+          "issuer": "달빚기획",
+          "date": "2024-01-04",
+          "amount": "216000"
+        },
+        "resized_learned": {
+          "issuer": "달빚기획",
+          "date": "2024-01-04",
+          "amount": "216000"
+        },
+        "native_hybrid": {
+          "issuer": "달빛기획",
+          "date": "2024-01-04",
+          "amount": "216000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-009",
+      "quality": "blur",
+      "family": "invoice",
+      "fields": {
+        "issuer": "마루서점",
+        "date": "2025-10-02",
+        "amount": "919000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "empty"
+        }
+      },
+      "ms": 450.9795829999348,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "마루서점",
+          "date": null,
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "마루서점",
+          "date": null,
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "마루서임",
+          "date": null,
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "마루서점",
+          "date": null,
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-010",
+      "quality": "occlusion",
+      "family": "invoice",
+      "fields": {
+        "issuer": "여울문방",
+        "date": "2025-08-11",
+        "amount": "1070500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 520.4290780002339,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "” 울문방",
+          "date": "2025-08-11",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-08-11",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "울문방",
+          "date": "2025-08-11",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "울문방",
+          "date": "2025-08-11",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "” 울문방",
+          "date": "2025-08-11",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-011",
+      "quality": "low_res",
+      "family": "invoice",
+      "fields": {
+        "issuer": "달빛상사",
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 450.98069400000895,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2025-05-27",
+          "amount": "569500"
+        },
+        "native_learned": {
+          "issuer": "달빛상사",
+          "date": "2025-05-27",
+          "amount": "569500"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2025-05-27",
+          "amount": "569500"
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2025-05-27",
+          "amount": "569500"
+        },
+        "native_hybrid": {
+          "issuer": "달빛상사",
+          "date": "2025-05-27",
+          "amount": "569500"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-012",
+      "quality": "clean",
+      "family": "invoice",
+      "fields": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": "1058500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 479.2580309999721,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-013",
+      "quality": "skew",
+      "family": "invoice",
+      "fields": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": "223000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 505.4370430002564,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "여울서림",
+          "date": "2025-11-13",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "여울서림",
+          "date": "2025-11-13",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "여울서림",
+          "date": "2025-11-13",
+          "amount": "223000"
+        },
+        "resized_learned": {
+          "issuer": "여울서림",
+          "date": "2025-11-13",
+          "amount": "223000"
+        },
+        "native_hybrid": {
+          "issuer": "여울서림",
+          "date": "2025-11-13",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-014",
+      "quality": "small_print",
+      "family": "invoice",
+      "fields": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": "1220500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 415.0135590002719,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람공방",
+          "date": "2024-12-26",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "바람공방",
+          "date": "2024-12-26",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "바람공방",
+          "date": "2024-12-26",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "바람공방",
+          "date": "2024-12-26",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "바람공방",
+          "date": "2024-12-26",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-015",
+      "quality": "blur",
+      "family": "invoice",
+      "fields": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 549.0254540000024,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람기획",
+          "date": "2024-07-27",
+          "amount": "670000"
+        },
+        "native_learned": {
+          "issuer": "바람기획",
+          "date": "2024-07-27",
+          "amount": "670000"
+        },
+        "resized_rules": {
+          "issuer": "바람기획",
+          "date": "2024-07-27",
+          "amount": "670000"
+        },
+        "resized_learned": {
+          "issuer": "바람기획",
+          "date": "2024-07-27",
+          "amount": "670000"
+        },
+        "native_hybrid": {
+          "issuer": "바람기획",
+          "date": "2024-07-27",
+          "amount": "670000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-016",
+      "quality": "occlusion",
+      "family": "invoice",
+      "fields": {
+        "issuer": "마루서점",
+        "date": "2025-10-11",
+        "amount": "431500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 525.7521970002017,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2025-10-11",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2025-10-11",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "마루ᄉ",
+          "date": "2025-10-11",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2025-10-11",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": "2025-10-11",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-017",
+      "quality": "low_res",
+      "family": "invoice",
+      "fields": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 409.3982019999203,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "산들상점",
+          "date": "2025-03-10",
+          "amount": "335500"
+        },
+        "native_learned": {
+          "issuer": "산들상점",
+          "date": "2025-03-10",
+          "amount": "335500"
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": null,
+          "amount": "335500"
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": null,
+          "amount": "335500"
+        },
+        "native_hybrid": {
+          "issuer": "산들상점",
+          "date": "2025-03-10",
+          "amount": "335500"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-018",
+      "quality": "clean",
+      "family": "invoice",
+      "fields": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": "1303500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 496.87701799985007,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-019",
+      "quality": "skew",
+      "family": "invoice",
+      "fields": {
+        "issuer": "구름제작소",
+        "date": "2024-01-11",
+        "amount": "1374500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "empty",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 562.8500859997985,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": null,
+          "date": "2024-01-11",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": null,
+          "date": "2024-01-11",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": null,
+          "date": "2024-01-11",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": null,
+          "date": "2024-01-11",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": null,
+          "date": "2024-01-11",
+          "amount": null
+        }
+      }
+    },
+    {
+      "id": "test-invoice-020",
+      "quality": "small_print",
+      "family": "invoice",
+      "fields": {
+        "issuer": "바람상회",
+        "date": "2023-09-02",
+        "amount": "652500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "empty",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 356.6709629999423,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "바람상회",
+          "date": null,
+          "amount": "652500"
+        },
+        "native_learned": {
+          "issuer": "바람상회",
+          "date": "2023-09-02",
+          "amount": "652500"
+        },
+        "resized_rules": {
+          "issuer": "바람상회",
+          "date": "2023-09-02",
+          "amount": "652500"
+        },
+        "resized_learned": {
+          "issuer": "바람상회",
+          "date": "2023-09-02",
+          "amount": "652500"
+        },
+        "native_hybrid": {
+          "issuer": "바람상회",
+          "date": "2023-09-02",
+          "amount": "652500"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-021",
+      "quality": "blur",
+      "family": "invoice",
+      "fields": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        }
+      },
+      "ms": 544.4433920001757,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "초롱서점",
+          "date": "2024-02-14",
+          "amount": "871500"
+        },
+        "native_learned": {
+          "issuer": "초롱서점",
+          "date": "2024-02-14",
+          "amount": "871500"
+        },
+        "resized_rules": {
+          "issuer": "초롱서점",
+          "date": "2024-02-14",
+          "amount": "871500"
+        },
+        "resized_learned": {
+          "issuer": "초롱서점",
+          "date": "2024-02-14",
+          "amount": "871500"
+        },
+        "native_hybrid": {
+          "issuer": "초롱서점",
+          "date": "2024-02-14",
+          "amount": "871500"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-022",
+      "quality": "occlusion",
+      "family": "invoice",
+      "fields": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1094000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "native_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "resized_rules": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "resized_learned": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "native_hybrid": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        }
+      },
+      "ms": 561.530859999948,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "새벽제작소",
+          "date": "2025-04-10",
+          "amount": "1000"
+        },
+        "native_learned": {
+          "issuer": "새벽제작소",
+          "date": "2025-04-10",
+          "amount": "1000"
+        },
+        "resized_rules": {
+          "issuer": "새벽제작소",
+          "date": "2025-04-10",
+          "amount": "1000"
+        },
+        "resized_learned": {
+          "issuer": "새벽제작소",
+          "date": "2025-04-10",
+          "amount": "1000"
+        },
+        "native_hybrid": {
+          "issuer": "새벽제작소",
+          "date": "2025-04-10",
+          "amount": "1000"
+        }
+      }
+    },
+    {
+      "id": "test-invoice-023",
+      "quality": "low_res",
+      "family": "invoice",
+      "fields": {
+        "issuer": "구름상사",
+        "date": "2023-03-15",
+        "amount": "831000"
+      },
+      "outcomes": {
+        "native_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_rules": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "resized_learned": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        },
+        "native_hybrid": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "empty"
+        }
+      },
+      "ms": 435.18411000013657,
+      "predicted_fields": {
+        "native_rules": {
+          "issuer": "구듭상사",
+          "date": "2023-03-15",
+          "amount": null
+        },
+        "native_learned": {
+          "issuer": "구듭상사",
+          "date": "2023-03-15",
+          "amount": null
+        },
+        "resized_rules": {
+          "issuer": "구듭상사",
+          "date": "2023-03-15",
+          "amount": null
+        },
+        "resized_learned": {
+          "issuer": "구듭상사",
+          "date": "2023-03-15",
+          "amount": null
+        },
+        "native_hybrid": {
+          "issuer": "구듭상사",
+          "date": "2023-03-15",
+          "amount": null
+        }
+      }
+    }
+  ],
+  "selected_scale": 3.0,
+  "latency_scope": "In-process wall clock, image open before timer, OCR+layout+KIE, batch 1, model preloaded, each of 48 held-out PNGs once",
+  "scaled_latency_ms": {
+    "p50": 437.54337450013736,
+    "p95": 562.3883568998508
+  },
+  "native_hybrid_latency_ms": {
+    "p50": 146.50113349989624,
+    "p95": 219.5328017499605
+  }
+}

@@ -1,0 +1,2768 @@
+[
+  {
+    "id": "test-receipt-000",
+    "quality": "clean",
+    "true": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "proposal_role_confidence": {
+        "issuer": "구매영수증",
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2024-03-05",
+        "amount": "312700"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": "2024-03-05",
+        "amount": "312700"
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.79215669631958
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.145987510681152
+      }
+    }
+  },
+  {
+    "id": "test-receipt-001",
+    "quality": "skew",
+    "true": {
+      "issuer": "바람문방",
+      "date": "2025-05-14",
+      "amount": "210000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행저바람문방",
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람문방",
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-05-14",
+        "amount": "210000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": "2025-05-14",
+        "amount": "210000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 4,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.762021541595459
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.229905605316162
+      }
+    }
+  },
+  {
+    "id": "test-receipt-002",
+    "quality": "small_print",
+    "true": {
+      "issuer": "다솜상사",
+      "date": "2023-01-08",
+      "amount": "32200"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      },
+      "neural_no_augmentation": {
+        "issuer": "다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      },
+      "neural_augmented": {
+        "issuer": "다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "다솜상사",
+        "date": "2023-01-08",
+        "amount": "32200"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.207280158996582
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.869171619415283
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.062812805175781
+      }
+    }
+  },
+  {
+    "id": "test-receipt-003",
+    "quality": "blur",
+    "true": {
+      "issuer": "마루기획",
+      "date": "2024-06-14",
+      "amount": "265700"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "neural_no_augmentation": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "neural_augmented": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "마루기획",
+        "date": "2024-06-14",
+        "amount": "265700"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.737802505493164
+      },
+      "date": {
+        "region": 6,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.738805770874023
+      },
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.313745498657227
+      }
+    }
+  },
+  {
+    "id": "test-receipt-004",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "바람문방",
+      "date": "2023-12-29",
+      "amount": "18600"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": "1500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람문방",
+        "date": "2023-12-29",
+        "amount": "1"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람문방",
+        "date": "2023-12-29",
+        "amount": "1500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.752263307571411
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.788196563720703
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-receipt-005",
+    "quality": "low_res",
+    "true": {
+      "issuer": "구름서점",
+      "date": "2025-07-26",
+      "amount": "192100"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2025-07-26",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "날랭처구름서점",
+        "date": "2025-07-26",
+        "amount": "192"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "구름서점",
+        "date": "2025-07-26",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "구름서점",
+        "date": "2025-07-26",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 1.7064118385314941
+      },
+      "date": {
+        "region": 6,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 3.2571115493774414
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-receipt-006",
+    "quality": "clean",
+    "true": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "neural_no_augmentation": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "neural_augmented": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "모래서점",
+        "date": "2024-04-30",
+        "amount": "53600"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.152132511138916
+      },
+      "date": {
+        "region": 4,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.753673553466797
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.19635534286499
+      }
+    }
+  },
+  {
+    "id": "test-receipt-007",
+    "quality": "skew",
+    "true": {
+      "issuer": "누리문방",
+      "date": "2025-04-20",
+      "amount": "100600"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "누리문방        0",
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "proposal_role_confidence": {
+        "issuer": null,
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-04-20",
+        "amount": "100600"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "누리문방        0",
+        "date": "2025-04-20",
+        "amount": "100600"
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.787579536437988
+      },
+      "amount": {
+        "region": 4,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.093541145324707
+      }
+    }
+  },
+  {
+    "id": "test-receipt-008",
+    "quality": "small_print",
+    "true": {
+      "issuer": "초롱제작소",
+      "date": "2024-03-02",
+      "amount": "158100"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "neural_no_augmentation": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "neural_augmented": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "초롱제작소",
+        "date": "2024-03-02",
+        "amount": "158100"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          9
+        ],
+        "logit_margin": 4.749198913574219
+      },
+      "date": {
+        "region": 6,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.827414512634277
+      },
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.352161884307861
+      }
+    }
+  },
+  {
+    "id": "test-receipt-009",
+    "quality": "blur",
+    "true": {
+      "issuer": "산들제작소",
+      "date": "2025-06-02",
+      "amount": "102700"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "neural_no_augmentation": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "neural_augmented": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "산들제작소",
+        "date": "2025-06-02",
+        "amount": "102700"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          9
+        ],
+        "logit_margin": 4.762960433959961
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.795307636260986
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.142604827880859
+      }
+    }
+  },
+  {
+    "id": "test-receipt-010",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "구름상점",
+      "date": "2024-12-03",
+      "amount": "245300"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "구름상점",
+        "date": null,
+        "amount": "245300"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처구름상점",
+        "date": null,
+        "amount": "245300"
+      },
+      "neural_no_augmentation": {
+        "issuer": "구름상점",
+        "date": null,
+        "amount": "245300"
+      },
+      "neural_augmented": {
+        "issuer": "구름상점",
+        "date": null,
+        "amount": "245300"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "구름상점",
+        "date": null,
+        "amount": "245300"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.077969074249268
+      },
+      "date": null,
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.3125505447387695
+      }
+    }
+  },
+  {
+    "id": "test-receipt-011",
+    "quality": "low_res",
+    "true": {
+      "issuer": "여울공방",
+      "date": "2024-12-12",
+      "amount": "205400"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": "205400"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처여울공방",
+        "date": "2024-12-12",
+        "amount": "205400"
+      },
+      "neural_no_augmentation": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "여울공방",
+        "date": "2024-12-12",
+        "amount": "205400"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.608855247497559
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.79984188079834
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-receipt-012",
+    "quality": "clean",
+    "true": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "neural_augmented": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "새벽서점",
+        "date": "2023-11-12",
+        "amount": "66000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.657259941101074
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.786602973937988
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.064302444458008
+      }
+    }
+  },
+  {
+    "id": "test-receipt-013",
+    "quality": "skew",
+    "true": {
+      "issuer": "초롱상점",
+      "date": "2024-07-14",
+      "amount": "57000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "neural_augmented": {
+        "issuer": "조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "조롱상점",
+        "date": "2024-07-14",
+        "amount": "57000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 1.4982353448867798
+      },
+      "date": {
+        "region": 4,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.866650581359863
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.215956687927246
+      }
+    }
+  },
+  {
+    "id": "test-receipt-014",
+    "quality": "small_print",
+    "true": {
+      "issuer": "여울상점",
+      "date": "2024-02-28",
+      "amount": "209000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "여울상점",
+        "date": null,
+        "amount": "209000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      },
+      "neural_augmented": {
+        "issuer": "여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "여울상점",
+        "date": "2024-02-28",
+        "amount": "209000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.486052989959717
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 5.31838846206665
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.137895107269287
+      }
+    }
+  },
+  {
+    "id": "test-receipt-015",
+    "quality": "blur",
+    "true": {
+      "issuer": "새벽서림",
+      "date": "2023-03-20",
+      "amount": "135100"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "neural_no_augmentation": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "neural_augmented": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "새벽서림",
+        "date": "2023-03-20",
+        "amount": "135100"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.760865211486816
+      },
+      "date": {
+        "region": 5,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.749520778656006
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.2628021240234375
+      }
+    }
+  },
+  {
+    "id": "test-receipt-016",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "모래문방",
+      "date": "2023-01-11",
+      "amount": "319200"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "모래문방",
+        "date": null,
+        "amount": "319200"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처모래문방",
+        "date": null,
+        "amount": "319200"
+      },
+      "neural_no_augmentation": {
+        "issuer": "모래문방",
+        "date": null,
+        "amount": "319200"
+      },
+      "neural_augmented": {
+        "issuer": "모래문방",
+        "date": null,
+        "amount": "319200"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "모래문방",
+        "date": null,
+        "amount": "319200"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.5760176181793213
+      },
+      "date": null,
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.156443119049072
+      }
+    }
+  },
+  {
+    "id": "test-receipt-017",
+    "quality": "low_res",
+    "true": {
+      "issuer": "바람서림",
+      "date": "2024-07-29",
+      "amount": "127100"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발혐쳐바람서림",
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람서림",
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "neural_augmented": {
+        "issuer": "바람서림",
+        "date": "2024-07-29",
+        "amount": "127100"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람서림",
+        "date": "2024-07-29",
+        "amount": "127100"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 0.18064451217651367
+      },
+      "date": {
+        "region": 5,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.75506591796875
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.2696309089660645
+      }
+    }
+  },
+  {
+    "id": "test-receipt-018",
+    "quality": "clean",
+    "true": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "neural_no_augmentation": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "neural_augmented": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "누리서림",
+        "date": "2023-07-06",
+        "amount": "93200"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 2.4644949436187744
+      },
+      "date": {
+        "region": 4,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.749483108520508
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.221315383911133
+      }
+    }
+  },
+  {
+    "id": "test-receipt-019",
+    "quality": "skew",
+    "true": {
+      "issuer": "구름공방",
+      "date": "2025-11-16",
+      "amount": "224500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "구름공방     -ᅳ~ 으",
+        "date": "2025-11-16",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": null,
+        "date": "2025-11-16",
+        "amount": "224"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2025-11-16",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-11-16",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "구름공방     -ᅳ~ 으",
+        "date": "2025-11-16",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.801688194274902
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-receipt-020",
+    "quality": "small_print",
+    "true": {
+      "issuer": "모래상점",
+      "date": "2024-04-19",
+      "amount": "213400"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "neural_no_augmentation": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "neural_augmented": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "모래상점",
+        "date": "2024-04-19",
+        "amount": "213400"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.251955509185791
+      },
+      "date": {
+        "region": 5,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.869777202606201
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.31773042678833
+      }
+    }
+  },
+  {
+    "id": "test-receipt-021",
+    "quality": "blur",
+    "true": {
+      "issuer": "다솜상회",
+      "date": "2023-02-08",
+      "amount": "127800"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "neural_no_augmentation": {
+        "issuer": "다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "neural_augmented": {
+        "issuer": "다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "다슴상회",
+        "date": "2023-02-08",
+        "amount": "127800"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 1.1967110633850098
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.792485237121582
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.098111629486084
+      }
+    }
+  },
+  {
+    "id": "test-receipt-022",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "초롱문방",
+      "date": "2025-06-13",
+      "amount": "95800"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "초롱등",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처초롱등",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "neural_no_augmentation": {
+        "issuer": "초롱등",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "neural_augmented": {
+        "issuer": "초롱등",
+        "date": "2025-06-13",
+        "amount": "95800"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "초롱등",
+        "date": "2025-06-13",
+        "amount": "95800"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          7
+        ],
+        "logit_margin": 1.949785828590393
+      },
+      "date": {
+        "region": 6,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.74244499206543
+      },
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.2535881996154785
+      }
+    }
+  },
+  {
+    "id": "test-receipt-023",
+    "quality": "low_res",
+    "true": {
+      "issuer": "여울상회",
+      "date": "2024-10-23",
+      "amount": "70800"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "neural_no_augmentation": {
+        "issuer": "여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "neural_augmented": {
+        "issuer": "여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "여물상회",
+        "date": "2024-10-23",
+        "amount": "70800"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.034668922424316
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 3.8185975551605225
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.048706531524658
+      }
+    }
+  },
+  {
+    "id": "test-invoice-000",
+    "quality": "clean",
+    "true": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처여울공방",
+        "date": "2023-02-22",
+        "amount": "5"
+      },
+      "neural_no_augmentation": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "여울공방",
+        "date": "2023-02-22",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.6131768226623535
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.82924222946167
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-001",
+    "quality": "skew",
+    "true": {
+      "issuer": "구름상사",
+      "date": "2024-09-30",
+      "amount": "1095500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처구름상사",
+        "date": "2024-09-30",
+        "amount": "7"
+      },
+      "neural_no_augmentation": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "구름상사",
+        "date": "2024-09-30",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.4766902923583984
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.765510559082031
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-002",
+    "quality": "small_print",
+    "true": {
+      "issuer": "초롱제작소",
+      "date": "2025-08-30",
+      "amount": "470000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "neural_augmented": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "초롱제작소",
+        "date": "2025-08-30",
+        "amount": "470000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          9
+        ],
+        "logit_margin": 4.725432395935059
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.878753662109375
+      },
+      "amount": {
+        "region": 3,
+        "normalized_line_span": [
+          2,
+          10
+        ],
+        "logit_margin": 6.229869365692139
+      }
+    }
+  },
+  {
+    "id": "test-invoice-003",
+    "quality": "blur",
+    "true": {
+      "issuer": "모래서점",
+      "date": "2025-05-20",
+      "amount": "620000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      },
+      "neural_augmented": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "모래서점",
+        "date": "2025-05-20",
+        "amount": "620000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.172220230102539
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          15
+        ],
+        "logit_margin": 6.827838897705078
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.296256065368652
+      }
+    }
+  },
+  {
+    "id": "test-invoice-004",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "마루제작소",
+      "date": "2023-08-17",
+      "amount": "835000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "거래청구서",
+        "date": null,
+        "amount": "8"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": null,
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": null,
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-005",
+    "quality": "low_res",
+    "true": {
+      "issuer": "새벽서점",
+      "date": "2025-08-19",
+      "amount": "129500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "neural_no_augmentation": {
+        "issuer": "새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "neural_augmented": {
+        "issuer": "새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "새벅서점",
+        "date": "2025-08-19",
+        "amount": "129500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.6491732597351074
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.768821716308594
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.310480117797852
+      }
+    }
+  },
+  {
+    "id": "test-invoice-006",
+    "quality": "clean",
+    "true": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "neural_augmented": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "새벽상점",
+        "date": "2025-11-03",
+        "amount": "361000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.645787715911865
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.764071464538574
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.2598066329956055
+      }
+    }
+  },
+  {
+    "id": "test-invoice-007",
+    "quality": "skew",
+    "true": {
+      "issuer": "구름서점",
+      "date": "2025-01-17",
+      "amount": "931000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2025-01-17",
+        "amount": "931000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "거래청구서",
+        "date": "2025-01-17",
+        "amount": "8"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2025-01-17",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-01-17",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": "2025-01-17",
+        "amount": "931000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.800280570983887
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-008",
+    "quality": "small_print",
+    "true": {
+      "issuer": "달빛기획",
+      "date": "2024-01-04",
+      "amount": "216000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "달빛기획",
+        "date": null,
+        "amount": "216000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      },
+      "neural_augmented": {
+        "issuer": "달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "달빛기획",
+        "date": "2024-01-04",
+        "amount": "216000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.3576226234436035
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 5.354285717010498
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.3232808113098145
+      }
+    }
+  },
+  {
+    "id": "test-invoice-009",
+    "quality": "blur",
+    "true": {
+      "issuer": "마루서점",
+      "date": "2025-10-02",
+      "amount": "919000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "마루서점",
+        "date": null,
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처마루서점",
+        "date": null,
+        "amount": "919"
+      },
+      "neural_no_augmentation": {
+        "issuer": "마루서점",
+        "date": null,
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "마루서점",
+        "date": null,
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "마루서점",
+        "date": null,
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 2.8258938789367676
+      },
+      "date": null,
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-010",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "여울문방",
+      "date": "2025-08-11",
+      "amount": "1070500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "” 울문방",
+        "date": "2025-08-11",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "울문방",
+        "date": "2025-08-11",
+        "amount": "2025"
+      },
+      "neural_no_augmentation": {
+        "issuer": "문방",
+        "date": "2025-08-11",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-08-11",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "” 울문방",
+        "date": "2025-08-11",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.7597246170043945
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-011",
+    "quality": "low_res",
+    "true": {
+      "issuer": "달빛상사",
+      "date": "2025-05-27",
+      "amount": "569500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발혐처달빛상사",
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "neural_no_augmentation": {
+        "issuer": "달빛상사",
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "neural_augmented": {
+        "issuer": "달빛상사",
+        "date": "2025-05-27",
+        "amount": "569500"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "달빛상사",
+        "date": "2025-05-27",
+        "amount": "569500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 1.2507352828979492
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.804080009460449
+      },
+      "amount": {
+        "region": 3,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.017556190490723
+      }
+    }
+  },
+  {
+    "id": "test-invoice-012",
+    "quality": "clean",
+    "true": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람서점",
+        "date": "2023-06-15",
+        "amount": "2023"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람서점",
+        "date": "2023-06-15",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.103172302246094
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.799080848693848
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-013",
+    "quality": "skew",
+    "true": {
+      "issuer": "여울서림",
+      "date": "2025-11-13",
+      "amount": "223000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처여울서림",
+        "date": "2025-11-13",
+        "amount": "223"
+      },
+      "neural_no_augmentation": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "여울서림",
+        "date": "2025-11-13",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.6911773681640625
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.788697719573975
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-014",
+    "quality": "small_print",
+    "true": {
+      "issuer": "바람공방",
+      "date": "2024-12-26",
+      "amount": "1220500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람공방",
+        "date": "2024-12-26",
+        "amount": "8"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람공방",
+        "date": "2024-12-26",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 0,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.900269031524658
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.8140363693237305
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-015",
+    "quality": "blur",
+    "true": {
+      "issuer": "바람기획",
+      "date": "2024-07-27",
+      "amount": "670000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "neural_augmented": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람기획",
+        "date": "2024-07-27",
+        "amount": "670000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.5223774909973145
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.763668060302734
+      },
+      "amount": {
+        "region": 6,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.316588401794434
+      }
+    }
+  },
+  {
+    "id": "test-invoice-016",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "마루서점",
+      "date": "2025-10-11",
+      "amount": "431500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2025-10-11",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "거래청구서",
+        "date": "2025-10-11",
+        "amount": "3"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2025-10-11",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2025-10-11",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": "2025-10-11",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.803713798522949
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-017",
+    "quality": "low_res",
+    "true": {
+      "issuer": "산들상점",
+      "date": "2025-03-10",
+      "amount": "335500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "neural_no_augmentation": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "neural_augmented": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "산들상점",
+        "date": "2025-03-10",
+        "amount": "335500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.2917816638946533
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.821310520172119
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.284710884094238
+      }
+    }
+  },
+  {
+    "id": "test-invoice-018",
+    "quality": "clean",
+    "true": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람상점",
+        "date": "2024-02-22",
+        "amount": "8"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람상점",
+        "date": "2024-02-22",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.8909549713134766
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.765157699584961
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-019",
+    "quality": "skew",
+    "true": {
+      "issuer": "구름제작소",
+      "date": "2024-01-11",
+      "amount": "1374500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": null,
+        "date": "2024-01-11",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "거래청구서",
+        "date": "2024-01-11",
+        "amount": "6"
+      },
+      "neural_no_augmentation": {
+        "issuer": null,
+        "date": "2024-01-11",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": null,
+        "date": "2024-01-11",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": null,
+        "date": "2024-01-11",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": null,
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.803298473358154
+      },
+      "amount": null
+    }
+  },
+  {
+    "id": "test-invoice-020",
+    "quality": "small_print",
+    "true": {
+      "issuer": "바람상회",
+      "date": "2023-09-02",
+      "amount": "652500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "바람상회",
+        "date": null,
+        "amount": "652500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처바람상회",
+        "date": "2023-09-02",
+        "amount": "7"
+      },
+      "neural_no_augmentation": {
+        "issuer": "바람상회",
+        "date": "2023-09-02",
+        "amount": "652500"
+      },
+      "neural_augmented": {
+        "issuer": "바람상회",
+        "date": "2023-09-02",
+        "amount": "652500"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "바람상회",
+        "date": "2023-09-02",
+        "amount": "652500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 3.427475690841675
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 5.292418479919434
+      },
+      "amount": {
+        "region": 5,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.3201422691345215
+      }
+    }
+  },
+  {
+    "id": "test-invoice-021",
+    "quality": "blur",
+    "true": {
+      "issuer": "초롱서점",
+      "date": "2024-02-14",
+      "amount": "871500"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "neural_no_augmentation": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "neural_augmented": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "초롱서점",
+        "date": "2024-02-14",
+        "amount": "871500"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 4.188776016235352
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.824007034301758
+      },
+      "amount": {
+        "region": 3,
+        "normalized_line_span": [
+          3,
+          11
+        ],
+        "logit_margin": 7.023636341094971
+      }
+    }
+  },
+  {
+    "id": "test-invoice-022",
+    "quality": "occlusion",
+    "true": {
+      "issuer": "새벽제작소",
+      "date": "2025-04-10",
+      "amount": "1094000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      },
+      "neural_no_augmentation": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      },
+      "neural_augmented": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "새벽제작소",
+        "date": "2025-04-10",
+        "amount": "1000"
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          9
+        ],
+        "logit_margin": 5.051802635192871
+      },
+      "date": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 6.7607102394104
+      },
+      "amount": {
+        "region": 7,
+        "normalized_line_span": [
+          3,
+          10
+        ],
+        "logit_margin": 7.314919471740723
+      }
+    }
+  },
+  {
+    "id": "test-invoice-023",
+    "quality": "low_res",
+    "true": {
+      "issuer": "구름상사",
+      "date": "2023-03-15",
+      "amount": "831000"
+    },
+    "outputs": {
+      "v1_rules": {
+        "issuer": "구듭상사",
+        "date": "2023-03-15",
+        "amount": null
+      },
+      "proposal_role_confidence": {
+        "issuer": "발행처구듭상사",
+        "date": "2023-03-15",
+        "amount": "831"
+      },
+      "neural_no_augmentation": {
+        "issuer": "구듭상사",
+        "date": "2023-03-15",
+        "amount": null
+      },
+      "neural_augmented": {
+        "issuer": "구듭상사",
+        "date": "2023-03-15",
+        "amount": null
+      },
+      "v1_fill_missing_with_neural": {
+        "issuer": "구듭상사",
+        "date": "2023-03-15",
+        "amount": null
+      }
+    },
+    "neural_evidence": {
+      "issuer": {
+        "region": 1,
+        "normalized_line_span": [
+          4,
+          8
+        ],
+        "logit_margin": 0.4684419631958008
+      },
+      "date": {
+        "region": 2,
+        "normalized_line_span": [
+          4,
+          14
+        ],
+        "logit_margin": 3.376209020614624
+      },
+      "amount": null
+    }
+  }
+]

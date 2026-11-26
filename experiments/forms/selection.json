@@ -1,0 +1,607 @@
+{
+  "split": "val",
+  "rule": "Minimum corpus CER, then smaller scale; same selected scale for all incoming forms. Lanczos resize, axis-aligned inverse mapping. No test-set scale selection.",
+  "selected_scale": 3.0,
+  "candidates": [
+    {
+      "scale": 1.0,
+      "cer": 0.05425055928411633,
+      "documents": [
+        {
+          "id": "val-receipt-000",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 206.7459489999237
+        },
+        {
+          "id": "val-receipt-001",
+          "characters": 72,
+          "edits": 15,
+          "ocr_ms": 141.81823999979315
+        },
+        {
+          "id": "val-receipt-002",
+          "characters": 56,
+          "edits": 1,
+          "ocr_ms": 97.13622200024474
+        },
+        {
+          "id": "val-receipt-003",
+          "characters": 69,
+          "edits": 1,
+          "ocr_ms": 132.324275999963
+        },
+        {
+          "id": "val-receipt-004",
+          "characters": 58,
+          "edits": 4,
+          "ocr_ms": 114.72330900005545
+        },
+        {
+          "id": "val-receipt-005",
+          "characters": 82,
+          "edits": 5,
+          "ocr_ms": 150.06060799987608
+        },
+        {
+          "id": "val-receipt-006",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 137.98997499998222
+        },
+        {
+          "id": "val-receipt-007",
+          "characters": 83,
+          "edits": 1,
+          "ocr_ms": 142.08467400021618
+        },
+        {
+          "id": "val-receipt-008",
+          "characters": 69,
+          "edits": 2,
+          "ocr_ms": 109.61649299997589
+        },
+        {
+          "id": "val-receipt-009",
+          "characters": 80,
+          "edits": 5,
+          "ocr_ms": 147.42327700014357
+        },
+        {
+          "id": "val-receipt-010",
+          "characters": 83,
+          "edits": 3,
+          "ocr_ms": 142.09605700034444
+        },
+        {
+          "id": "val-receipt-011",
+          "characters": 58,
+          "edits": 4,
+          "ocr_ms": 158.21320599980027
+        },
+        {
+          "id": "val-invoice-000",
+          "characters": 78,
+          "edits": 0,
+          "ocr_ms": 200.37082799990458
+        },
+        {
+          "id": "val-invoice-001",
+          "characters": 63,
+          "edits": 16,
+          "ocr_ms": 152.59793899986107
+        },
+        {
+          "id": "val-invoice-002",
+          "characters": 89,
+          "edits": 0,
+          "ocr_ms": 151.52052500025093
+        },
+        {
+          "id": "val-invoice-003",
+          "characters": 63,
+          "edits": 2,
+          "ocr_ms": 122.33513699993637
+        },
+        {
+          "id": "val-invoice-004",
+          "characters": 76,
+          "edits": 3,
+          "ocr_ms": 144.21175600000424
+        },
+        {
+          "id": "val-invoice-005",
+          "characters": 75,
+          "edits": 1,
+          "ocr_ms": 145.72718099998383
+        },
+        {
+          "id": "val-invoice-006",
+          "characters": 93,
+          "edits": 1,
+          "ocr_ms": 171.7768570001681
+        },
+        {
+          "id": "val-invoice-007",
+          "characters": 77,
+          "edits": 0,
+          "ocr_ms": 153.43413700020392
+        },
+        {
+          "id": "val-invoice-008",
+          "characters": 90,
+          "edits": 15,
+          "ocr_ms": 119.99015399987911
+        },
+        {
+          "id": "val-invoice-009",
+          "characters": 90,
+          "edits": 8,
+          "ocr_ms": 163.06920599981822
+        },
+        {
+          "id": "val-invoice-010",
+          "characters": 62,
+          "edits": 8,
+          "ocr_ms": 163.76952599966899
+        },
+        {
+          "id": "val-invoice-011",
+          "characters": 62,
+          "edits": 2,
+          "ocr_ms": 128.8020349998078
+        }
+      ]
+    },
+    {
+      "scale": 1.5,
+      "cer": 0.04809843400447427,
+      "documents": [
+        {
+          "id": "val-receipt-000",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 210.79869100003634
+        },
+        {
+          "id": "val-receipt-001",
+          "characters": 72,
+          "edits": 10,
+          "ocr_ms": 190.4472109999915
+        },
+        {
+          "id": "val-receipt-002",
+          "characters": 56,
+          "edits": 0,
+          "ocr_ms": 133.51903700004186
+        },
+        {
+          "id": "val-receipt-003",
+          "characters": 69,
+          "edits": 0,
+          "ocr_ms": 188.75121100018077
+        },
+        {
+          "id": "val-receipt-004",
+          "characters": 58,
+          "edits": 4,
+          "ocr_ms": 156.4526739998655
+        },
+        {
+          "id": "val-receipt-005",
+          "characters": 82,
+          "edits": 4,
+          "ocr_ms": 198.38499899969975
+        },
+        {
+          "id": "val-receipt-006",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 191.66058500013605
+        },
+        {
+          "id": "val-receipt-007",
+          "characters": 83,
+          "edits": 0,
+          "ocr_ms": 205.5794309999328
+        },
+        {
+          "id": "val-receipt-008",
+          "characters": 69,
+          "edits": 0,
+          "ocr_ms": 157.13886699995783
+        },
+        {
+          "id": "val-receipt-009",
+          "characters": 80,
+          "edits": 7,
+          "ocr_ms": 176.57432399983009
+        },
+        {
+          "id": "val-receipt-010",
+          "characters": 83,
+          "edits": 22,
+          "ocr_ms": 172.27207299993097
+        },
+        {
+          "id": "val-receipt-011",
+          "characters": 58,
+          "edits": 3,
+          "ocr_ms": 176.96201399985512
+        },
+        {
+          "id": "val-invoice-000",
+          "characters": 78,
+          "edits": 0,
+          "ocr_ms": 214.4684180002514
+        },
+        {
+          "id": "val-invoice-001",
+          "characters": 63,
+          "edits": 6,
+          "ocr_ms": 196.6193039997961
+        },
+        {
+          "id": "val-invoice-002",
+          "characters": 89,
+          "edits": 0,
+          "ocr_ms": 217.9651559999911
+        },
+        {
+          "id": "val-invoice-003",
+          "characters": 63,
+          "edits": 0,
+          "ocr_ms": 190.2255800000603
+        },
+        {
+          "id": "val-invoice-004",
+          "characters": 76,
+          "edits": 3,
+          "ocr_ms": 205.40168500019718
+        },
+        {
+          "id": "val-invoice-005",
+          "characters": 75,
+          "edits": 1,
+          "ocr_ms": 213.27782400021533
+        },
+        {
+          "id": "val-invoice-006",
+          "characters": 93,
+          "edits": 1,
+          "ocr_ms": 253.10380299970348
+        },
+        {
+          "id": "val-invoice-007",
+          "characters": 77,
+          "edits": 0,
+          "ocr_ms": 197.1713800003272
+        },
+        {
+          "id": "val-invoice-008",
+          "characters": 90,
+          "edits": 15,
+          "ocr_ms": 200.80532400015727
+        },
+        {
+          "id": "val-invoice-009",
+          "characters": 90,
+          "edits": 4,
+          "ocr_ms": 254.04933500021798
+        },
+        {
+          "id": "val-invoice-010",
+          "characters": 62,
+          "edits": 2,
+          "ocr_ms": 189.52194600024086
+        },
+        {
+          "id": "val-invoice-011",
+          "characters": 62,
+          "edits": 4,
+          "ocr_ms": 201.2185829998998
+        }
+      ]
+    },
+    {
+      "scale": 2.0,
+      "cer": 0.03691275167785235,
+      "documents": [
+        {
+          "id": "val-receipt-000",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 232.06009200021072
+        },
+        {
+          "id": "val-receipt-001",
+          "characters": 72,
+          "edits": 1,
+          "ocr_ms": 235.30999100012195
+        },
+        {
+          "id": "val-receipt-002",
+          "characters": 56,
+          "edits": 0,
+          "ocr_ms": 178.3196629999111
+        },
+        {
+          "id": "val-receipt-003",
+          "characters": 69,
+          "edits": 1,
+          "ocr_ms": 235.01162899992778
+        },
+        {
+          "id": "val-receipt-004",
+          "characters": 58,
+          "edits": 4,
+          "ocr_ms": 217.54569899985654
+        },
+        {
+          "id": "val-receipt-005",
+          "characters": 82,
+          "edits": 4,
+          "ocr_ms": 310.25578800017684
+        },
+        {
+          "id": "val-receipt-006",
+          "characters": 80,
+          "edits": 1,
+          "ocr_ms": 253.69472400006998
+        },
+        {
+          "id": "val-receipt-007",
+          "characters": 83,
+          "edits": 4,
+          "ocr_ms": 330.55374199966536
+        },
+        {
+          "id": "val-receipt-008",
+          "characters": 69,
+          "edits": 0,
+          "ocr_ms": 243.86136199973407
+        },
+        {
+          "id": "val-receipt-009",
+          "characters": 80,
+          "edits": 5,
+          "ocr_ms": 276.2934590000441
+        },
+        {
+          "id": "val-receipt-010",
+          "characters": 83,
+          "edits": 4,
+          "ocr_ms": 268.1998839998414
+        },
+        {
+          "id": "val-receipt-011",
+          "characters": 58,
+          "edits": 3,
+          "ocr_ms": 233.5799349998524
+        },
+        {
+          "id": "val-invoice-000",
+          "characters": 78,
+          "edits": 0,
+          "ocr_ms": 278.1090039998162
+        },
+        {
+          "id": "val-invoice-001",
+          "characters": 63,
+          "edits": 0,
+          "ocr_ms": 322.85454800012303
+        },
+        {
+          "id": "val-invoice-002",
+          "characters": 89,
+          "edits": 0,
+          "ocr_ms": 298.9873000001353
+        },
+        {
+          "id": "val-invoice-003",
+          "characters": 63,
+          "edits": 1,
+          "ocr_ms": 304.8639130001902
+        },
+        {
+          "id": "val-invoice-004",
+          "characters": 76,
+          "edits": 3,
+          "ocr_ms": 306.616053000198
+        },
+        {
+          "id": "val-invoice-005",
+          "characters": 75,
+          "edits": 1,
+          "ocr_ms": 282.6800990001175
+        },
+        {
+          "id": "val-invoice-006",
+          "characters": 93,
+          "edits": 0,
+          "ocr_ms": 301.039800000126
+        },
+        {
+          "id": "val-invoice-007",
+          "characters": 77,
+          "edits": 1,
+          "ocr_ms": 238.63933599977827
+        },
+        {
+          "id": "val-invoice-008",
+          "characters": 90,
+          "edits": 15,
+          "ocr_ms": 224.91229200022644
+        },
+        {
+          "id": "val-invoice-009",
+          "characters": 90,
+          "edits": 13,
+          "ocr_ms": 291.59308699991016
+        },
+        {
+          "id": "val-invoice-010",
+          "characters": 62,
+          "edits": 3,
+          "ocr_ms": 242.3879470002248
+        },
+        {
+          "id": "val-invoice-011",
+          "characters": 62,
+          "edits": 2,
+          "ocr_ms": 257.1425910000471
+        }
+      ]
+    },
+    {
+      "scale": 3.0,
+      "cer": 0.03355704697986577,
+      "documents": [
+        {
+          "id": "val-receipt-000",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 353.6555949999638
+        },
+        {
+          "id": "val-receipt-001",
+          "characters": 72,
+          "edits": 5,
+          "ocr_ms": 368.4936879999441
+        },
+        {
+          "id": "val-receipt-002",
+          "characters": 56,
+          "edits": 0,
+          "ocr_ms": 250.18425100006425
+        },
+        {
+          "id": "val-receipt-003",
+          "characters": 69,
+          "edits": 1,
+          "ocr_ms": 353.54259499990803
+        },
+        {
+          "id": "val-receipt-004",
+          "characters": 58,
+          "edits": 4,
+          "ocr_ms": 373.4223569999813
+        },
+        {
+          "id": "val-receipt-005",
+          "characters": 82,
+          "edits": 4,
+          "ocr_ms": 379.22978200003854
+        },
+        {
+          "id": "val-receipt-006",
+          "characters": 80,
+          "edits": 0,
+          "ocr_ms": 350.0640289998955
+        },
+        {
+          "id": "val-receipt-007",
+          "characters": 83,
+          "edits": 2,
+          "ocr_ms": 392.3884050000197
+        },
+        {
+          "id": "val-receipt-008",
+          "characters": 69,
+          "edits": 0,
+          "ocr_ms": 273.64296999985527
+        },
+        {
+          "id": "val-receipt-009",
+          "characters": 80,
+          "edits": 7,
+          "ocr_ms": 356.004517999736
+        },
+        {
+          "id": "val-receipt-010",
+          "characters": 83,
+          "edits": 10,
+          "ocr_ms": 421.43075400008456
+        },
+        {
+          "id": "val-receipt-011",
+          "characters": 58,
+          "edits": 3,
+          "ocr_ms": 321.9307620001928
+        },
+        {
+          "id": "val-invoice-000",
+          "characters": 78,
+          "edits": 1,
+          "ocr_ms": 421.5231630000744
+        },
+        {
+          "id": "val-invoice-001",
+          "characters": 63,
+          "edits": 1,
+          "ocr_ms": 386.38772700005575
+        },
+        {
+          "id": "val-invoice-002",
+          "characters": 89,
+          "edits": 0,
+          "ocr_ms": 381.22920500018154
+        },
+        {
+          "id": "val-invoice-003",
+          "characters": 63,
+          "edits": 0,
+          "ocr_ms": 392.90626100000736
+        },
+        {
+          "id": "val-invoice-004",
+          "characters": 76,
+          "edits": 2,
+          "ocr_ms": 407.77019300003303
+        },
+        {
+          "id": "val-invoice-005",
+          "characters": 75,
+          "edits": 3,
+          "ocr_ms": 426.722522000091
+        },
+        {
+          "id": "val-invoice-006",
+          "characters": 93,
+          "edits": 1,
+          "ocr_ms": 441.8306649999977
+        },
+        {
+          "id": "val-invoice-007",
+          "characters": 77,
+          "edits": 1,
+          "ocr_ms": 402.4222509997344
+        },
+        {
+          "id": "val-invoice-008",
+          "characters": 90,
+          "edits": 0,
+          "ocr_ms": 412.90154599983
+        },
+        {
+          "id": "val-invoice-009",
+          "characters": 90,
+          "edits": 9,
+          "ocr_ms": 456.58375700031684
+        },
+        {
+          "id": "val-invoice-010",
+          "characters": 62,
+          "edits": 2,
+          "ocr_ms": 388.00010999966617
+        },
+        {
+          "id": "val-invoice-011",
+          "characters": 62,
+          "edits": 4,
+          "ocr_ms": 378.1724679997751
+        }
+      ]
+    }
+  ]
+}

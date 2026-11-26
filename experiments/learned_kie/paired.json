@@ -1,0 +1,44 @@
+{
+  "resampling_unit": "page",
+  "pages": 48,
+  "seed": 37,
+  "resamples": 10000,
+  "vs_v1_rules": {
+    "proposal_role_confidence": {
+      "gained_fields": 3,
+      "lost_fields": 32,
+      "delta_em": -0.20138888888888887,
+      "bootstrap_95_percentile_interval": [
+        -0.24999999999999997,
+        -0.15277777777777776
+      ]
+    },
+    "neural_no_augmentation": {
+      "gained_fields": 6,
+      "lost_fields": 3,
+      "delta_em": 0.020833333333333332,
+      "bootstrap_95_percentile_interval": [
+        -0.020833333333333332,
+        0.0625
+      ]
+    },
+    "neural_augmented": {
+      "gained_fields": 6,
+      "lost_fields": 2,
+      "delta_em": 0.027777777777777776,
+      "bootstrap_95_percentile_interval": [
+        -0.006944444444444445,
+        0.06944444444444443
+      ]
+    },
+    "v1_fill_missing_with_neural": {
+      "gained_fields": 6,
+      "lost_fields": 0,
+      "delta_em": 0.041666666666666664,
+      "bootstrap_95_percentile_interval": [
+        0.013888888888888888,
+        0.07638888888888888
+      ]
+    }
+  }
+}

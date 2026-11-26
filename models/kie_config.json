@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "issuer",
+    "date",
+    "amount",
+    "other"
+  ],
+  "thresholds": {
+    "issuer": 0,
+    "date": 0,
+    "amount": 6
+  },
+  "feature_dim": 531,
+  "normalization": "NFKC; date YYYY-MM-DD; integer KRW; compact Hangul issuer"
+}

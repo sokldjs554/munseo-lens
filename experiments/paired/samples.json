@@ -1,0 +1,9162 @@
+[
+  {
+    "source": "test-receipt-000",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          61,
+          410,
+          91
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9695
+      },
+      {
+        "box": [
+          41,
+          162,
+          216,
+          183
+        ],
+        "text": "발행일 2024-03-05",
+        "confidence": 0.8976
+      },
+      {
+        "box": [
+          48,
+          212,
+          247,
+          234
+        ],
+        "text": "수첩 7개 129,500원",
+        "confidence": 0.8769
+      },
+      {
+        "box": [
+          48,
+          262,
+          287,
+          284
+        ],
+        "text": "복사용지 7개 117,600원",
+        "confidence": 0.9213
+      },
+      {
+        "box": [
+          48,
+          312,
+          255,
+          334
+        ],
+        "text": "색종이 4개 65,600원",
+        "confidence": 0.9079
+      },
+      {
+        "box": [
+          40,
+          362,
+          208,
+          389
+        ],
+        "text": "합계 312,700원",
+        "confidence": 0.9182
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 7,
+          "tp": 3,
+          "fp": 3,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 2,
+          "field_fn": 1,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-000",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          53,
+          100,
+          197,
+          130
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.8587
+      },
+      {
+        "box": [
+          49,
+          149,
+          224,
+          180
+        ],
+        "text": "발행일 2024-03-05",
+        "confidence": 0.9125
+      },
+      {
+        "box": [
+          52,
+          200,
+          251,
+          234
+        ],
+        "text": "수접 7개 129,500원",
+        "confidence": 0.5406
+      },
+      {
+        "box": [
+          49,
+          249,
+          287,
+          291
+        ],
+        "text": "복사용지 7개 117,600원",
+        "confidence": 0.8828
+      },
+      {
+        "box": [
+          45,
+          300,
+          252,
+          335
+        ],
+        "text": "색종이 4개 65,600원",
+        "confidence": 0.9064
+      },
+      {
+        "box": [
+          28,
+          348,
+          201,
+          390
+        ],
+        "text": "항계312.700원",
+        "confidence": 0.4495
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-000",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          34,
+          62,
+          409,
+          88
+        ],
+        "text": "ㄴㄴ",
+        "confidence": 0.0
+      },
+      {
+        "box": [
+          40,
+          112,
+          124,
+          125
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9426
+      },
+      {
+        "box": [
+          40,
+          162,
+          144,
+          175
+        ],
+        "text": "발행일 2024-03-05",
+        "confidence": 0.8349
+      },
+      {
+        "box": [
+          48,
+          211,
+          165,
+          224
+        ],
+        "text": "수첩 7개 129,500원",
+        "confidence": 0.8452
+      },
+      {
+        "box": [
+          48,
+          261,
+          189,
+          274
+        ],
+        "text": "복사용지 7개 117.600원",
+        "confidence": 0.8229
+      },
+      {
+        "box": [
+          48,
+          311,
+          170,
+          324
+        ],
+        "text": "색증이 4개 65.600원",
+        "confidence": 0.8209
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 18,
+          "tp": 4,
+          "fp": 2,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 18,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 18,
+          "tp": 5,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-000",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          61,
+          410,
+          93
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.964
+      },
+      {
+        "box": [
+          39,
+          111,
+          186,
+          134
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9196
+      },
+      {
+        "box": [
+          39,
+          161,
+          217,
+          184
+        ],
+        "text": "발행일 2024-03-05",
+        "confidence": 0.8732
+      },
+      {
+        "box": [
+          48,
+          211,
+          248,
+          234
+        ],
+        "text": "수첩 7개 129.500원",
+        "confidence": 0.6423
+      },
+      {
+        "box": [
+          48,
+          261,
+          288,
+          284
+        ],
+        "text": "복사용지 7개 117.600원",
+        "confidence": 0.8799
+      },
+      {
+        "box": [
+          48,
+          311,
+          256,
+          334
+        ],
+        "text": "색종이 4개 65.600원",
+        "confidence": 0.8111
+      },
+      {
+        "box": [
+          40,
+          361,
+          209,
+          389
+        ],
+        "text": "합계 312,700원",
+        "confidence": 0.7009
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 6
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 3,
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 6
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 3,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 6
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 3,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-000",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          61,
+          410,
+          91
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9695
+      },
+      {
+        "box": [
+          41,
+          162,
+          216,
+          183
+        ],
+        "text": "발행일 2024-03-05",
+        "confidence": 0.8976
+      },
+      {
+        "box": [
+          48,
+          212,
+          247,
+          234
+        ],
+        "text": "수첩 7개 129,500원",
+        "confidence": 0.8769
+      },
+      {
+        "box": [
+          48,
+          262,
+          287,
+          284
+        ],
+        "text": "복사용지 7개 117,600원",
+        "confidence": 0.9213
+      },
+      {
+        "box": [
+          48,
+          312,
+          255,
+          334
+        ],
+        "text": "색종이 4개 65,600원",
+        "confidence": 0.9079
+      },
+      {
+        "box": [
+          40,
+          362,
+          208,
+          389
+        ],
+        "text": "합계 312,7(_ 김",
+        "confidence": 0.3119
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 10,
+          "tp": 2,
+          "fp": 4,
+          "fn": 5,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 3,
+          "field_fn": 1,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 10,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 10,
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-000",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          61,
+          410,
+          93
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.6667
+      },
+      {
+        "box": [
+          40,
+          112,
+          186,
+          134
+        ],
+        "text": "불행처 누리서림",
+        "confidence": 0.8215
+      },
+      {
+        "box": [
+          40,
+          161,
+          216,
+          184
+        ],
+        "text": "뭘형일 2024-03-05",
+        "confidence": 0.7607
+      },
+      {
+        "box": [
+          49,
+          211,
+          247,
+          233
+        ],
+        "text": "수접 7개 129.500원",
+        "confidence": 0.6798
+      },
+      {
+        "box": [
+          48,
+          260,
+          288,
+          284
+        ],
+        "text": "복사용지 7개 117.600원",
+        "confidence": 0.7498
+      },
+      {
+        "box": [
+          48,
+          311,
+          255,
+          334
+        ],
+        "text": "색종이 4개 65.600원",
+        "confidence": 0.8203
+      },
+      {
+        "box": [
+          40,
+          361,
+          208,
+          388
+        ],
+        "text": "협계 312,700원",
+        "confidence": 0.5103
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 2,
+          "amount": 6
+        },
+        "warnings": [
+          "missing_issuer",
+          "role_fallback_date",
+          "role_fallback_amount",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-03-05",
+          "amount": "312700"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 2,
+          "amount": 6
+        },
+        "warnings": [
+          "missing_issuer",
+          "role_fallback_date",
+          "role_fallback_amount",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 73,
+          "edits": 8,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          152,
+          27,
+          301,
+          56
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9694
+      },
+      {
+        "box": [
+          286,
+          72,
+          423,
+          92
+        ],
+        "text": "발행처 모래서점",
+        "confidence": 0.9436
+      },
+      {
+        "box": [
+          37,
+          116,
+          234,
+          137
+        ],
+        "text": "지우개 4개 10,000원",
+        "confidence": 0.9201
+      },
+      {
+        "box": [
+          37,
+          160,
+          234,
+          181
+        ],
+        "text": "색종이 4개 43,600원",
+        "confidence": 0.912
+      },
+      {
+        "box": [
+          257,
+          204,
+          425,
+          223
+        ],
+        "text": "발행일 2024-04-30",
+        "confidence": 0.9204
+      },
+      {
+        "box": [
+          275,
+          248,
+          422,
+          273
+        ],
+        "text": "합계 53,600원",
+        "confidence": 0.9086
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          171,
+          23,
+          320,
+          62
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9629
+      },
+      {
+        "box": [
+          301,
+          78,
+          438,
+          109
+        ],
+        "text": "발행저 모래서점",
+        "confidence": 0.84
+      },
+      {
+        "box": [
+          49,
+          100,
+          246,
+          136
+        ],
+        "text": "지우개 4개 10,000원",
+        "confidence": 0.8087
+      },
+      {
+        "box": [
+          46,
+          144,
+          242,
+          179
+        ],
+        "text": "색종이 4개 43,600원",
+        "confidence": 0.8999
+      },
+      {
+        "box": [
+          261,
+          207,
+          428,
+          238
+        ],
+        "text": "발행일 2024-04-30",
+        "confidence": 0.876
+      },
+      {
+        "box": [
+          276,
+          252,
+          422,
+          288
+        ],
+        "text": "합계 53,600원",
+        "confidence": 0.9247
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2024-04-30",
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          181,
+          27,
+          272,
+          46
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9665
+      },
+      {
+        "box": [
+          339,
+          72,
+          423,
+          85
+        ],
+        "text": "발행처 모래서점",
+        "confidence": 0.9428
+      },
+      {
+        "box": [
+          37,
+          115,
+          159,
+          128
+        ],
+        "text": "지우개 4개 10,000원",
+        "confidence": 0.7553
+      },
+      {
+        "box": [
+          37,
+          159,
+          159,
+          172
+        ],
+        "text": "색종이 4개 43,600원",
+        "confidence": 0.8814
+      },
+      {
+        "box": [
+          320,
+          204,
+          424,
+          217
+        ],
+        "text": "발행일 2024-04-30'",
+        "confidence": 0.1999
+      },
+      {
+        "box": [
+          335,
+          247,
+          423,
+          263
+        ],
+        "text": "합계 53,600원",
+        "confidence": 0.8457
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          152,
+          26,
+          301,
+          58
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9632
+      },
+      {
+        "box": [
+          284,
+          71,
+          424,
+          93
+        ],
+        "text": "발행처 모레서점",
+        "confidence": 0.7946
+      },
+      {
+        "box": [
+          37,
+          115,
+          235,
+          137
+        ],
+        "text": "지우계 4게 10.000원",
+        "confidence": 0.7565
+      },
+      {
+        "box": [
+          37,
+          159,
+          235,
+          181
+        ],
+        "text": "색종이 세 43.600왼",
+        "confidence": 0.587
+      },
+      {
+        "box": [
+          255,
+          203,
+          426,
+          225
+        ],
+        "text": "발햄일 2024.04 30",
+        "confidence": 0.8135
+      },
+      {
+        "box": [
+          275,
+          247,
+          423,
+          273
+        ],
+        "text": "합계 53,600원",
+        "confidence": 0.832
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "모레서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 11,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "모레서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 11,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "모레서점",
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 11,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          152,
+          27,
+          301,
+          56
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9694
+      },
+      {
+        "box": [
+          286,
+          72,
+          423,
+          92
+        ],
+        "text": "발행처 모래서점",
+        "confidence": 0.9436
+      },
+      {
+        "box": [
+          37,
+          116,
+          234,
+          137
+        ],
+        "text": "지우개 4개 10,000원",
+        "confidence": 0.9201
+      },
+      {
+        "box": [
+          37,
+          160,
+          234,
+          181
+        ],
+        "text": "색종이 4개 43,600원",
+        "confidence": 0.912
+      },
+      {
+        "box": [
+          257,
+          204,
+          425,
+          223
+        ],
+        "text": "발행일 2024-04-30",
+        "confidence": 0.9204
+      },
+      {
+        "box": [
+          275,
+          248,
+          396,
+          273
+        ],
+        "text": "합계 53,60(",
+        "confidence": 0.9261
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 2,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "모래서점",
+          "date": "2024-04-30",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-006",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "ocr": [
+      {
+        "box": [
+          153,
+          26,
+          301,
+          57
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9591
+      },
+      {
+        "box": [
+          284,
+          72,
+          423,
+          92
+        ],
+        "text": "발램쳐 모려서정",
+        "confidence": 0.8524
+      },
+      {
+        "box": [
+          37,
+          115,
+          234,
+          137
+        ],
+        "text": "지우개 4개 10.000원",
+        "confidence": 0.8051
+      },
+      {
+        "box": [
+          37,
+          159,
+          234,
+          180
+        ],
+        "text": "색중이 4개 43,600원",
+        "confidence": 0.6042
+      },
+      {
+        "box": [
+          255,
+          203,
+          425,
+          224
+        ],
+        "text": "말행일 2024.04-30",
+        "confidence": 0.5751
+      },
+      {
+        "box": [
+          275,
+          247,
+          423,
+          274
+        ],
+        "text": "합계 53,600원",
+        "confidence": 0.8607
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 8,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 8,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "53600"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 58,
+          "edits": 8,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          238,
+          68,
+          405,
+          101
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9698
+      },
+      {
+        "box": [
+          37,
+          116,
+          186,
+          138
+        ],
+        "text": "발행처 새벽서점",
+        "confidence": 0.9436
+      },
+      {
+        "box": [
+          37,
+          162,
+          221,
+          184
+        ],
+        "text": "발행일 2023-11-12",
+        "confidence": 0.9217
+      },
+      {
+        "box": [
+          44,
+          208,
+          227,
+          231
+        ],
+        "text": "연필 1개 9,200원",
+        "confidence": 0.9161
+      },
+      {
+        "box": [
+          45,
+          254,
+          261,
+          277
+        ],
+        "text": "책갈피 8개 56,800원",
+        "confidence": 0.8054
+      },
+      {
+        "box": [
+          36,
+          300,
+          201,
+          329
+        ],
+        "text": "합계 66,000원",
+        "confidence": 0.9128
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 0,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          48,
+          73,
+          418,
+          135
+        ],
+        "text": "발행처 새벽서점 때 르수종",
+        "confidence": 0.5752
+      },
+      {
+        "box": [
+          45,
+          150,
+          227,
+          181
+        ],
+        "text": "발행일 2023-11-12",
+        "confidence": 0.911
+      },
+      {
+        "box": [
+          49,
+          197,
+          231,
+          230
+        ],
+        "text": "연필 1개 9,200원",
+        "confidence": 0.9195
+      },
+      {
+        "box": [
+          46,
+          242,
+          262,
+          283
+        ],
+        "text": "책갈피 8개 56,800원",
+        "confidence": 0.8813
+      },
+      {
+        "box": [
+          31,
+          288,
+          198,
+          329
+        ],
+        "text": "합계 66.000원",
+        "confidence": 0.7615
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽서점 때 르수종",
+          "date": "2023-11-12",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 10,
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽서점때르수종",
+          "date": "2023-11-12",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 10,
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽서점때르수종",
+          "date": "2023-11-12",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 10,
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          301,
+          69,
+          406,
+          90
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9686
+      },
+      {
+        "box": [
+          36,
+          114,
+          134,
+          129
+        ],
+        "text": "발행처 새벽서점",
+        "confidence": 0.9431
+      },
+      {
+        "box": [
+          36,
+          160,
+          156,
+          175
+        ],
+        "text": "발행일 2023-11-12'",
+        "confidence": 0.6877
+      },
+      {
+        "box": [
+          44,
+          206,
+          162,
+          222
+        ],
+        "text": "연필 1개 9,200원",
+        "confidence": 0.9181
+      },
+      {
+        "box": [
+          44,
+          252,
+          184,
+          268
+        ],
+        "text": "책갈피 8개 56,800원",
+        "confidence": 0.8792
+      },
+      {
+        "box": [
+          36,
+          298,
+          136,
+          316
+        ],
+        "text": "합계 66,000원",
+        "confidence": 0.898
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": null,
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": null,
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": null,
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          237,
+          68,
+          406,
+          102
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9618
+      },
+      {
+        "box": [
+          36,
+          115,
+          187,
+          138
+        ],
+        "text": "발행처 새벽서점",
+        "confidence": 0.9407
+      },
+      {
+        "box": [
+          36,
+          161,
+          221,
+          184
+        ],
+        "text": "발행일 2023-11-12",
+        "confidence": 0.9108
+      },
+      {
+        "box": [
+          44,
+          208,
+          227,
+          231
+        ],
+        "text": "연필 1개 9,200원",
+        "confidence": 0.6314
+      },
+      {
+        "box": [
+          44,
+          254,
+          261,
+          277
+        ],
+        "text": "책갈피 8개 56.800원",
+        "confidence": 0.73
+      },
+      {
+        "box": [
+          36,
+          300,
+          201,
+          329
+        ],
+        "text": "합계 66,000원",
+        "confidence": 0.9156
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          238,
+          68,
+          405,
+          101
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9698
+      },
+      {
+        "box": [
+          37,
+          116,
+          186,
+          138
+        ],
+        "text": "발행처 ㆍ |서점",
+        "confidence": 0.7771
+      },
+      {
+        "box": [
+          37,
+          162,
+          221,
+          184
+        ],
+        "text": "발행일 2023-11-12",
+        "confidence": 0.9217
+      },
+      {
+        "box": [
+          44,
+          208,
+          227,
+          231
+        ],
+        "text": "연필 1개 9,200원",
+        "confidence": 0.9161
+      },
+      {
+        "box": [
+          45,
+          254,
+          261,
+          277
+        ],
+        "text": "책갈피 8개 56,800원",
+        "confidence": 0.8054
+      },
+      {
+        "box": [
+          36,
+          300,
+          201,
+          329
+        ],
+        "text": "합계 66,000원",
+        "confidence": 0.9128
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "ㆍ |서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 2,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "ᆞ |서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "ᆞ |서점",
+          "date": "2023-11-12",
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-012",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "ocr": [
+      {
+        "box": [
+          237,
+          68,
+          407,
+          102
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9688
+      },
+      {
+        "box": [
+          35,
+          116,
+          188,
+          139
+        ],
+        "text": "발햄처 새먹서점",
+        "confidence": 0.705
+      },
+      {
+        "box": [
+          35,
+          161,
+          221,
+          185
+        ],
+        "text": "날햄일 2023. 11 1그",
+        "confidence": 0.3805
+      },
+      {
+        "box": [
+          45,
+          207,
+          227,
+          231
+        ],
+        "text": "면렬 17 9,200원",
+        "confidence": 0.5092
+      },
+      {
+        "box": [
+          45,
+          253,
+          262,
+          277
+        ],
+        "text": "책같미 8개 56.800원",
+        "confidence": 0.8564
+      },
+      {
+        "box": [
+          36,
+          299,
+          201,
+          330
+        ],
+        "text": "합지 66,000원",
+        "confidence": 0.8922
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 14,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "role_fallback_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 14,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "66000"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "role_fallback_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 56,
+          "edits": 14,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          150,
+          40,
+          303,
+          70
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9675
+      },
+      {
+        "box": [
+          279,
+          90,
+          422,
+          111
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9432
+      },
+      {
+        "box": [
+          37,
+          139,
+          224,
+          161
+        ],
+        "text": "수첩 3개 56,400원",
+        "confidence": 0.9244
+      },
+      {
+        "box": [
+          37,
+          188,
+          244,
+          210
+        ],
+        "text": "색종이 4개 36,800원",
+        "confidence": 0.8735
+      },
+      {
+        "box": [
+          248,
+          237,
+          423,
+          258
+        ],
+        "text": "발행일 2023-07-06",
+        "confidence": 0.928
+      },
+      {
+        "box": [
+          269,
+          286,
+          422,
+          313
+        ],
+        "text": "합계 93,200원",
+        "confidence": 0.9155
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          131,
+          37,
+          284,
+          78
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9685
+      },
+      {
+        "box": [
+          263,
+          73,
+          408,
+          107
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9363
+      },
+      {
+        "box": [
+          28,
+          136,
+          215,
+          177
+        ],
+        "text": "수첩 3개 56,400원",
+        "confidence": 0.9153
+      },
+      {
+        "box": [
+          33,
+          183,
+          239,
+          226
+        ],
+        "text": "색종이 4개 36,800원",
+        "confidence": 0.8982
+      },
+      {
+        "box": [
+          246,
+          222,
+          422,
+          256
+        ],
+        "text": "발행일 2023-07-06",
+        "confidence": 0.8896
+      },
+      {
+        "box": [
+          272,
+          268,
+          426,
+          306
+        ],
+        "text": "합계 93,200원",
+        "confidence": 0.7808
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          178,
+          41,
+          273,
+          60
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9698
+      },
+      {
+        "box": [
+          339,
+          90,
+          423,
+          103
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9426
+      },
+      {
+        "box": [
+          37,
+          138,
+          147,
+          151
+        ],
+        "text": "수첩 3개 56,400원",
+        "confidence": 0.8748
+      },
+      {
+        "box": [
+          37,
+          187,
+          159,
+          200
+        ],
+        "text": "색증이 4개 36.800원",
+        "confidence": 0.7784
+      },
+      {
+        "box": [
+          320,
+          237,
+          424,
+          250
+        ],
+        "text": "발행일 2023-07-06",
+        "confidence": 0.7703
+      },
+      {
+        "box": [
+          329,
+          285,
+          423,
+          302
+        ],
+        "text": "합계 93,200원",
+        "confidence": 0.9166
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          149,
+          40,
+          303,
+          72
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9319
+      },
+      {
+        "box": [
+          277,
+          89,
+          424,
+          112
+        ],
+        "text": "발행처 누리서임",
+        "confidence": 0.6189
+      },
+      {
+        "box": [
+          37,
+          138,
+          225,
+          161
+        ],
+        "text": "수첩 3게 56.400원",
+        "confidence": 0.8493
+      },
+      {
+        "box": [
+          37,
+          187,
+          245,
+          210
+        ],
+        "text": "섹품이 4게 36.800원",
+        "confidence": 0.3892
+      },
+      {
+        "box": [
+          246,
+          236,
+          425,
+          259
+        ],
+        "text": "발행일 2023-07-06",
+        "confidence": 0.6674
+      },
+      {
+        "box": [
+          269,
+          285,
+          423,
+          313
+        ],
+        "text": "합계 93,200원",
+        "confidence": 0.8779
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서임",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "low_confidence_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서임",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "low_confidence_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서임",
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "low_confidence_issuer",
+          "low_confidence_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          150,
+          40,
+          303,
+          70
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9675
+      },
+      {
+        "box": [
+          279,
+          90,
+          422,
+          111
+        ],
+        "text": "발행처 누리서림",
+        "confidence": 0.9432
+      },
+      {
+        "box": [
+          37,
+          139,
+          224,
+          161
+        ],
+        "text": "수첩 3개 56,400원",
+        "confidence": 0.9244
+      },
+      {
+        "box": [
+          37,
+          188,
+          244,
+          210
+        ],
+        "text": "색종이 4개 36,800원",
+        "confidence": 0.8735
+      },
+      {
+        "box": [
+          248,
+          237,
+          423,
+          258
+        ],
+        "text": "발행일 2023-07-06",
+        "confidence": 0.928
+      },
+      {
+        "box": [
+          269,
+          286,
+          422,
+          313
+        ],
+        "text": "합계 93,20 !",
+        "confidence": 0.8528
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "누리서림",
+          "date": "2023-07-06",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 4,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-receipt-018",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "ocr": [
+      {
+        "box": [
+          149,
+          40,
+          303,
+          70
+        ],
+        "text": "구매 영수증",
+        "confidence": 0.9697
+      },
+      {
+        "box": [
+          278,
+          89,
+          424,
+          111
+        ],
+        "text": "발햄쳐 누리서림",
+        "confidence": 0.7601
+      },
+      {
+        "box": [
+          37,
+          138,
+          225,
+          160
+        ],
+        "text": "수점 3개 56,400된",
+        "confidence": 0.8412
+      },
+      {
+        "box": [
+          37,
+          187,
+          244,
+          209
+        ],
+        "text": "색종이 4개 36.800퀸",
+        "confidence": 0.7759
+      },
+      {
+        "box": [
+          247,
+          236,
+          424,
+          258
+        ],
+        "text": "발행열 2023-07-06",
+        "confidence": 0.8398
+      },
+      {
+        "box": [
+          269,
+          285,
+          422,
+          312
+        ],
+        "text": "합계 93,200원",
+        "confidence": 0.9133
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "role_fallback_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-07-06",
+          "amount": "93200"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 4,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_issuer",
+          "role_fallback_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 57,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          34,
+          402,
+          63
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9663
+      },
+      {
+        "box": [
+          57,
+          86,
+          196,
+          106
+        ],
+        "text": "발행처 여울공방",
+        "confidence": 0.9285
+      },
+      {
+        "box": [
+          57,
+          137,
+          225,
+          157
+        ],
+        "text": "발행일 2023-02-22",
+        "confidence": 0.7355
+      },
+      {
+        "box": [
+          56,
+          188,
+          238,
+          213
+        ],
+        "text": "합계 11166,000원",
+        "confidence": 0.6285
+      },
+      {
+        "box": [
+          64,
+          238,
+          298,
+          260
+        ],
+        "text": "문서 인쇄 5개 282,500원",
+        "confidence": 0.853
+      },
+      {
+        "box": [
+          64,
+          289,
+          298,
+          311
+        ],
+        "text": "원고 교정 5개 355,000원",
+        "confidence": 0.9187
+      },
+      {
+        "box": [
+          64,
+          340,
+          298,
+          362
+        ],
+        "text": "포장 작업 7개 528,500원",
+        "confidence": 0.9002
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 4,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          75,
+          61,
+          214,
+          93
+        ],
+        "text": "발행처 여울공방",
+        "confidence": 0.8052
+      },
+      {
+        "box": [
+          70,
+          112,
+          237,
+          145
+        ],
+        "text": "발행일 2023-02.22",
+        "confidence": 0.8679
+      },
+      {
+        "box": [
+          61,
+          162,
+          247,
+          211
+        ],
+        "text": "하계 1166.000원",
+        "confidence": 0.3871
+      },
+      {
+        "box": [
+          63,
+          266,
+          296,
+          312
+        ],
+        "text": "원고 교정 5개 355,000원",
+        "confidence": 0.9159
+      },
+      {
+        "box": [
+          57,
+          317,
+          291,
+          363
+        ],
+        "text": "포장 작업 7개 528,500원",
+        "confidence": 0.8826
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 23,
+          "tp": 3,
+          "fp": 2,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 1,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 23,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 23,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          56,
+          86,
+          142,
+          99
+        ],
+        "text": "발행처 여울공방",
+        "confidence": 0.8863
+      },
+      {
+        "box": [
+          56,
+          137,
+          160,
+          150
+        ],
+        "text": "발행일 2023-02-22'",
+        "confidence": 0.4978
+      },
+      {
+        "box": [
+          64,
+          238,
+          209,
+          251
+        ],
+        "text": "문서 인쇄 5개 282.500원",
+        "confidence": 0.634
+      },
+      {
+        "box": [
+          64,
+          289,
+          209,
+          302
+        ],
+        "text": "원고 교정 5개 355,000원",
+        "confidence": 0.7557
+      },
+      {
+        "box": [
+          64,
+          340,
+          209,
+          353
+        ],
+        "text": "포장 작업 7개 528,500원",
+        "confidence": 0.7798
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 18,
+          "tp": 3,
+          "fp": 2,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 1,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 18,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 18,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          255,
+          33,
+          403,
+          64
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9608
+      },
+      {
+        "box": [
+          56,
+          85,
+          196,
+          107
+        ],
+        "text": "발행처 여울공방",
+        "confidence": 0.9414
+      },
+      {
+        "box": [
+          56,
+          136,
+          225,
+          158
+        ],
+        "text": "발행일 2023-02.22",
+        "confidence": 0.4128
+      },
+      {
+        "box": [
+          56,
+          187,
+          239,
+          214
+        ],
+        "text": "합계 1.166,000원",
+        "confidence": 0.511
+      },
+      {
+        "box": [
+          64,
+          238,
+          299,
+          260
+        ],
+        "text": "문서 인쇄 5개 282,.500원",
+        "confidence": 0.6536
+      },
+      {
+        "box": [
+          64,
+          289,
+          299,
+          311
+        ],
+        "text": "원고 교정 5개 355,000원",
+        "confidence": 0.8418
+      },
+      {
+        "box": [
+          64,
+          340,
+          299,
+          362
+        ],
+        "text": "포장 작업 7개 528.500원",
+        "confidence": 0.9013
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 4,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 4,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "여울공방",
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 4,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          256,
+          34,
+          402,
+          63
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9193
+      },
+      {
+        "box": [
+          57,
+          86,
+          196,
+          106
+        ],
+        "text": "발행 」울공방",
+        "confidence": 0.7257
+      },
+      {
+        "box": [
+          57,
+          137,
+          225,
+          157
+        ],
+        "text": "발행일 2023-02-22",
+        "confidence": 0.7355
+      },
+      {
+        "box": [
+          56,
+          188,
+          238,
+          213
+        ],
+        "text": "합계 11166,000원",
+        "confidence": 0.6285
+      },
+      {
+        "box": [
+          64,
+          238,
+          298,
+          260
+        ],
+        "text": "문서 인쇄 5개 282,500원",
+        "confidence": 0.853
+      },
+      {
+        "box": [
+          64,
+          289,
+          298,
+          311
+        ],
+        "text": "원고 교정 5개 355,000원",
+        "confidence": 0.9187
+      },
+      {
+        "box": [
+          64,
+          340,
+          298,
+          362
+        ],
+        "text": "포장 작업 7개 528,500원",
+        "confidence": 0.9002
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 3,
+          "tp": 4,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 3,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 3,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-000",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "ocr": [
+      {
+        "box": [
+          255,
+          33,
+          403,
+          65
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9698
+      },
+      {
+        "box": [
+          55,
+          84,
+          196,
+          107
+        ],
+        "text": "랄행처 미울공방",
+        "confidence": 0.741
+      },
+      {
+        "box": [
+          55,
+          136,
+          225,
+          157
+        ],
+        "text": "막섹월 212302-22",
+        "confidence": 0.2802
+      },
+      {
+        "box": [
+          57,
+          187,
+          240,
+          214
+        ],
+        "text": "합계 1166.000된",
+        "confidence": 0.2108
+      },
+      {
+        "box": [
+          64,
+          238,
+          298,
+          260
+        ],
+        "text": "문서 민태 5재 262.500콘",
+        "confidence": 0.4202
+      },
+      {
+        "box": [
+          64,
+          289,
+          298,
+          312
+        ],
+        "text": "원교 교종 5재 355.000현",
+        "confidence": 0.7431
+      },
+      {
+        "box": [
+          64,
+          340,
+          298,
+          361
+        ],
+        "text": "포쯤 작업 7개 528.500연",
+        "confidence": 0.4564
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 24,
+          "tp": 4,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 2,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 24,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 24,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          35,
+          56,
+          190,
+          87
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9624
+      },
+      {
+        "box": [
+          406,
+          102,
+          589,
+          124
+        ],
+        "text": "발행일 2025-11-03",
+        "confidence": 0.9137
+      },
+      {
+        "box": [
+          438,
+          144,
+          587,
+          166
+        ],
+        "text": "발행처 새벽상점",
+        "confidence": 0.9436
+      },
+      {
+        "box": [
+          42,
+          186,
+          286,
+          209
+        ],
+        "text": "문서 인쇄 2개 46,000원",
+        "confidence": 0.9286
+      },
+      {
+        "box": [
+          42,
+          228,
+          299,
+          251
+        ],
+        "text": "도면 출력 6개 315,000원",
+        "confidence": 0.9071
+      },
+      {
+        "box": [
+          414,
+          270,
+          588,
+          298
+        ],
+        "text": "합계 361,000원",
+        "confidence": 0.9175
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [
+          "amount_item_sum_mismatch"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 0,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 2,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": 5
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          49,
+          38,
+          205,
+          78
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.7799
+      },
+      {
+        "box": [
+          417,
+          109,
+          600,
+          140
+        ],
+        "text": "발행일 2025-11-03",
+        "confidence": 0.9065
+      },
+      {
+        "box": [
+          48,
+          153,
+          595,
+          205
+        ],
+        "text": "문서 인쇄 2개 46,000원         렌지 새벽심점",
+        "confidence": 0.6774
+      },
+      {
+        "box": [
+          44,
+          210,
+          301,
+          248
+        ],
+        "text": "도면 출력 6개 315,000원",
+        "confidence": 0.8572
+      },
+      {
+        "box": [
+          414,
+          277,
+          587,
+          314
+        ],
+        "text": "합계 361,000원",
+        "confidence": 0.5756
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 4
+        },
+        "warnings": [
+          "missing_issuer",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 13,
+          "tp": 1,
+          "fp": 4,
+          "fn": 5,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 2,
+          "field_fn": 1,
+          "item_tp": 0,
+          "item_fp": 2,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 4
+        },
+        "warnings": [
+          "missing_issuer",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 13,
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2025-11-03",
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": 4
+        },
+        "warnings": [
+          "missing_issuer",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 13,
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          34,
+          57,
+          133,
+          77
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9049
+      },
+      {
+        "box": [
+          478,
+          98,
+          590,
+          112
+        ],
+        "text": "발행일 2025-11-03'",
+        "confidence": 0.8081
+      },
+      {
+        "box": [
+          498,
+          140,
+          589,
+          154
+        ],
+        "text": "발행처 새벽상점",
+        "confidence": 0.9424
+      },
+      {
+        "box": [
+          42,
+          182,
+          190,
+          196
+        ],
+        "text": "문서 인쇄 2개 46,000원",
+        "confidence": 0.7908
+      },
+      {
+        "box": [
+          42,
+          224,
+          197,
+          238
+        ],
+        "text": "도면 출력 6개 315,000원",
+        "confidence": 0.8729
+      },
+      {
+        "box": [
+          487,
+          266,
+          590,
+          283
+        ],
+        "text": "합계 361,000원",
+        "confidence": 0.9168
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": null,
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date",
+          "amount_item_sum_mismatch"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 1,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 2,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": null,
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": null,
+          "amount": "361000"
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": null,
+          "amount": 5
+        },
+        "warnings": [
+          "missing_date"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          34,
+          55,
+          192,
+          89
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9701
+      },
+      {
+        "box": [
+          404,
+          101,
+          591,
+          125
+        ],
+        "text": "발행일 2025-11-03",
+        "confidence": 0.8446
+      },
+      {
+        "box": [
+          436,
+          143,
+          589,
+          167
+        ],
+        "text": "발행처 새벽상점",
+        "confidence": 0.8762
+      },
+      {
+        "box": [
+          42,
+          185,
+          287,
+          209
+        ],
+        "text": "문서 인쇄 2개 46.000원",
+        "confidence": 0.8604
+      },
+      {
+        "box": [
+          42,
+          227,
+          300,
+          251
+        ],
+        "text": "도면 출력 6개 315.000원",
+        "confidence": 0.8324
+      },
+      {
+        "box": [
+          414,
+          269,
+          589,
+          298
+        ],
+        "text": "합계 361.000원",
+        "confidence": 0.4222
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 3,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 3,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 3,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          35,
+          56,
+          190,
+          87
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9605
+      },
+      {
+        "box": [
+          406,
+          102,
+          589,
+          124
+        ],
+        "text": "발행일 2025-11-03",
+        "confidence": 0.9092
+      },
+      {
+        "box": [
+          438,
+          144,
+          587,
+          166
+        ],
+        "text": "발행처 새벽상점",
+        "confidence": 0.9432
+      },
+      {
+        "box": [
+          42,
+          186,
+          286,
+          209
+        ],
+        "text": "문서 인쇄 2개 46,000원",
+        "confidence": 0.9343
+      },
+      {
+        "box": [
+          42,
+          228,
+          299,
+          251
+        ],
+        "text": "도면 출력 6개 315,000원",
+        "confidence": 0.8972
+      },
+      {
+        "box": [
+          414,
+          270,
+          588,
+          298
+        ],
+        "text": "합계 36106 !",
+        "confidence": 0.379
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 4,
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 4,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 4,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-006",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "ocr": [
+      {
+        "box": [
+          34,
+          56,
+          192,
+          88
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9592
+      },
+      {
+        "box": [
+          405,
+          101,
+          591,
+          124
+        ],
+        "text": "발햄밀 2025-11-03",
+        "confidence": 0.8724
+      },
+      {
+        "box": [
+          437,
+          143,
+          589,
+          166
+        ],
+        "text": "발행처 새벽상점",
+        "confidence": 0.8146
+      },
+      {
+        "box": [
+          42,
+          185,
+          286,
+          210
+        ],
+        "text": "문서 인쇄 2개 46.000원",
+        "confidence": 0.7964
+      },
+      {
+        "box": [
+          43,
+          227,
+          299,
+          251
+        ],
+        "text": "도면 출력 6개 315.000원",
+        "confidence": 0.8932
+      },
+      {
+        "box": [
+          414,
+          269,
+          589,
+          298
+        ],
+        "text": "합계 361,000뭔",
+        "confidence": 0.9023
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 5,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "role_fallback_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 5,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "새벽상점",
+          "date": "2025-11-03",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "role_fallback_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 62,
+          "edits": 5,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          235,
+          41,
+          400,
+          74
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9496
+      },
+      {
+        "box": [
+          46,
+          89,
+          202,
+          112
+        ],
+        "text": "발행처 바람서점",
+        "confidence": 0.9433
+      },
+      {
+        "box": [
+          46,
+          134,
+          237,
+          157
+        ],
+        "text": "발행일 2023-06-15",
+        "confidence": 0.9258
+      },
+      {
+        "box": [
+          45,
+          179,
+          249,
+          208
+        ],
+        "text": "합계 11058,500원",
+        "confidence": 0.7387
+      },
+      {
+        "box": [
+          53,
+          224,
+          321,
+          248
+        ],
+        "text": "문서 인쇄 7개 595,000원",
+        "confidence": 0.8831
+      },
+      {
+        "box": [
+          53,
+          269,
+          321,
+          293
+        ],
+        "text": "자료 편집 7개 241,500원",
+        "confidence": 0.897
+      },
+      {
+        "box": [
+          53,
+          314,
+          321,
+          338
+        ],
+        "text": "시안 제작 4개 222,000원",
+        "confidence": 0.8779
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 1,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 3,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          57,
+          73,
+          607,
+          104
+        ],
+        "text": "발행처 바람서점                                   -",
+        "confidence": 0.8567
+      },
+      {
+        "box": [
+          55,
+          118,
+          245,
+          148
+        ],
+        "text": "발행일 2023-06-15",
+        "confidence": 0.8751
+      },
+      {
+        "box": [
+          51,
+          162,
+          254,
+          200
+        ],
+        "text": "합계 1058,500원",
+        "confidence": 0.5636
+      },
+      {
+        "box": [
+          53,
+          253,
+          320,
+          291
+        ],
+        "text": "자료 편집 7개 241,500원",
+        "confidence": 0.9042
+      },
+      {
+        "box": [
+          50,
+          298,
+          317,
+          336
+        ],
+        "text": "시안 제작 4개 222,000원",
+        "confidence": 0.869
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람서점                                   -",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 21,
+          "tp": 3,
+          "fp": 2,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 2,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람서점                                   -",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 21,
+          "tp": 4,
+          "fp": 1,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 1,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람서점                                   -",
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 0,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 21,
+          "tp": 4,
+          "fp": 1,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 1,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          50,
+          42,
+          601,
+          70
+        ],
+        "text": "이 이 000 28824 00000",
+        "confidence": 0.4372
+      },
+      {
+        "box": [
+          45,
+          86,
+          143,
+          101
+        ],
+        "text": "발행처 바람서점",
+        "confidence": 0.9401
+      },
+      {
+        "box": [
+          45,
+          131,
+          165,
+          146
+        ],
+        "text": "발행일 2023-06-15'",
+        "confidence": 0.5391
+      },
+      {
+        "box": [
+          53,
+          221,
+          220,
+          237
+        ],
+        "text": "문서 인쇄 7개 595,000원",
+        "confidence": 0.8157
+      },
+      {
+        "box": [
+          53,
+          266,
+          220,
+          282
+        ],
+        "text": "자료 편집 7개 241,500원",
+        "confidence": 0.8721
+      },
+      {
+        "box": [
+          53,
+          311,
+          220,
+          327
+        ],
+        "text": "시안 제작 4개 222,000원",
+        "confidence": 0.3466
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 27,
+          "tp": 2,
+          "fp": 4,
+          "fn": 5,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 0,
+          "item_fp": 1,
+          "item_fn": 3,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 27,
+          "tp": 4,
+          "fp": 2,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 1,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": null,
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": null,
+          "amount": null
+        },
+        "warnings": [
+          "missing_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 27,
+          "tp": 4,
+          "fp": 2,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 1,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 0,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          234,
+          40,
+          402,
+          76
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9603
+      },
+      {
+        "box": [
+          44,
+          88,
+          204,
+          113
+        ],
+        "text": "발행처 바암서점",
+        "confidence": 0.8281
+      },
+      {
+        "box": [
+          44,
+          133,
+          239,
+          158
+        ],
+        "text": "발행일 2023-06-15",
+        "confidence": 0.5573
+      },
+      {
+        "box": [
+          45,
+          178,
+          250,
+          208
+        ],
+        "text": "합계 1,058,500원",
+        "confidence": 0.2848
+      },
+      {
+        "box": [
+          53,
+          223,
+          322,
+          248
+        ],
+        "text": "문서 인세 7계 595.000왼",
+        "confidence": 0.7881
+      },
+      {
+        "box": [
+          53,
+          268,
+          322,
+          293
+        ],
+        "text": "자료 편집 7게 241.500원",
+        "confidence": 0.6803
+      },
+      {
+        "box": [
+          53,
+          313,
+          322,
+          338
+        ],
+        "text": "시안제작 4게 222.000왼",
+        "confidence": 0.7914
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바암서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [
+          "low_confidence_date",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 10,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바암서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [
+          "low_confidence_date",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 10,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바암서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [
+          "low_confidence_date",
+          "low_confidence_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 10,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          235,
+          41,
+          400,
+          74
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9686
+      },
+      {
+        "box": [
+          46,
+          134,
+          237,
+          157
+        ],
+        "text": "발행일 2023-06-15",
+        "confidence": 0.9084
+      },
+      {
+        "box": [
+          45,
+          179,
+          249,
+          208
+        ],
+        "text": "합계 11058,500원",
+        "confidence": 0.62
+      },
+      {
+        "box": [
+          53,
+          269,
+          321,
+          293
+        ],
+        "text": "자료 편집 7개 241,500원",
+        "confidence": 0.8928
+      },
+      {
+        "box": [
+          53,
+          314,
+          321,
+          338
+        ],
+        "text": "시안 제작 4개 222,000원",
+        "confidence": 0.8779
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 22,
+          "tp": 2,
+          "fp": 3,
+          "fn": 5,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 1,
+          "field_fp": 2,
+          "field_fn": 1,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 22,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": null,
+          "date": "2023-06-15",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": null,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_issuer",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 22,
+          "tp": 5,
+          "fp": 0,
+          "fn": 2,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 1,
+          "field_fp": 0,
+          "field_fn": 1,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-012",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "ocr": [
+      {
+        "box": [
+          235,
+          41,
+          401,
+          75
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9702
+      },
+      {
+        "box": [
+          45,
+          88,
+          204,
+          112
+        ],
+        "text": "발행처 바람서점",
+        "confidence": 0.9265
+      },
+      {
+        "box": [
+          45,
+          134,
+          238,
+          157
+        ],
+        "text": "발행일 2023-06-15",
+        "confidence": 0.8464
+      },
+      {
+        "box": [
+          44,
+          179,
+          249,
+          208
+        ],
+        "text": "합계 1,058,500원",
+        "confidence": 0.8592
+      },
+      {
+        "box": [
+          54,
+          223,
+          321,
+          249
+        ],
+        "text": "문서 인쇄 7개 595,000원",
+        "confidence": 0.8011
+      },
+      {
+        "box": [
+          52,
+          268,
+          321,
+          293
+        ],
+        "text": "자료 편집 7개 241,500원",
+        "confidence": 0.857
+      },
+      {
+        "box": [
+          53,
+          313,
+          321,
+          339
+        ],
+        "text": "시안 제작 4개 222,000원",
+        "confidence": 0.7439
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 0,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 2,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [
+          "amount_item_sum_mismatch"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 0,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람서점",
+          "date": "2023-06-15",
+          "amount": "1058500"
+        },
+        "evidence": {
+          "issuer": 1,
+          "date": 2,
+          "amount": 3
+        },
+        "warnings": [
+          "amount_item_sum_mismatch"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 79,
+          "edits": 0,
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 1,
+          "total_fp": 1,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 1,
+          "whole_document_exact": 1
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "clean",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          52,
+          57,
+          207,
+          88
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9589
+      },
+      {
+        "box": [
+          423,
+          103,
+          607,
+          125
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.8958
+      },
+      {
+        "box": [
+          455,
+          147,
+          604,
+          169
+        ],
+        "text": "발행처 바람상점",
+        "confidence": 0.9322
+      },
+      {
+        "box": [
+          59,
+          191,
+          316,
+          214
+        ],
+        "text": "시안 제작 8개 740,000원",
+        "confidence": 0.9252
+      },
+      {
+        "box": [
+          59,
+          235,
+          316,
+          258
+        ],
+        "text": "원고 교정 7개 563,500원",
+        "confidence": 0.9223
+      },
+      {
+        "box": [
+          416,
+          279,
+          605,
+          306
+        ],
+        "text": "합계 11303,500원",
+        "confidence": 0.6573
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "skew",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          65,
+          41,
+          222,
+          81
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9286
+      },
+      {
+        "box": [
+          433,
+          111,
+          616,
+          142
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.8699
+      },
+      {
+        "box": [
+          462,
+          157,
+          612,
+          188
+        ],
+        "text": "발행처 바람상점",
+        "confidence": 0.9077
+      },
+      {
+        "box": [
+          64,
+          174,
+          320,
+          212
+        ],
+        "text": "시안 제작 개 740,000원",
+        "confidence": 0.8777
+      },
+      {
+        "box": [
+          61,
+          218,
+          317,
+          256
+        ],
+        "text": "원고 교정 7개 563,500원",
+        "confidence": 0.7944
+      },
+      {
+        "box": [
+          415,
+          286,
+          603,
+          322
+        ],
+        "text": "합계 11303,500원",
+        "confidence": 0.2331
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 2,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 2,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "small_print",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          51,
+          58,
+          150,
+          78
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9399
+      },
+      {
+        "box": [
+          495,
+          101,
+          607,
+          115
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.3498
+      },
+      {
+        "box": [
+          515,
+          145,
+          606,
+          159
+        ],
+        "text": "발행처 바람상점",
+        "confidence": 0.9414
+      },
+      {
+        "box": [
+          59,
+          189,
+          214,
+          203
+        ],
+        "text": "시안제작 8개 740,000원",
+        "confidence": 0.9041
+      },
+      {
+        "box": [
+          59,
+          233,
+          214,
+          247
+        ],
+        "text": "원고 교정 7개 563,500원",
+        "confidence": 0.9149
+      },
+      {
+        "box": [
+          490,
+          277,
+          606,
+          294
+        ],
+        "text": "합계 1303,500원",
+        "confidence": 0.7454
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "low_confidence_date",
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 1,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "blur",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          51,
+          56,
+          209,
+          90
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9701
+      },
+      {
+        "box": [
+          421,
+          102,
+          607,
+          126
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.8909
+      },
+      {
+        "box": [
+          453,
+          146,
+          606,
+          170
+        ],
+        "text": "발행처 바암상점",
+        "confidence": 0.8878
+      },
+      {
+        "box": [
+          59,
+          190,
+          317,
+          214
+        ],
+        "text": "시안제작 개 740.000왼",
+        "confidence": 0.7254
+      },
+      {
+        "box": [
+          59,
+          234,
+          317,
+          258
+        ],
+        "text": "원고 교정 7계 563.500원",
+        "confidence": 0.6742
+      },
+      {
+        "box": [
+          416,
+          278,
+          606,
+          306
+        ],
+        "text": "합계 1.303,500원",
+        "confidence": 0.8082
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바암상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 7,
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 1,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 1,
+          "item_fn": 0,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바암상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바암상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 7,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "occlusion",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          52,
+          57,
+          207,
+          88
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9589
+      },
+      {
+        "box": [
+          423,
+          103,
+          607,
+          125
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.8958
+      },
+      {
+        "box": [
+          455,
+          147,
+          604,
+          169
+        ],
+        "text": "발행처 바람상점",
+        "confidence": 0.9431
+      },
+      {
+        "box": [
+          59,
+          191,
+          316,
+          214
+        ],
+        "text": "시안 제작 8개 740,000원",
+        "confidence": 0.9252
+      },
+      {
+        "box": [
+          59,
+          235,
+          316,
+          258
+        ],
+        "text": "원고 교정 7개 563,500원",
+        "confidence": 0.9223
+      },
+      {
+        "box": [
+          416,
+          279,
+          605,
+          306
+        ],
+        "text": "합계 11303, 원",
+        "confidence": 0.3808
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 4,
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 3,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 4,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 4,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  },
+  {
+    "source": "test-invoice-018",
+    "quality": "low_res",
+    "expected_fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "ocr": [
+      {
+        "box": [
+          52,
+          56,
+          208,
+          89
+        ],
+        "text": "거래 청구서",
+        "confidence": 0.9636
+      },
+      {
+        "box": [
+          422,
+          103,
+          607,
+          125
+        ],
+        "text": "발행일 2024-02-22",
+        "confidence": 0.8732
+      },
+      {
+        "box": [
+          455,
+          146,
+          605,
+          170
+        ],
+        "text": "발행처 바람상점",
+        "confidence": 0.9087
+      },
+      {
+        "box": [
+          59,
+          190,
+          317,
+          214
+        ],
+        "text": "시안 제작 6개 740.000원",
+        "confidence": 0.8284
+      },
+      {
+        "box": [
+          58,
+          234,
+          317,
+          259
+        ],
+        "text": "원고 교정 7개 563,500원",
+        "confidence": 0.8965
+      },
+      {
+        "box": [
+          416,
+          278,
+          605,
+          306
+        ],
+        "text": "합계 11303,500원",
+        "confidence": 0.724
+      }
+    ],
+    "runs": {
+      "baseline": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 3,
+          "tp": 3,
+          "fp": 3,
+          "fn": 3,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 1,
+          "field_tp": 2,
+          "field_fp": 2,
+          "field_fn": 0,
+          "item_tp": 1,
+          "item_fp": 1,
+          "item_fn": 1,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 1,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "improved": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 3,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      },
+      "int8": {
+        "fields": {
+          "issuer": "바람상점",
+          "date": "2024-02-22",
+          "amount": null
+        },
+        "evidence": {
+          "issuer": 2,
+          "date": 1,
+          "amount": null
+        },
+        "warnings": [
+          "missing_amount"
+        ],
+        "counts": {
+          "documents": 1,
+          "chars": 65,
+          "edits": 3,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "title_tp": 1,
+          "title_fp": 0,
+          "title_fn": 0,
+          "field_tp": 2,
+          "field_fp": 0,
+          "field_fn": 0,
+          "item_tp": 2,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 1,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        }
+      }
+    }
+  }
+]

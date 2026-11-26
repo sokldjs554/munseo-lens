@@ -1,0 +1,396 @@
+{
+  "seed": 37,
+  "steps": 200,
+  "train_document_ids": [
+    "train-receipt-000",
+    "train-receipt-001",
+    "train-receipt-002",
+    "train-receipt-003",
+    "train-receipt-004",
+    "train-receipt-005",
+    "train-receipt-006",
+    "train-receipt-007",
+    "train-receipt-008",
+    "train-receipt-009",
+    "train-receipt-010",
+    "train-receipt-011",
+    "train-receipt-012",
+    "train-receipt-013",
+    "train-receipt-014",
+    "train-receipt-015",
+    "train-receipt-016",
+    "train-receipt-017",
+    "train-receipt-018",
+    "train-receipt-019",
+    "train-receipt-020",
+    "train-receipt-021",
+    "train-receipt-022",
+    "train-receipt-023",
+    "train-receipt-024",
+    "train-receipt-025",
+    "train-receipt-026",
+    "train-receipt-027",
+    "train-receipt-028",
+    "train-receipt-029",
+    "train-receipt-030",
+    "train-receipt-031",
+    "train-receipt-032",
+    "train-receipt-033",
+    "train-receipt-034",
+    "train-receipt-035",
+    "train-receipt-036",
+    "train-receipt-037",
+    "train-receipt-038",
+    "train-receipt-039",
+    "train-receipt-040",
+    "train-receipt-041",
+    "train-receipt-042",
+    "train-receipt-043",
+    "train-receipt-044",
+    "train-receipt-045",
+    "train-receipt-046",
+    "train-receipt-047",
+    "train-receipt-048",
+    "train-receipt-049",
+    "train-receipt-050",
+    "train-receipt-051",
+    "train-receipt-052",
+    "train-receipt-053",
+    "train-receipt-054",
+    "train-receipt-055",
+    "train-receipt-056",
+    "train-receipt-057",
+    "train-receipt-058",
+    "train-receipt-059",
+    "train-receipt-060",
+    "train-receipt-061",
+    "train-receipt-062",
+    "train-receipt-063",
+    "train-receipt-064",
+    "train-receipt-065",
+    "train-receipt-066",
+    "train-receipt-067",
+    "train-receipt-068",
+    "train-receipt-069",
+    "train-receipt-070",
+    "train-receipt-071",
+    "train-receipt-072",
+    "train-receipt-073",
+    "train-receipt-074",
+    "train-receipt-075",
+    "train-receipt-076",
+    "train-receipt-077",
+    "train-receipt-078",
+    "train-receipt-079",
+    "train-receipt-080",
+    "train-receipt-081",
+    "train-receipt-082",
+    "train-receipt-083",
+    "train-receipt-084",
+    "train-receipt-085",
+    "train-receipt-086",
+    "train-receipt-087",
+    "train-receipt-088",
+    "train-receipt-089",
+    "train-invoice-000",
+    "train-invoice-001",
+    "train-invoice-002",
+    "train-invoice-003",
+    "train-invoice-004",
+    "train-invoice-005",
+    "train-invoice-006",
+    "train-invoice-007",
+    "train-invoice-008",
+    "train-invoice-009",
+    "train-invoice-010",
+    "train-invoice-011",
+    "train-invoice-012",
+    "train-invoice-013",
+    "train-invoice-014",
+    "train-invoice-015",
+    "train-invoice-016",
+    "train-invoice-017",
+    "train-invoice-018",
+    "train-invoice-019",
+    "train-invoice-020",
+    "train-invoice-021",
+    "train-invoice-022",
+    "train-invoice-023",
+    "train-invoice-024",
+    "train-invoice-025",
+    "train-invoice-026",
+    "train-invoice-027",
+    "train-invoice-028",
+    "train-invoice-029",
+    "train-invoice-030",
+    "train-invoice-031",
+    "train-invoice-032",
+    "train-invoice-033",
+    "train-invoice-034",
+    "train-invoice-035",
+    "train-invoice-036",
+    "train-invoice-037",
+    "train-invoice-038",
+    "train-invoice-039",
+    "train-invoice-040",
+    "train-invoice-041",
+    "train-invoice-042",
+    "train-invoice-043",
+    "train-invoice-044",
+    "train-invoice-045",
+    "train-invoice-046",
+    "train-invoice-047",
+    "train-invoice-048",
+    "train-invoice-049",
+    "train-invoice-050",
+    "train-invoice-051",
+    "train-invoice-052",
+    "train-invoice-053",
+    "train-invoice-054",
+    "train-invoice-055",
+    "train-invoice-056",
+    "train-invoice-057",
+    "train-invoice-058",
+    "train-invoice-059",
+    "train-invoice-060",
+    "train-invoice-061",
+    "train-invoice-062",
+    "train-invoice-063",
+    "train-invoice-064",
+    "train-invoice-065",
+    "train-invoice-066",
+    "train-invoice-067",
+    "train-invoice-068",
+    "train-invoice-069",
+    "train-invoice-070",
+    "train-invoice-071",
+    "train-invoice-072",
+    "train-invoice-073",
+    "train-invoice-074",
+    "train-invoice-075",
+    "train-invoice-076",
+    "train-invoice-077",
+    "train-invoice-078",
+    "train-invoice-079",
+    "train-invoice-080",
+    "train-invoice-081",
+    "train-invoice-082",
+    "train-invoice-083",
+    "train-invoice-084",
+    "train-invoice-085",
+    "train-invoice-086",
+    "train-invoice-087",
+    "train-invoice-088",
+    "train-invoice-089"
+  ],
+  "validation_document_ids": [
+    "val-receipt-000",
+    "val-receipt-001",
+    "val-receipt-002",
+    "val-receipt-003",
+    "val-receipt-004",
+    "val-receipt-005",
+    "val-receipt-006",
+    "val-receipt-007",
+    "val-receipt-008",
+    "val-receipt-009",
+    "val-receipt-010",
+    "val-receipt-011",
+    "val-invoice-000",
+    "val-invoice-001",
+    "val-invoice-002",
+    "val-invoice-003",
+    "val-invoice-004",
+    "val-invoice-005",
+    "val-invoice-006",
+    "val-invoice-007",
+    "val-invoice-008",
+    "val-invoice-009",
+    "val-invoice-010",
+    "val-invoice-011"
+  ],
+  "selection": "validation exact count, fewer wrong non-null, earliest checkpoint; per-field threshold search",
+  "training": {
+    "neural_no_augmentation": {
+      "name": "neural_no_augmentation",
+      "train_page_views": 360,
+      "train_candidates": 7505,
+      "class_counts": {
+        "issuer": 320,
+        "date": 334,
+        "amount": 317,
+        "other": 6534
+      },
+      "selection": {
+        "step": 20,
+        "thresholds": {
+          "issuer": -2,
+          "date": -2,
+          "amount": 0
+        },
+        "per_field": {
+          "issuer": {
+            "correct": 19,
+            "wrong_non_null": 3
+          },
+          "date": {
+            "correct": 23,
+            "wrong_non_null": 0
+          },
+          "amount": {
+            "correct": 19,
+            "wrong_non_null": 0
+          }
+        }
+      },
+      "validation_history": [
+        {
+          "step": 20,
+          "correct_fields": 61,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 40,
+          "correct_fields": 61,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 60,
+          "correct_fields": 59,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 80,
+          "correct_fields": 59,
+          "wrong_non_null": 1
+        },
+        {
+          "step": 100,
+          "correct_fields": 60,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 120,
+          "correct_fields": 59,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 140,
+          "correct_fields": 59,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 160,
+          "correct_fields": 59,
+          "wrong_non_null": 1
+        },
+        {
+          "step": 180,
+          "correct_fields": 60,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 200,
+          "correct_fields": 60,
+          "wrong_non_null": 3
+        }
+      ]
+    },
+    "neural_augmented": {
+      "name": "neural_augmented",
+      "train_page_views": 1080,
+      "train_candidates": 25282,
+      "class_counts": {
+        "issuer": 1040,
+        "date": 1054,
+        "amount": 1037,
+        "other": 22151
+      },
+      "selection": {
+        "step": 80,
+        "thresholds": {
+          "issuer": 0,
+          "date": 0,
+          "amount": 6
+        },
+        "per_field": {
+          "issuer": {
+            "correct": 19,
+            "wrong_non_null": 2
+          },
+          "date": {
+            "correct": 23,
+            "wrong_non_null": 0
+          },
+          "amount": {
+            "correct": 19,
+            "wrong_non_null": 0
+          }
+        }
+      },
+      "validation_history": [
+        {
+          "step": 20,
+          "correct_fields": 61,
+          "wrong_non_null": 5
+        },
+        {
+          "step": 40,
+          "correct_fields": 61,
+          "wrong_non_null": 4
+        },
+        {
+          "step": 60,
+          "correct_fields": 61,
+          "wrong_non_null": 3
+        },
+        {
+          "step": 80,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 100,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 120,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 140,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 160,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 180,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        },
+        {
+          "step": 200,
+          "correct_fields": 61,
+          "wrong_non_null": 2
+        }
+      ]
+    }
+  },
+  "weights_and_config_sha256": {
+    "kie_ranker.pt": "cc1a419961ff6960e11643e59d9d39a07fa6bba2aaa66fac51989bedde99140b",
+    "kie_ranker.onnx": "cea574b6896870f34b3089e52a655bdb1549501f0bd6e1f1d06745b15b7ffa4f",
+    "kie_config.json": "0bd8c014e1090fe93c9e1deb87726fce046145fba83b88f9395ad3d0dc763a10"
+  },
+  "source_sha256": {
+    "doclab/learned_kie.py": "98a3caa1e0ca5c5041fe3d98dad8b0bf5384bdfc6f78a747b7f718cb91b0b0a0",
+    "doclab/learned_kie_data.py": "49279df33159b562033128697289c2ad68b3571bdad785c6d41f06aadeea0137",
+    "train_learned_kie.py": "100ae5e598aec4ab664ab0d61bc1bb81d6ffb6f0deba44c3fc3ed4f6a4ddcb87"
+  },
+  "external_data_used": false
+}
