@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#17232c" />
-    <title>내 문서 분석 · 문서렌즈</title>
+    <title>문서 검수 · 문서렌즈</title>
     <link rel="stylesheet" href="./live.css" />
     <script type="module" src="./app.js"></script>
     <link
@@ -36,157 +36,146 @@
         <path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5M8 12h8" />
       </symbol>
     </svg>
-    <a class="skip" href="#workspace">분석 화면으로 건너뛰기</a>
+
+    <a class="skip" href="#workspace">문서 검수로 건너뛰기</a>
     <header class="mast">
-      <nav aria-label="주 메뉴">
-        <a class="brand" href="../"
+      <nav aria-label="문서 분석 도구">
+        <a class="brand" href="./"
           ><span class="mark"
-            ><svg class="icon"><use href="#lens" /></svg></span
-          >문서렌즈 <em lang="en">Munseo Lens</em></a
+            ><svg class="icon" aria-hidden="true"><use href="#lens" /></svg></span
+          ><strong>문서렌즈</strong><em lang="en">Munseo Lens</em></a
         >
-        <div class="navlinks">
-          <a href="../">문서 검수실</a><a href="about.html">모델 안내</a
-          ><a href="./" aria-current="page">내 문서 분석</a>
+        <div class="case-control">
+          <label for="case-select">검수 예제</label>
+          <select id="case-select" aria-label="검수 예제 선택"></select>
+          <button id="run-case" class="run-case" type="button">예제 직접 분석</button>
         </div>
+        <button id="upload-open" type="button" aria-haspopup="dialog" aria-controls="upload-dialog">
+          <svg class="icon" aria-hidden="true"><use href="#upload" /></svg><span>내 문서 분석</span>
+        </button>
       </nav>
     </header>
-    <main>
-      <section class="intro">
+    <dialog id="upload-dialog" aria-labelledby="upload-title">
+      <div class="dialog-head">
         <div>
-          <h1>내 문서 분석</h1>
-          <p>한국어 영수증과 청구서에서 읽은 값을 원본과 대조하세요.</p>
+          <h2 id="upload-title">내 문서 분석</h2>
+          <p>이미지와 인식값은 이 탭에서 처리합니다.</p>
         </div>
-        <span class="private"
-          ><svg class="icon"><use href="#shield" /></svg>기기 내 처리</span
-        >
+        <button id="upload-close" aria-label="닫기" type="button">×</button>
+      </div>
+      <fieldset id="mode">
+        <legend>문서 종류</legend>
+        <div class="segments">
+          <label
+            ><input type="radio" name="mode" value="form" checked /><span>서식 문서</span></label
+          ><label><input type="radio" name="mode" value="photo" /><span>영수증 사진</span></label>
+        </div>
+      </fieldset>
+      <p id="modehint">한국어 필드명이 인쇄된 영수증·청구서에 적합합니다.</p>
+      <section id="drop" aria-label="파일 선택 또는 드래그 앤 드롭">
+        <label for="file" class="choose"
+          ><svg class="icon" aria-hidden="true"><use href="#upload" /></svg>이미지 선택<input
+            id="file"
+            type="file"
+            accept="image/jpeg,image/png"
+        /></label>
+        <p>이미지를 여기에 놓아도 됩니다.</p>
+        <small>PNG · JPEG <span id="limit">최대 8 MB · 600만 화소</span></small>
       </section>
-      <div class="workbench" id="workspace">
-        <div class="source-panel">
-          <div class="toolbar">
-            <fieldset id="mode">
-              <legend>분석 모드</legend>
-              <div class="segments">
-                <label
-                  ><input type="radio" name="mode" value="form" checked /><span
-                    >서식 문서</span
-                  ></label
-                ><label
-                  ><input type="radio" name="mode" value="photo" /><span
-                    >영수증 사진</span
-                  ></label
-                >
-              </div>
-            </fieldset>
-            <p id="modehint">
-              한글 필드명이 인쇄된 영수증·청구서에 적합합니다.
-            </p>
-          </div>
-          <div class="desk">
-            <section id="drop" aria-label="이미지 선택 및 드래그 앤 드롭">
-              <div class="drop-art" aria-hidden="true">
-                <div class="sample-sheet">
-                  <img src="../samples/test-receipt-006.png" alt="" /><i></i>
-                </div>
-                <span class="corner c1"></span><span class="corner c2"></span
-                ><span class="corner c3"></span><span class="corner c4"></span>
-              </div>
-              <div class="upload-title">
-                <h2>문서 이미지를 놓으세요</h2>
-                <p>
-                  PNG · JPEG <span>／</span>
-                  <span id="limit">최대 8 MB · 600만 화소</span>
-                </p>
-              </div>
-              <div class="actions">
-                <label for="file" class="choose"
-                  ><svg class="icon"><use href="#upload" /></svg
-                  ><span>파일 선택</span
-                  ><input
-                    type="file"
-                    id="file"
-                    accept="image/jpeg,image/png" /></label
-                ><button id="example" type="button">
-                  예제로 실행 <svg class="icon"><use href="#right" /></svg>
-                </button>
-              </div>
-            </section>
-            <section id="preview" hidden>
-              <div class="docbar">
-                <div class="document">
-                  <svg class="icon"><use href="#file-icon" /></svg
-                  ><strong id="filename"></strong><span id="dimensions"></span>
-                </div>
-                <div class="zoom" aria-label="원본 배율">
-                  <button id="zoom-fit" aria-pressed="true">맞춤</button
-                  ><button id="zoom-pixel" aria-pressed="false">1:1</button>
-                </div>
-              </div>
-              <div id="surface" tabindex="0" aria-label="원본 이미지 영역">
-                <div id="figure">
-                  <canvas id="canvas" hidden aria-hidden="true"></canvas
-                  ><img id="source-image" alt="선택한 문서 원본" />
-                  <div id="boxes"></div>
-                </div>
-              </div>
-            </section>
-          </div>
-          <div class="privacy">
-            <svg class="icon"><use href="#shield" /></svg>
-            <div>
-              <strong>이미지와 인식값은 현재 탭에만 머뭅니다.</strong>
-              <p id="sizeinfo">
-                처음 실행하면 분석 엔진과 모델 약 8.3 MB를 받습니다.
-              </p>
+      <p id="sizeinfo">첫 실행에서 분석 엔진과 모델을 받습니다.</p>
+    </dialog>
+    <main>
+      <div class="case-head">
+        <h1 id="case-name">문서 검수</h1>
+        <span id="result-origin">저장된 예제</span>
+      </div>
+      <div class="status-line">
+        <div id="status" role="status" aria-live="polite"></div>
+        <span id="badge" aria-hidden="true"></span
+        ><progress id="progress" hidden max="100" value="0" aria-label="분석 진행률"></progress>
+      </div>
+      <section class="workbench" id="workspace" aria-label="원본 및 추출값 검수">
+        <section class="source-panel" id="preview" aria-labelledby="source-heading">
+          <div class="docbar">
+            <div class="doc-title">
+              <svg class="icon" aria-hidden="true"><use href="#file-icon" /></svg>
+              <h2 id="source-heading">원본 문서</h2>
+              <span id="dimensions"></span><span id="filename" class="sr"></span>
+            </div>
+            <div class="zoom" role="group" aria-label="원본 배율">
+              <button type="button" id="zoom-fit" aria-pressed="true">맞춤</button
+              ><button type="button" id="zoom-pixel" aria-pressed="false">1:1</button>
             </div>
           </div>
-        </div>
-        <section class="inspector" aria-labelledby="resultheading">
-          <div class="inspector-head">
-            <h2 id="resultheading">추출 결과</h2>
-            <span id="badge">입력 대기</span>
+          <div id="surface" tabindex="0" aria-label="원본 문서와 선택한 위치">
+            <div id="figure">
+              <canvas id="canvas" hidden aria-hidden="true"></canvas
+              ><img id="source-image" alt="검수 중인 원본 문서" />
+              <div id="boxes"></div>
+            </div>
           </div>
-          <div id="status" role="status" aria-live="polite">
-            파일을 선택하면 분석을 시작합니다.
-          </div>
-          <progress
-            id="progress"
-            hidden
-            max="100"
-            value="0"
-            aria-label="분석 진행률"
-          ></progress>
-          <div id="values"></div>
-          <section id="evidence-panel" hidden aria-labelledby="evidence-title">
+        </section>
+        <section class="inspector" aria-label="필드와 원본 근거">
+          <section class="fields-panel" aria-labelledby="resultheading">
+            <h2 id="resultheading">추출한 값</h2>
+            <div id="values"></div>
+          </section>
+          <section id="evidence-panel" aria-labelledby="evidence-title" hidden>
             <div class="crophead">
-              <h3 id="evidence-title">
-                <svg class="icon"><use href="#target" /></svg>원본 근거
-              </h3>
+              <h2 id="evidence-title">
+                <svg class="icon" aria-hidden="true"><use href="#target" /></svg>선택한 원본 근거
+              </h2>
               <span id="evidence-number"></span>
             </div>
             <div id="crop-frame">
-              <canvas
-                id="crop"
-                aria-label="선택한 줄의 원본 이미지 확대"
-              ></canvas>
+              <canvas id="crop" aria-label="선택한 줄의 실제 원본 픽셀"></canvas>
             </div>
             <p id="evidence-text"></p>
+            <div id="evidence-reason"></div>
             <small id="evidence-meta"></small>
           </section>
+          <div id="amount-explanation" hidden></div>
           <div id="warnings" hidden></div>
-          <details id="detail" hidden>
-            <summary>인식한 모든 줄 <span id="count"></span></summary>
-            <ol id="lines"></ol>
-          </details>
-          <div class="resultfoot" hidden id="resultfoot">
-            <button id="save">결과 JSON 받기 ↓</button
-            ><button id="clear">문서 지우기</button>
-          </div>
         </section>
-      </div>
+      </section>
+      <section class="notes" aria-label="추론과 실험 자료">
+        <details id="detail" hidden>
+          <summary>인식한 줄과 역할 <span id="count"></span></summary>
+          <ol id="lines"></ol>
+        </details>
+        <details id="algorithm-detail">
+          <summary>모델과 실험 결과</summary>
+          <div class="methodbody">
+            <p>
+              Tesseract.js가 원본에서 글자를 줄 단위로 읽습니다. FP32 ONNX 모델은 각 줄의 픽셀과
+              좌표를 보고 제목·기본 정보·품목·합계 역할을 분류합니다. 이 브라우저의 필드 추출(KIE)은
+              날짜 형식과 결제 문구 등 모드별 규칙으로 값을 선택합니다. Python 실험에서는 규칙이
+              보류한 값을 학습형 KIE로 다시 평가했습니다.
+            </p>
+            <p>
+              CPU 한 스레드에서 8줄의 역할 분류를 측정한 중앙 지연은 FP32 0.161ms, INT8
+              0.204ms였습니다. INT8 모델 크기는 28,127B로 FP32의 54,995B보다 작았습니다. 이 수치는
+              OCR과 이미지 전처리를 제외한 측정값입니다.
+            </p>
+            <div class="method-links">
+              <a href="../docs/learned-kie.html">Python 학습형 KIE</a
+              ><a href="../docs/live-inspection.html">검수 화면 설계 근거</a
+              ><a href="../docs/model.html">FP32·INT8 측정 조건</a
+              ><a href="../docs/transfer.html">실물 영수증 검증</a
+              ><a href="../report.html">실험 보고서</a><a href="about.html">실행 모델 안내</a>
+            </div>
+          </div>
+        </details>
+        <div class="resultfoot" hidden id="resultfoot">
+          <button id="save" type="button">결과 JSON 받기</button
+          ><button id="clear" type="button">문서 지우기</button>
+        </div>
+      </section>
     </main>
     <footer>
-      <span>문서렌즈 <i>/</i> 내 문서 분석</span
-      ><a href="about.html">모델·측정 범위 및 라이선스 ↗</a>
+      <span>문서렌즈 <em lang="en">Munseo Lens</em></span
+      ><a href="../compare.html">양식 모델 비교</a><a href="../study/">설계 비교</a
+      ><a href="../report.html">실험 보고서</a>
     </footer>
   </body>
 </html>

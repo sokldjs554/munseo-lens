@@ -1,12 +1,7 @@
-import { classify, fieldsFrom, LABELS, readTsv } from "./pipeline.js";
+import { classify, fieldsFrom, readTsv } from "./pipeline.js";
+import { createReviewView, mountOriginal } from "./evidence-view.js";
 
 const $ = (s) => document.querySelector(s);
-const roleName = {
-  title: "제목",
-  field: "기본 정보",
-  item: "품목",
-  total: "합계",
-};
 const VENDOR = new URL("./vendor/", import.meta.url).href;
 const canvas = $("#canvas"),
   ctx = canvas.getContext("2d", { willReadFrequently: true });
@@ -145,243 +140,196 @@ function validateSize(width, height, photo) {
 }
 
 const original = $("#source-image");
-let imageUrl = null;
-let selectedLine = null;
-
-function setZoom(native) {
-  const surface = $("#surface");
-  surface.classList.toggle("pixel", native);
-  $("#zoom-fit").setAttribute("aria-pressed", String(!native));
-  $("#zoom-pixel").setAttribute("aria-pressed", String(native));
-  if (native && selectedLine !== null) centerLine(selectedLine);
-  else surface.scrollTo(0, 0);
+const view = createReviewView();
+let imageUrl = null,
+  savedExport = null,
+  entry = null,
+  loadEpoch = 0;
+let cases = [];
+const dialog = $("#upload-dialog");
+function caseAddress(id) {
+  const url = new URL(location.href);
+  if (id) url.searchParams.set("case", id);
+  else url.searchParams.delete("case");
+  history.replaceState(null, "", url);
 }
-
-function centerLine(i) {
-  const surface = $("#surface");
-  const box = $("#boxes").querySelector('[data-line="' + i + '"]');
-  if (!box) return;
-  const mark = box.getBoundingClientRect(),
-    pane = surface.getBoundingClientRect();
-  surface.scrollBy({
-    left: mark.left - pane.left + (mark.width - surface.clientWidth) / 2,
-    top: mark.top - pane.top + (mark.height - surface.clientHeight) / 2,
-    behavior: "instant",
-  });
+function chooseEntry(next) {
+  entry = next;
+  $("#case-select").value = next?.id || "";
+  $("#run-case").disabled = busy || !next;
 }
-
-function renderEvidence(i) {
-  const region = current.regions[i];
-  const [x, y, right, bottom] = region.box;
-  const pad = Math.max(
-    3,
-    Math.min(12, Math.round(Math.min(right - x, bottom - y) * 0.12)),
+function resetResult() {
+  current = null;
+  savedExport = null;
+  view.clear();
+  canvas.width = canvas.height = 1;
+  $("#preview").hidden = true;
+  original.removeAttribute("src");
+  if (imageUrl) URL.revokeObjectURL(imageUrl);
+  imageUrl = null;
+  $("#filename").textContent =
+    $("#dimensions").textContent =
+    $("#result-origin").textContent =
+      "";
+  $("#file").value = "";
+  $("#status").className = "";
+  $("#save").disabled = true;
+}
+function clear() {
+  if (busy) return;
+  ++loadEpoch;
+  resetResult();
+  chooseEntry(null);
+  caseAddress(null);
+  $("#case-name").textContent = "문서 검수";
+  $("#upload-open span").textContent = "내 문서 분석";
+  status("파일을 선택하면 분석을 시작합니다.", "입력 대기");
+}
+function lockInference(locked) {
+  busy = locked;
+  for (const id of ["case-select", "upload-open", "file", "mode", "clear"])
+    $("#" + id).disabled = locked;
+  $("#run-case").disabled = locked || !entry;
+}
+function displayError(error) {
+  current = null;
+  savedExport = null;
+  view.clear();
+  $("#save").disabled = true;
+  $("#result-origin").textContent = "";
+  $("#resultfoot").hidden = $("#preview").hidden;
+  $("#status").className = "error";
+  status(
+    /[가-힣]/.test(error.message)
+      ? error.message
+      : "이미지를 분석하지 못했습니다. 파일을 확인하고 다시 시도하세요.",
+    "실행 오류",
   );
-  const left = Math.max(0, x - pad),
-    top = Math.max(0, y - pad);
-  const width = Math.min(current.width, right + pad) - left;
-  const height = Math.min(current.height, bottom + pad) - top;
-  const rotation = current.photo?.rotation_ccw || 0;
-  const sideways = rotation % 180 !== 0;
-  const scale = Math.min(2, 1200 / Math.max(width, height));
-  const view = $("#crop");
-  view.width = Math.max(1, Math.round((sideways ? height : width) * scale));
-  view.height = Math.max(1, Math.round((sideways ? width : height) * scale));
-  const cropContext = view.getContext("2d");
-  cropContext.fillStyle = "white";
-  cropContext.fillRect(0, 0, view.width, view.height);
-  cropContext.translate(view.width / 2, view.height / 2);
-  cropContext.rotate((-rotation * Math.PI) / 180);
-  cropContext.drawImage(
-    original,
-    left,
-    top,
-    width,
-    height,
-    (-width * scale) / 2,
-    (-height * scale) / 2,
-    width * scale,
-    height * scale,
+}
+async function asset(path, hash) {
+  const response = await fetch(new URL(path, import.meta.url));
+  if (!response.ok)
+    throw new Error(
+      "예제 파일을 불러오지 못했습니다. 같은 예제를 다시 선택하세요.",
+    );
+  const blob = await response.blob();
+  if (hash && crypto.subtle) {
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      await blob.arrayBuffer(),
+    );
+    const actual = Array.from(new Uint8Array(digest), (b) =>
+      b.toString(16).padStart(2, "0"),
+    ).join("");
+    if (actual !== hash)
+      throw new Error(
+        "예제 파일이 기록된 버전과 일치하지 않습니다. 새로 고침하세요.",
+      );
+  }
+  return blob;
+}
+async function loadSaved(next) {
+  if (busy) return;
+  const epoch = ++loadEpoch;
+  resetResult();
+  chooseEntry(next);
+  caseAddress(next.id);
+  $("#case-name").textContent = next.title;
+  $("#upload-open span").textContent = "내 문서 분석";
+  status("저장된 원본과 분석 결과를 불러오는 중입니다.", "불러오는 중");
+  try {
+    const [picture, raw] = await Promise.all([
+      asset(next.image, next.imageSha256),
+      asset(next.result, next.resultSha256),
+    ]);
+    if (epoch !== loadEpoch) return;
+    const data = JSON.parse(await raw.text());
+    if (epoch !== loadEpoch) return;
+    imageUrl = URL.createObjectURL(picture);
+    original.src = imageUrl;
+    await original.decode();
+    if (epoch !== loadEpoch) return;
+    if (
+      original.naturalWidth !== data.width ||
+      original.naturalHeight !== data.height
+    )
+      throw new Error("원본과 분석 결과의 이미지 크기가 일치하지 않습니다.");
+    current = data;
+    savedExport = raw;
+    $("#filename").textContent = next.title;
+    $("#dimensions").textContent = data.width + " × " + data.height + " px";
+    $("#preview").hidden = false;
+    $("#result-origin").textContent = "저장된 분석";
+    view.render(current, next.initialField);
+    $("#save").disabled = false;
+    status(resultSummary(current), "저장된 결과");
+  } catch (error) {
+    if (epoch === loadEpoch) displayError(error);
+  }
+}
+async function initialize() {
+  const epoch = loadEpoch;
+  status("예제 목록을 불러오는 중입니다.", "불러오는 중");
+  try {
+    const manifest = JSON.parse(
+      await (await asset("./cases/manifest.json")).text(),
+    );
+    cases = manifest.cases;
+    const select = $("#case-select");
+    select.replaceChildren(new Option("문서 선택", "", false, false));
+    for (const item of cases) select.add(new Option(item.title, item.id));
+    if (epoch !== loadEpoch) return;
+    const requested =
+      new URL(location.href).searchParams.get("case") ?? manifest.default;
+    const selected = cases.find((c) => c.id === requested);
+    if (!selected)
+      throw new Error(
+        "목록에 없는 예제입니다. 문서 선택에서 예제를 골라 주세요.",
+      );
+    await loadSaved(selected);
+  } catch (error) {
+    if (epoch === loadEpoch) displayError(error);
+  }
+}
+function resultSummary(result) {
+  const found = Object.values(result.fields).filter(
+    (value) => value !== null,
+  ).length;
+  return (
+    "인식한 줄 " + result.regions.length + "개 · 추출한 필드 " + found + "/3개"
   );
-  $("#evidence-panel").hidden = false;
-  $("#evidence-number").textContent =
-    i + 1 + " / " + current.regions.length + "줄";
-  $("#evidence-text").textContent = region.text;
-  $("#evidence-meta").textContent =
-    roleName[region.role] +
-    " · OCR 신뢰도 " +
-    Math.round(region.confidence * 100) +
-    "% · 원본 " +
-    (right - x) +
-    " × " +
-    (bottom - y) +
-    " px";
-}
-
-function focusLine(i, fromClick = false) {
-  if (!current?.regions[i]) return;
-  selectedLine = i;
-  for (const button of document.querySelectorAll("[data-line]")) {
-    const selected = Number(button.dataset.line) === i;
-    button.classList.toggle("selected", selected);
-    button.setAttribute("aria-pressed", String(selected));
-  }
-  renderEvidence(i);
-  if ($("#surface").classList.contains("pixel")) centerLine(i);
-  if (fromClick && window.matchMedia("(max-width:720px)").matches) {
-    $("#evidence-panel").scrollIntoView({
-      block: "nearest",
-      behavior: "instant",
-    });
-  }
-}
-function lineButton(i, text, cls) {
-  const button = element("button", text, cls);
-  button.type = "button";
-  button.dataset.line = i;
-  button.setAttribute("aria-pressed", "false");
-  button.addEventListener("click", () => focusLine(i, true));
-  return button;
-}
-function warningLabel(code) {
-  if (code === "no_text_detected")
-    return "읽을 수 있는 글자가 없습니다. 문서를 밝고 선명하게 다시 촬영해 주세요.";
-  if (code === "amount_item_sum_mismatch")
-    return "인식한 품목 금액의 합이 합계와 다릅니다.";
-  for (const [key, label] of Object.entries(LABELS)) {
-    if (code === "competing_" + key)
-      return label + " 후보가 여러 개입니다. 원문의 숫자와 비교하세요.";
-    if (code === "missing_" + key) return label + " 값을 찾지 못했습니다.";
-    if (code === "ambiguous_" + key)
-      return label + " 후보가 둘 이상이라 값을 보류했습니다.";
-    if (code === "role_fallback_" + key)
-      return label + " 위치와 값의 형식으로 추정했습니다. 원문을 확인하세요.";
-    if (code === "low_confidence_" + key)
-      return label + " 줄의 OCR 신뢰도가 낮습니다.";
-  }
-  return code;
-}
-function results(result) {
-  $("#values").replaceChildren();
-  for (const [field, label] of Object.entries(LABELS)) {
-    const row = element("div", null, "row"),
-      value = result?.fields[field];
-    row.append(element("small", label));
-    let shown = value ?? (result ? "확인 필요" : "—");
-    if (field === "amount" && value != null)
-      shown = BigInt(value).toLocaleString("ko-KR") + "원";
-    const strong = element(
-      "strong",
-      shown,
-      value == null ? "value empty" : "value",
-    );
-    strong.dataset.field = field;
-    row.append(strong);
-    const i = result?.evidence[field];
-    if (i != null) {
-      const button = lineButton(
-        i,
-        "원본 " + (i + 1) + "줄 보기 ↗",
-        "evidence",
-      );
-      button.setAttribute(
-        "aria-label",
-        label + " 근거 보기 · " + result.regions[i].text,
-      );
-      row.append(button);
-    }
-    $("#values").append(row);
-  }
-  $("#lines").replaceChildren();
-  $("#boxes").replaceChildren();
-  $("#warnings").replaceChildren();
-  $("#detail").hidden = !result?.regions.length;
-  $("#detail").open = false;
-  $("#resultfoot").hidden = !result;
-  $("#warnings").hidden = !result?.warnings.length;
-  $("#evidence-panel").hidden = true;
-  if (!result) return;
-  $("#count").textContent = result.regions.length + "개";
-  for (const [i, r] of result.regions.entries()) {
-    const item = element("li"),
-      button = lineButton(i, r.text);
-    button.append(
-      element(
-        "small",
-        roleName[r.role] +
-          " · OCR 신뢰도 " +
-          Math.round(r.confidence * 100) +
-          "%",
-      ),
-    );
-    item.append(button);
-    $("#lines").append(item);
-    const box = lineButton(i, "");
-    box.setAttribute("aria-label", i + 1 + "줄 " + r.text);
-    box.title = r.text;
-    const [l, t, rr, b] = r.box;
-    Object.assign(box.style, {
-      left: (l / result.width) * 100 + "%",
-      top: (t / result.height) * 100 + "%",
-      width: ((rr - l) / result.width) * 100 + "%",
-      height: ((b - t) / result.height) * 100 + "%",
-    });
-    $("#boxes").append(box);
-  }
-  if (result.warnings.length) {
-    const list = element("ul");
-    for (const warning of result.warnings)
-      list.append(element("li", warningLabel(warning)));
-    $("#warnings").append(element("b", "원문 확인"), list);
-  }
-  const first =
-    result.evidence.amount ??
-    result.evidence.date ??
-    result.evidence.issuer ??
-    (result.regions.length ? 0 : null);
-  if (first !== null) focusLine(first);
 }
 function status(text, badge, percent) {
   document.body.dataset.phase =
     badge === "실행 오류"
       ? "error"
-      : badge === "분석 완료"
+      : badge === "분석 완료" || badge === "저장된 결과"
         ? "ready"
         : percent == null
           ? "idle"
           : "working";
   $("#status").textContent = text;
   $("#badge").textContent = badge;
+  $("#badge").hidden = badge === "저장된 결과" || badge === "분석 완료";
   $("#progress").hidden = percent == null;
   if (percent != null) $("#progress").value = percent;
 }
-function clear() {
-  current = null;
-  selectedLine = null;
-  results(null);
-  canvas.width = canvas.height = 1;
-  $("#preview").hidden = true;
-  original.removeAttribute("src");
-  if (imageUrl) URL.revokeObjectURL(imageUrl);
-  imageUrl = null;
-  $("#crop").width = $("#crop").height = 1;
-  $("#evidence-text").textContent =
-    $("#evidence-meta").textContent =
-    $("#evidence-number").textContent =
-      "";
-  setZoom(false);
-  $("#filename").textContent = "";
-  $("#file").value = "";
-  $("#status").className = "";
-  status("파일을 선택하면 분석을 시작합니다.", "입력 대기");
-}
-async function run(getFile) {
+async function run(getFile, exampleEntry = null) {
   if (busy) return;
-  clear();
-  busy = true;
-  $("#example").disabled = $("#file").disabled = true;
-  const photo = $('input[name="mode"]:checked').value === "photo";
-  $("#mode").disabled = true;
+  ++loadEpoch;
+  const photo = exampleEntry
+    ? exampleEntry.mode === "photo"
+    : $('input[name="mode"]:checked').value === "photo";
+  resetResult();
+  chooseEntry(exampleEntry);
+  caseAddress(exampleEntry?.id || null);
+  $("#case-name").textContent = exampleEntry?.title || "내 문서";
+  $("#upload-open span").textContent = exampleEntry
+    ? "내 문서 분석"
+    : "문서 바꾸기";
+  $("#result-origin").textContent = "이 기기에서 분석 중";
+  if (dialog.open) dialog.close();
+  lockInference(true);
   let worker,
     active = true,
     photoStep = "",
@@ -415,20 +363,11 @@ async function run(getFile) {
     imageUrl = URL.createObjectURL(file);
     original.src = imageUrl;
     await original.decode();
-    $("#figure").style.setProperty("--source-width", originalWidth + "px");
-    $("#figure").style.setProperty(
-      "--fit-width",
-      Math.max(
-        1,
-        Math.min(
-          originalWidth,
-          Math.round((565 * originalWidth) / originalHeight),
-        ),
-      ) + "px",
-    );
+    mountOriginal(originalWidth, originalHeight);
     $("#dimensions").textContent =
       originalWidth + " × " + originalHeight + " px";
     $("#filename").textContent = file.name;
+    if (!exampleEntry) $("#case-name").textContent = file.name;
     $("#preview").hidden = false;
     if (!window.WebAssembly || !window.DecompressionStream)
       throw new Error(
@@ -542,33 +481,16 @@ async function run(getFile) {
         layout_with_preprocessing_ms: Math.round(modelMs),
       },
     };
-    results(current);
-    const found = Object.values(current.fields).filter(
-      (x) => x !== null,
-    ).length;
-    status(
-      "인식한 줄 " + regions.length + "개 · 확인한 필드 " + found + "/3개",
-      "분석 완료",
-    );
+    $("#result-origin").textContent = "방금 실행한 분석";
+    view.render(current, exampleEntry?.initialField);
+    status(resultSummary(current), "분석 완료");
   } catch (error) {
-    current = null;
-    results(null);
-    $("#resultfoot").hidden = $("#preview").hidden;
-    $("#save").disabled = true;
-    $("#status").className = "error";
-    status(
-      /[가-힣]/.test(error.message)
-        ? error.message
-        : "이미지를 분석할 수 없습니다. 브라우저를 업데이트하거나 다른 PNG·JPEG로 다시 시도하세요.",
-      "실행 오류",
-    );
+    displayError(error);
     console.warn("Local analysis failed", error.name);
   } finally {
     active = false;
     if (worker) await worker.terminate();
-    busy = false;
-    $("#mode").disabled = false;
-    $("#example").disabled = $("#file").disabled = false;
+    lockInference(false);
     $("#save").disabled = !current;
   }
 }
@@ -576,27 +498,24 @@ $("#file").addEventListener("change", () => {
   const f = $("#file").files[0];
   if (f) run(() => f);
 });
-$("#example").addEventListener("click", () =>
+$("#case-select").addEventListener("change", (e) => {
+  const next = cases.find((c) => c.id === e.target.value);
+  if (next) loadSaved(next);
+  else clear();
+});
+$("#run-case").addEventListener("click", () => {
+  const chosen = entry;
+  if (!chosen) return;
   run(async () => {
-    const photo = $('input[name="mode"]:checked').value === "photo";
-    const response = await fetch(
-      new URL(
-        photo
-          ? "./receipt-photo-example.jpg"
-          : "../samples/test-receipt-006.png",
-        import.meta.url,
-      ),
-    );
-    if (!response.ok) throw new Error("예제 이미지를 읽을 수 없습니다.");
-    return new File(
-      [await response.blob()],
-      photo ? "예제 영수증 사진.jpg" : "예제 영수증.png",
-      { type: photo ? "image/jpeg" : "image/png" },
-    );
-  }),
-);
+    const blob = await asset(chosen.image, chosen.imageSha256);
+    return new File([blob], chosen.image.split("/").pop(), { type: blob.type });
+  }, chosen);
+});
+$("#upload-open").addEventListener("click", () => {
+  if (!busy) dialog.showModal();
+});
+$("#upload-close").addEventListener("click", () => dialog.close());
 $("#mode").addEventListener("change", () => {
-  clear();
   const photo = $('input[name="mode"]:checked').value === "photo";
   $("#modehint").textContent = photo
     ? "종이 위치와 방향을 추정하고 여러 번 읽어 거래일과 최종 결제액을 찾습니다."
@@ -621,12 +540,15 @@ drop.addEventListener("drop", (e) => {
   if (file) run(() => file);
 });
 $("#clear").addEventListener("click", clear);
-$("#zoom-fit").addEventListener("click", () => setZoom(false));
-$("#zoom-pixel").addEventListener("click", () => setZoom(true));
+$("#zoom-fit").addEventListener("click", () => view.setZoom(false));
+$("#zoom-pixel").addEventListener("click", () => view.setZoom(true));
 $("#save").addEventListener("click", () => {
   if (!current) return;
   const url = URL.createObjectURL(
-    new Blob([JSON.stringify(current, null, 2)], { type: "application/json" }),
+    savedExport ||
+      new Blob([JSON.stringify(current, null, 2)], {
+        type: "application/json",
+      }),
   );
   const a = element("a");
   a.href = url;
@@ -634,4 +556,7 @@ $("#save").addEventListener("click", () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
-clear();
+
+$("#run-case").disabled = true;
+$("#mode").dispatchEvent(new Event("change"));
+initialize();

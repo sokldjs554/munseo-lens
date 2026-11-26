@@ -24,8 +24,8 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
 
 
 @contextlib.contextmanager
-def local_demo():
-    handler = functools.partial(QuietHandler, directory=ROOT / 'demo')
+def local_demo(folder=None):
+    handler = functools.partial(QuietHandler, directory=folder or ROOT / 'demo')
     with http.server.ThreadingHTTPServer(('127.0.0.1', 0), handler) as server:
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
@@ -43,18 +43,38 @@ def read_result(page):
     return json.loads(Path(download.value.path()).read_text())
 
 
+def is_case_workbench(page):
+    return page.locator("#case-select").count() > 0
+
+
+def run_example(page, case_id):
+    if is_case_workbench(page):
+        page.locator("#case-select").select_option(case_id)
+        expect(page.locator("#result-origin")).to_contain_text("저장된 분석")
+        page.locator("#run-case").click()
+    else:
+        page.locator("#example").click()
+
+
+def upload(page, data, mode="form"):
+    if is_case_workbench(page):
+        page.locator("#upload-open").click()
+        page.locator(f'input[value="{mode}"]').check()
+    page.locator("#file").set_input_files(data)
+
+
 def verify(browser, url):
-    page = browser.new_page(accept_downloads=True)
+    page = browser.new_page(accept_downloads=True, ignore_https_errors=url.startswith('https:'))
     requests, errors = [], []
     page.context.on('request', lambda r: requests.append((r.method, r.url)))
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.goto(url)
-    page.locator('#example').click()
+    run_example(page, 'normal-form')
     example = read_result(page)
     assert example['fields'] == {'issuer': '모래서점', 'date': '2024-04-30', 'amount': '53600'}, example
     source = ROOT / 'demo/samples/test-receipt-000.png'
     private_name = 'private-filename-must-stay-local.png'
-    page.locator('#file').set_input_files({'name': private_name, 'mimeType': 'image/png', 'buffer': source.read_bytes()})
+    upload(page, {'name': private_name, 'mimeType': 'image/png', 'buffer': source.read_bytes()})
     uploaded = read_result(page)
     assert uploaded['source'] == 'browser_local_image' and uploaded['variant'] == 'onnx_fp32'
     assert uploaded['fields'] == {'issuer': None, 'date': '2024-03-05', 'amount': '312700'}
@@ -66,7 +86,7 @@ def verify(browser, url):
     boxes = [r['box'] for r in uploaded['regions']] + [[1, 1, 3, 3], [0, 0, 440, 550]]
     result = page.evaluate("""async boxes => {
         const {lineInputs} = await import('./pipeline.js');
-        const ctx = document.querySelector('canvas').getContext('2d');
+        const ctx = document.querySelector('#canvas').getContext('2d');
         const {crops,geometry} = lineInputs(ctx.getImageData(0,0,ctx.canvas.width,ctx.canvas.height), boxes.map(box=>({box})));
         return [Array.from(crops),Array.from(geometry)];
     }""", boxes)
@@ -98,17 +118,18 @@ def verify(browser, url):
     expect(page.locator('#values')).not_to_contain_text('312,700')
     blank = io.BytesIO()
     Image.new('RGB', (320, 240), 'white').save(blank, format='JPEG')
-    page.locator('#file').set_input_files({'name':'blank.jpg','mimeType':'image/jpeg','buffer':blank.getvalue()})
+    upload(page, {'name':'blank.jpg','mimeType':'image/jpeg','buffer':blank.getvalue()})
     empty = read_result(page)
     assert empty['regions'] == [] and 'no_text_detected' in empty['warnings']
-    page.locator('#file').set_input_files({'name':'invalid.png','mimeType':'image/png','buffer':b'damaged'})
+    upload(page, {'name':'invalid.png','mimeType':'image/png','buffer':b'damaged'})
     expect(page.locator('#badge')).to_have_text('실행 오류')
     expect(page.locator('#file')).to_be_enabled()
-    page.locator('#example').click()
+    run_example(page, 'normal-form')
     assert read_result(page)['fields'] == example['fields']
-    page.locator('input[value="photo"]').check()
-    expect(page.locator('#preview')).to_be_hidden()
-    page.locator('#example').click()
+    if not is_case_workbench(page):
+        page.locator('input[value="photo"]').check()
+        expect(page.locator('#preview')).to_be_hidden()
+    run_example(page, 'discount-photo')
     photo = read_result(page)
     assert photo['variant'] == 'receipt_photo_onnx_fp32'
     assert photo['fields'] == {'issuer':'가상문방','date':'2025-03-19','amount':'15000'}
@@ -134,14 +155,18 @@ def verify(browser, url):
     enlarged = io.BytesIO()
     with Image.open(ROOT/'demo/live/receipt-photo-example.jpg') as sample_image:
         sample_image.resize((3120,2310), Image.Resampling.BILINEAR).save(enlarged, format='JPEG', quality=85)
-    page.locator('#file').set_input_files({'name':'synthetic-phone.jpg','mimeType':'image/jpeg','buffer':enlarged.getvalue()})
+    upload(page, {'name':'synthetic-phone.jpg','mimeType':'image/jpeg','buffer':enlarged.getvalue()}, mode='photo')
     larger = read_result(page)
     assert (larger['width'], larger['height']) == (3120,2310)
     assert larger['fields']['amount']=='15000' and larger['fields']['date']=='2025-03-19'
     money = larger['regions'][larger['evidence']['amount']]['box']
     assert 235 <= (money[0]+money[2])/6 <= 340
-    page.locator('input[value="form"]').check()
-    expect(page.locator('#status')).to_have_text('파일을 선택하면 분석을 시작합니다.')
+    if is_case_workbench(page):
+        page.locator('#clear').click()
+        expect(page.locator('#preview')).to_be_hidden()
+    else:
+        page.locator('input[value="form"]').check()
+        expect(page.locator('#status')).to_have_text('파일을 선택하면 분석을 시작합니다.')
     assert not errors, errors
     remote_calls = [(method, address) for method, address in requests if urlsplit(address).scheme in ('http','https')]
     assert all(method=='GET' and urlsplit(address).netloc==urlsplit(url).netloc and private_name not in address
@@ -157,7 +182,7 @@ def verify(browser, url):
 def evaluate_corpus(browser, url, path):
     """Compare browser OCR/fields against frozen native predictions and synthetic gold."""
     data = json.loads((ROOT / 'demo/results.json').read_text())
-    page = browser.new_page(accept_downloads=True)
+    page = browser.new_page(accept_downloads=True, ignore_https_errors=url.startswith('https:'))
     page.goto(url)
     docs = []
     matched = dict.fromkeys(('fields', 'texts', 'boxes', 'roles', 'evidence', 'warnings'), 0)
@@ -165,7 +190,7 @@ def evaluate_corpus(browser, url, path):
     field_agree = dict(field_correct)
     for doc in data['documents']:
         name = doc['id']
-        page.locator('#file').set_input_files(ROOT / 'demo/samples' / (name + '.png'))
+        upload(page, ROOT / 'demo/samples' / (name + '.png'))
         pred = read_result(page)
         native = doc['runs']['improved']
         agree = {k: pred[k] == native[k] for k in ('fields', 'evidence', 'warnings')}

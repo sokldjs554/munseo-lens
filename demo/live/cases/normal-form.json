@@ -1,0 +1,89 @@
+{
+  "source": "browser_local_image",
+  "variant": "onnx_fp32",
+  "width": 465,
+  "height": 515,
+  "fields": {
+    "issuer": "모래서점",
+    "date": "2024-04-30",
+    "amount": "53600"
+  },
+  "evidence": {
+    "issuer": 1,
+    "date": 4,
+    "amount": 5
+  },
+  "warnings": [],
+  "regions": [
+    {
+      "box": [
+        152,
+        27,
+        301,
+        56
+      ],
+      "text": "구매 영수증",
+      "confidence": 0.9695,
+      "role": "title"
+    },
+    {
+      "box": [
+        286,
+        72,
+        423,
+        92
+      ],
+      "text": "발행처 모래서점",
+      "confidence": 0.9436,
+      "role": "field"
+    },
+    {
+      "box": [
+        37,
+        116,
+        234,
+        137
+      ],
+      "text": "지우개 4개 10,000원",
+      "confidence": 0.9144,
+      "role": "item"
+    },
+    {
+      "box": [
+        37,
+        160,
+        234,
+        181
+      ],
+      "text": "색종이 4개 43,600원",
+      "confidence": 0.9109,
+      "role": "item"
+    },
+    {
+      "box": [
+        257,
+        204,
+        425,
+        223
+      ],
+      "text": "발행일 2024-04-30",
+      "confidence": 0.9173,
+      "role": "field"
+    },
+    {
+      "box": [
+        275,
+        248,
+        422,
+        273
+      ],
+      "text": "합계 53,600원",
+      "confidence": 0.9039,
+      "role": "total"
+    }
+  ],
+  "timing": {
+    "ocr_ms": 228,
+    "layout_with_preprocessing_ms": 25
+  }
+}

@@ -106,7 +106,8 @@ def main():
             if folder:
                 data[key] = capture(browser, folder.resolve(), args.output, key)
                 hashes = {}
-                for name in ("index.html", "review.js", "style.css", "showcase/studio-statement.png"):
+                entry = "compare.html" if (folder / "compare.html").is_file() else "index.html"
+                for name in (entry, "review.js", "style.css", "showcase/studio-statement.png"):
                     hashes[name] = hashlib.sha256((folder / name).read_bytes()).hexdigest()
                 data.setdefault("source_sha256", {})[key] = hashes
         browser.close()

@@ -50,7 +50,7 @@ def build(out, version):
     def write_page(rel, title, body):
         path = out / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        navigation = '<nav><strong>문서렌즈</strong><a href="/">검수실</a><a href="/live/">내 문서 분석</a><a href="/report.html">실험 보고서</a><a href="/munseo-lens.zip" download>소스 ZIP</a><a href="/munseo-lens.bundle" download>Git 이력</a></nav>'
+        navigation = '<nav><strong>문서렌즈</strong><a href="/live/">영수증 검수</a><a href="/compare.html">모델별 비교</a><a href="/report.html">실험 보고서</a><a href="/munseo-lens.zip" download>소스 ZIP</a><a href="/munseo-lens.bundle" download>Git 이력</a></nav>'
         page = f'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 문서렌즈</title><style>{STYLE}</style>{navigation}<main>{body}<footer>문서렌즈 {html.escape(version)} · 원본 커밋 <code>{revision[:12]}</code></footer></main></html>'
         path.write_text(page,encoding="utf-8")
 
@@ -67,6 +67,8 @@ def build(out, version):
             name = "/"+"/".join(rel.parts[1:])
         else:
             name = "/"+str(mapped(rel))
+        if url.query:
+            name += "?"+url.query
         if url.fragment:
             name += "#"+url.fragment
         return 'href="'+html.escape(name,quote=True)+'"'

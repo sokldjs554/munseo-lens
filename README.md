@@ -2,7 +2,7 @@
 
 한국어 문서 한 장에서 **어떤 값이 추출됐고 원문의 어느 줄이 그 근거인지** 확인하는 문서 이해 프로젝트다. 인쇄 양식에는 OCR·학습형 행 분류·필드 선택을 연결하고, 휴대전화 영수증에는 여러 OCR 판독에서 거래일과 최종 결제액을 고르는 경로를 제공한다.
 
-[내 이미지로 실행](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [검수실](https://munseo-lens-lab.ykh13571.chatgpt.site/) · [검수 화면 전후 비교](https://munseo-lens-lab.ykh13571.chatgpt.site/study/) · [공고 요건 대조표와 실험 보고서](REPORT.md)
+[할인 영수증 검수 및 직접 실행](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [브라우저 검수 전후 화면](docs/live-release.md) · [모델별 저장 결과 비교](https://munseo-lens-lab.ykh13571.chatgpt.site/compare.html) · [검수 화면 전후 비교](https://munseo-lens-lab.ykh13571.chatgpt.site/study/) · [공고 요건 대조표와 실험 보고서](REPORT.md)
 
 | 보고 싶은 것 | 재현 자료 |
 |---|---|
@@ -51,8 +51,8 @@ python scripts/prepare_browser.py
 python -m http.server 8080 --directory demo
 ```
 
-`http://localhost:8080/`에서 문서별 저장 결과를 검수하고 `/live/`에서 직접 이미지를 처리한다. 브라우저용 엔진은 버전과 해시를 고정해 같은 출처에서 제공한다. 방문자가 고른 이미지와 OCR 텍스트는 기기 안에서만 처리한다. 두 브라우저 모드는 네이티브 Python과 별도 구현이며 각각의 측정값을 사용한다.
+`http://localhost:8080/`에서 저장된 영수증을 검수하고 예제를 다시 분석하거나 직접 이미지를 선택한다. 이전의 모델별 비교 화면은 `/compare.html`에서 열린다. 브라우저용 엔진은 버전과 해시를 고정해 같은 출처에서 제공한다. 방문자가 고른 이미지와 OCR 텍스트는 기기 안에서만 처리한다. 두 브라우저 모드는 네이티브 Python과 별도 구현이며 각각의 측정값을 사용한다.
 
-공개 릴리스 전체를 재생성하려면 깨끗한 태그 체크아웃에서 브라우저 의존성을 준비하고 `python scripts/build_release.py /tmp/munseo-release --tag v2.1.0`을 실행한다. 이 명령은 실험 근거 페이지, 화면 비교, 데모, 전체 소스 ZIP과 Git 번들을 만든다. 전체 릴리스는 `python -m http.server 8080 --directory /tmp/munseo-release`로 열 수 있다. 커밋 이력이 필요한 경우 공개 사이트에서 내려받은 `munseo-lens.bundle`을 `git clone munseo-lens.bundle munseo-lens`로 연다.
+공개 릴리스 전체를 재생성하려면 깨끗한 태그 체크아웃에서 브라우저 의존성을 준비하고 `python scripts/build_release.py /tmp/munseo-release --tag v2.2.0`을 실행한다. 이 명령은 실험 근거 페이지, 화면 비교, 데모, 전체 소스 ZIP과 Git 번들을 만든다. 전체 릴리스는 `python -m http.server 8080 --directory /tmp/munseo-release`로 열 수 있다. 커밋 이력이 필요한 경우 공개 사이트에서 내려받은 `munseo-lens.bundle`을 `git clone munseo-lens.bundle munseo-lens`로 연다.
 
 **기여 범위.** 사용자는 지원 직무와 문제 정의, 선행 저장소, 평가·디자인 요구 및 재작업을 요청했다. 이 릴리스의 구현·데이터 주석·학습·검증·배포는 Codex가 수행했다.

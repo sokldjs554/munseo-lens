@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#17232c" />
+    <meta
+      name="description"
+      content="영수증과 청구서의 모델별 추출값을 원본 이미지와 대조하는 한국어 문서 AI 검수 워크스페이스"
+    />
+    <title>문서 검수실 · 문서렌즈</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%233139be'/%3E%3Cg stroke='white' stroke-width='2.5' fill='none'%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7'/%3E%3Ccircle cx='20' cy='20' r='6'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <script src="review.js" defer></script>
+  </head>
+  <body id="top">
+    <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-lens" viewBox="0 0 24 24">
+        <path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5" />
+        <circle cx="12" cy="12" r="4.2" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M4 14v6h16v-6M12 16V4m-5 5 5-5 5 5" />
+      </symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24">
+        <path d="m16 16 5 5" />
+        <circle cx="10.5" cy="10.5" r="6.5" />
+      </symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24">
+        <path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5" />
+        <rect x="8" y="8" width="8" height="8" rx="1" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h5" />
+      </symbol>
+      <symbol id="i-stacks" viewBox="0 0 24 24">
+        <path d="M3 7 12 3l9 4-9 4zm0 5 9 4 9-4m-18 5 9 4 9-4" />
+      </symbol>
+      <symbol id="i-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="7" />
+        <circle cx="12" cy="12" r="2" />
+        <path d="M12 2v4m0 12v4M2 12h4m12 0h4" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" /></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-7" /></symbol>
+      <symbol id="i-link" viewBox="0 0 24 24">
+        <path d="m10 14 4-4m-5 0 3-3a4 4 0 0 1 6 6l-3 3m0-2-3 3a4 4 0 0 1-6-6l3-3" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#review">문서 검수로 건너뛰기</a>
+    <header class="command">
+      <div class="command-inner">
+        <a class="brand" href="live/"
+          ><span class="mark"
+            ><svg class="icon"><use href="#i-lens" /></svg></span
+          ><strong>문서렌즈</strong><em lang="en">Munseo Lens</em></a
+        >
+        <span class="nav-divider"></span>
+        <button
+          id="case-picker"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="case-dialog"
+          disabled
+        >
+          <svg class="icon"><use href="#i-stacks" /></svg>문서 선택<span
+            aria-hidden="true"
+            class="chevron"
+          ></span>
+        </button>
+        <nav aria-label="작업 도구">
+          <a href="#benchmark">평가 지표</a><a href="study/">설계 비교</a
+          ><a href="report.html">실험 보고서</a>
+        </nav>
+        <a class="live-link" href="live/"
+          ><svg class="icon"><use href="#i-upload" /></svg>내 문서 분석</a
+        >
+      </div>
+    </header>
+    <dialog id="case-dialog" aria-labelledby="picker-heading">
+      <header>
+        <div>
+          <small>문서렌즈</small>
+          <h2 id="picker-heading">검수 문서 선택</h2>
+        </div>
+        <button class="close-dialog" id="picker-close" aria-label="선택창 닫기">×</button>
+      </header>
+      <div class="collection">
+        <div class="picker-control">
+          <label for="collection-select">컬렉션</label><span class="sr" id="collection-count"></span
+          ><select id="collection-select"></select>
+        </div>
+        <div id="quick-cases" class="quick-cases"></div>
+        <div class="picker-control">
+          <label for="document-select">전체 문서</label
+          ><select id="document-select"></select>
+        </div>
+      </div>
+    </dialog>
+    <main>
+      <p id="loading" role="status">검수 문서를 불러오고 있습니다.</p>
+      <div id="app" hidden>
+        <section id="review" class="workbench" aria-label="문서 검수 워크스페이스">
+          <section class="canvas-panel" aria-labelledby="canvas-title">
+            <div class="canvas-head">
+              <div class="doc-summary">
+                <div class="canvas-label">
+                  <span id="doc-collection"></span><span class="divider">/</span
+                  ><span id="doc-family"></span><span class="divider">/</span
+                  ><span id="doc-quality"></span>
+                </div>
+                <h1 id="canvas-title"></h1>
+              </div>
+              <div class="case-stepper" role="group" aria-label="컬렉션 안에서 문서 이동">
+                <button id="doc-prev" aria-label="이전 문서" title="이전 문서">
+                  <span aria-hidden="true">‹</span></button
+                ><output id="doc-position"></output
+                ><button id="doc-next" aria-label="다음 문서" title="다음 문서">
+                  <span aria-hidden="true">›</span>
+                </button>
+              </div>
+            </div>
+            <div
+              id="stage"
+              class="stage"
+              tabindex="0"
+              aria-label="원본 문서. 스크롤로 이동할 수 있습니다."
+            >
+              <div id="stage-inner" class="stage-inner">
+                <div id="paper" class="paper">
+                  <img id="document-image" alt="" />
+                  <div id="boxes" aria-label="문서 영역"></div>
+                </div>
+              </div>
+            </div>
+            <div class="canvas-foot">
+              <div class="zoom" role="group" aria-label="원본 배율">
+                <button id="zoom-out" aria-label="축소">−</button
+                ><output id="zoom-level">100%</output
+                ><button id="zoom-in" aria-label="확대">+</button><span></span
+                ><button id="zoom-fit" aria-label="화면 맞춤" title="화면 맞춤">
+                  <svg class="icon"><use href="#i-frame" /></svg>
+                </button>
+              </div>
+              <span id="page-size"></span>
+              <label class="toggle"
+                ><input id="boxes-toggle" type="checkbox" /><span
+                  class="track"
+                  aria-hidden="true"
+                ></span
+                >전체 영역</label
+              >
+            </div>
+          </section>
+          <section class="inspection" aria-labelledby="inspection-title">
+            <div class="inspector-top">
+              <h2 id="inspection-title">필드 검수</h2>
+              <span class="stored">저장된 추론</span>
+            </div>
+            <div id="models" class="model-group" role="group" aria-label="검수 모델"></div>
+            <div id="selection" class="selection" aria-live="polite"></div>
+            <div class="list-heading">
+              <div id="views" class="views" role="group" aria-label="검수 항목"></div>
+              <button id="next-issue" title="다음 불일치 필드 찾기">다음 불일치</button>
+            </div>
+            <div class="inspector-body" id="inspection-content"></div>
+          </section>
+        </section>
+        <div id="source-note" class="source-note"></div>
+        <section class="benchmark" id="benchmark" aria-labelledby="bench-heading">
+          <div class="bench-title">
+            <svg class="icon"><use href="#i-chart" /></svg>
+            <div>
+              <h2 id="bench-heading">테스트셋 평가</h2>
+              <span id="metric-source"></span>
+            </div>
+          </div>
+          <div id="metrics" class="metrics"></div>
+        </section>
+        <details class="method">
+          <summary>지표 산출 방식과 검수 자료</summary>
+          <p id="synthetic-method">
+            문자 오류율(CER)은 공백을 제외한 글자의 삽입·삭제·교체 횟수를 정답 글자 수로 나눈
+            값입니다. 레이아웃 F1은 같은 역할에서 IoU가 0.5 이상인 검출 영역을 정답과 일대일로
+            짝지어 구합니다. 필드 일치율(KIE EM)은 발행처·발행일·총액이 각각 정답과 정확히 일치한
+            비율입니다.
+          </p>
+          <p id="photo-method" hidden>
+            실물 전이 평가는 개발에 사용하지 않은 독립 영수증에서 측정했습니다. 발행일과 총액은 각각
+            정답과 정확히 일치한 문서 수이며, 두 필드 일치는 같은 문서의 발행일과 총액을 모두 맞힌
+            경우입니다. 추출을 보류한 문서도 분모에 포함됩니다.
+          </p>
+          <div class="materials">
+            <a id="raw-metrics" href="results.json" download>평가 결과 JSON</a
+            ><a href="report.html">실험 보고서</a><a href="munseo-lens.zip" download>소스 ZIP</a>
+          </div>
+        </details>
+      </div>
+    </main>
+    <footer>
+      <span>문서렌즈 <em lang="en">Munseo Lens</em></span
+      ><a href="study/">설계 비교</a><a href="report.html">실험 보고서</a
+      ><a href="munseo-lens.zip" download>소스 ZIP</a><a href="live/">내 문서 분석</a>
+    </footer>
+  </body>
+</html>

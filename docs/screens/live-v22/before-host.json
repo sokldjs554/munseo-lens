@@ -1,0 +1,30 @@
+{
+  "url": "https://munseo-lens-lab.ykh13571.chatgpt.site/live/",
+  "files": {
+    "index.html": {
+      "local_sha256": "8eaccdbea22fbde9107a040654e580a57fec586ccd1eb0007c45ff44e121e9b5",
+      "host_sha256": "8eaccdbea22fbde9107a040654e580a57fec586ccd1eb0007c45ff44e121e9b5",
+      "equal": true
+    },
+    "app.js": {
+      "local_sha256": "a9e1184099e836a84b89c0f8da0f6a901107389600f9ef0d83bbd532f7f45948",
+      "host_sha256": "a9e1184099e836a84b89c0f8da0f6a901107389600f9ef0d83bbd532f7f45948",
+      "equal": true
+    },
+    "live.css": {
+      "local_sha256": "13cf01464854048ed3d5df0afb194265cdf2355fa39633092e2300aea59bfee5",
+      "host_sha256": "13cf01464854048ed3d5df0afb194265cdf2355fa39633092e2300aea59bfee5",
+      "equal": true
+    },
+    "pipeline.js": {
+      "local_sha256": "28ec1e23816456f4c1df77303560658d1d1ca9cbc68168dd2ab089265dace5bd",
+      "host_sha256": "28ec1e23816456f4c1df77303560658d1d1ca9cbc68168dd2ab089265dace5bd",
+      "equal": true
+    },
+    "photo.js": {
+      "local_sha256": "18224d964d2337052cd755da607ff4a6735c59f717e4b32a32c7c335ac23111e",
+      "host_sha256": "18224d964d2337052cd755da607ff4a6735c59f717e4b32a32c7c335ac23111e",
+      "equal": true
+    }
+  }
+}

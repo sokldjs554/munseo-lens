@@ -1,0 +1,183 @@
+{
+  "source": "browser_local_image",
+  "variant": "receipt_photo_onnx_fp32",
+  "width": 1040,
+  "height": 770,
+  "fields": {
+    "issuer": "가상문방",
+    "date": "2025-03-19",
+    "amount": "15000"
+  },
+  "evidence": {
+    "issuer": 10,
+    "date": 11,
+    "amount": 8
+  },
+  "warnings": [],
+  "regions": [
+    {
+      "box": [
+        912,
+        216,
+        961,
+        469
+      ],
+      "text": "구매 영수증",
+      "confidence": 0.9657,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "title"
+    },
+    {
+      "box": [
+        938,
+        379,
+        959,
+        466
+      ],
+      "text": "스즈",
+      "confidence": 0.9305,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "item"
+    },
+    {
+      "box": [
+        810,
+        122,
+        841,
+        348
+      ],
+      "text": "상호명: 가상문방",
+      "confidence": 0.931,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "field"
+    },
+    {
+      "box": [
+        750,
+        122,
+        781,
+        396
+      ],
+      "text": "거래일: 2025-03-19",
+      "confidence": 0.8227,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "field"
+    },
+    {
+      "box": [
+        617,
+        121,
+        649,
+        577
+      ],
+      "text": "문서 파일                 12,000원",
+      "confidence": 0.9192,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "item"
+    },
+    {
+      "box": [
+        535,
+        121,
+        567,
+        573
+      ],
+      "text": "노트 세트                   6,000원",
+      "confidence": 0.8952,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "item"
+    },
+    {
+      "box": [
+        412,
+        121,
+        445,
+        317
+      ],
+      "text": "소계 18,000원",
+      "confidence": 0.8899,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "total"
+    },
+    {
+      "box": [
+        347,
+        122,
+        380,
+        299
+      ],
+      "text": "할인 3,000원",
+      "confidence": 0.9212,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "total"
+    },
+    {
+      "box": [
+        272,
+        122,
+        311,
+        423
+      ],
+      "text": "최종결제 15,000원",
+      "confidence": 0.9194,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "total"
+    },
+    {
+      "box": [
+        153,
+        124,
+        179,
+        334
+      ],
+      "text": "문서렌즈 합성 예제",
+      "confidence": 0.9601,
+      "ocr_pass": "방향과 글자 확인",
+      "role": "total"
+    },
+    {
+      "box": [
+        810,
+        122,
+        841,
+        348
+      ],
+      "text": "상호명: 가상문방",
+      "confidence": 0.9324,
+      "ocr_pass": "밝기 보정 후 단락 인식",
+      "role": "field"
+    },
+    {
+      "box": [
+        749,
+        120,
+        782,
+        397
+      ],
+      "text": "거래일: 2025-03-19",
+      "confidence": 0.9393,
+      "ocr_pass": "한·영 혼합 글자 인식",
+      "role": "field"
+    }
+  ],
+  "photo": {
+    "paper_box": [
+      56,
+      70,
+      1019,
+      692
+    ],
+    "rotation_ccw": 90,
+    "passes": [
+      "방향과 글자 확인",
+      "반대 방향 비교",
+      "밝기 보정 후 단락 인식",
+      "흩어진 금액과 날짜 인식",
+      "한·영 혼합 글자 인식"
+    ]
+  },
+  "timing": {
+    "ocr_ms": 2407,
+    "layout_with_preprocessing_ms": 27
+  }
+}

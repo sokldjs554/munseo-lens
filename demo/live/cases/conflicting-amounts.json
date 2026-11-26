@@ -1,0 +1,102 @@
+{
+  "source": "browser_local_image",
+  "variant": "onnx_fp32",
+  "width": 590,
+  "height": 575,
+  "fields": {
+    "issuer": "모래서점",
+    "date": "2025-03-19",
+    "amount": null
+  },
+  "evidence": {
+    "issuer": 1,
+    "date": 2,
+    "amount": null
+  },
+  "warnings": [
+    "ambiguous_amount"
+  ],
+  "regions": [
+    {
+      "box": [
+        48,
+        50,
+        226,
+        86
+      ],
+      "text": "거래 청구서",
+      "confidence": 0.9644,
+      "role": "title"
+    },
+    {
+      "box": [
+        48,
+        144,
+        237,
+        171
+      ],
+      "text": "발행처 모래서점",
+      "confidence": 0.93,
+      "role": "field"
+    },
+    {
+      "box": [
+        48,
+        200,
+        280,
+        227
+      ],
+      "text": "발행일 2025-03-19",
+      "confidence": 0.9039,
+      "role": "field"
+    },
+    {
+      "box": [
+        47,
+        256,
+        218,
+        286
+      ],
+      "text": "합계 15,000원",
+      "confidence": 0.9209,
+      "role": "total"
+    },
+    {
+      "box": [
+        47,
+        312,
+        218,
+        342
+      ],
+      "text": "합계 18,000원",
+      "confidence": 0.9217,
+      "role": "total"
+    },
+    {
+      "box": [
+        47,
+        368,
+        329,
+        398
+      ],
+      "text": "문서 파일 1개 12,000원",
+      "confidence": 0.8799,
+      "role": "item"
+    },
+    {
+      "box": [
+        47,
+        424,
+        252,
+        454
+      ],
+      "text": "노트 1개 3,000원",
+      "confidence": 0.9071,
+      "role": "total"
+    }
+  ],
+  "timing": {
+    "ocr_ms": 276,
+    "layout_with_preprocessing_ms": 20
+  }
+}

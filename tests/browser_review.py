@@ -46,7 +46,7 @@ def open_view(browser, folder, url, mobile=False):
     page = browser.new_page(viewport=size, is_mobile=mobile, has_touch=mobile)
     if folder:
         load_artifact(page, folder)
-    page.goto(url)
+    page.goto(url if urlsplit(url).query else urljoin(url, "?doc=studio-statement"))
     expect(page.locator("#app")).to_be_visible()
     return page
 

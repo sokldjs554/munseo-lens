@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "default": "discount-photo",
+  "cases": [
+    {
+      "id": "discount-photo",
+      "title": "할인이 적용된 영수증",
+      "mode": "photo",
+      "initialField": "amount",
+      "image": "./cases/discount-photo.jpg",
+      "result": "./cases/discount-photo.json",
+      "imageSha256": "83a484c110b0f0b0bf9b0783328e081ef2dd009e9dfd910a47ef8b847e2236d8",
+      "resultSha256": "bb92c93d85e5834e0b677207ec1cfd4c0410d10c600e9e9fe62c29d8a1d24bc7",
+      "annotations": [
+        {
+          "kind": "subtotal",
+          "field": "amount",
+          "label": "소계",
+          "value": "18000",
+          "regionIndices": [
+            6
+          ],
+          "sourceText": "소계 18,000원",
+          "ocrPass": "방향과 글자 확인"
+        },
+        {
+          "kind": "discount",
+          "field": "amount",
+          "label": "할인",
+          "value": "3000",
+          "regionIndices": [
+            7
+          ],
+          "sourceText": "할인 3,000원",
+          "ocrPass": "방향과 글자 확인"
+        },
+        {
+          "kind": "final",
+          "field": "amount",
+          "label": "최종결제",
+          "value": "15000",
+          "regionIndices": [
+            8
+          ],
+          "sourceText": "최종결제 15,000원",
+          "ocrPass": "방향과 글자 확인"
+        }
+      ]
+    },
+    {
+      "id": "normal-form",
+      "title": "필드 3개가 있는 영수증",
+      "mode": "form",
+      "initialField": "amount",
+      "image": "./cases/normal-form.png",
+      "result": "./cases/normal-form.json",
+      "imageSha256": "27a1d0f80f9bdd18a37653be9c18e7948ca3e6080b5942bc5850513be1a02db2",
+      "resultSha256": "4d572a7ecab65017a3c2deb9bab7cd3d1d6d83af9893a51fcf82d6002da6b49c",
+      "annotations": [
+        {
+          "kind": "selected",
+          "field": "issuer",
+          "label": "발행처",
+          "value": "모래서점",
+          "regionIndices": [
+            1
+          ],
+          "sourceText": "발행처 모래서점",
+          "ocrPass": "form_psm6"
+        },
+        {
+          "kind": "selected",
+          "field": "date",
+          "label": "발행일",
+          "value": "2024-04-30",
+          "regionIndices": [
+            4
+          ],
+          "sourceText": "발행일 2024-04-30",
+          "ocrPass": "form_psm6"
+        },
+        {
+          "kind": "selected",
+          "field": "amount",
+          "label": "합계",
+          "value": "53600",
+          "regionIndices": [
+            5
+          ],
+          "sourceText": "합계 53,600원",
+          "ocrPass": "form_psm6"
+        }
+      ]
+    },
+    {
+      "id": "missing-date",
+      "title": "발행일이 없는 청구서",
+      "mode": "form",
+      "initialField": "date",
+      "image": "./cases/missing-date.png",
+      "result": "./cases/missing-date.json",
+      "imageSha256": "79d345276c20ffc2fdb5520256edc8c6db4c7f0a4c7c4e23886b2fed3f8388df",
+      "resultSha256": "2cdd240f7797b736aa68a3df8033da8d03de6323a777cdc86071e00de14a79c7",
+      "annotations": [
+        {
+          "kind": "missing",
+          "field": "date",
+          "label": "발행일",
+          "value": null,
+          "regionIndices": []
+        }
+      ]
+    },
+    {
+      "id": "conflicting-amounts",
+      "title": "합계가 두 개인 청구서",
+      "mode": "form",
+      "initialField": "amount",
+      "image": "./cases/conflicting-amounts.png",
+      "result": "./cases/conflicting-amounts.json",
+      "imageSha256": "9e5cdb3469367eabbbf08243926a72de5a93adb3dcddaa3341f75cb6dd93dcb7",
+      "resultSha256": "8767d033aefb5f46bc95434e4ae17371c82d1bcf70f18b9dc4ace2fe19905ca1",
+      "annotations": [
+        {
+          "kind": "conflict",
+          "field": "amount",
+          "label": "합계",
+          "value": "15000",
+          "regionIndices": [
+            3
+          ],
+          "sourceText": "합계 15,000원",
+          "ocrPass": "form_psm6"
+        },
+        {
+          "kind": "conflict",
+          "field": "amount",
+          "label": "합계",
+          "value": "18000",
+          "regionIndices": [
+            4
+          ],
+          "sourceText": "합계 18,000원",
+          "ocrPass": "form_psm6"
+        }
+      ]
+    }
+  ],
+  "capture": {
+    "engineTag": "v2.1.0",
+    "chromium": "156.0.8078.79",
+    "runtimeSha256": {
+      "app.js": "a9e1184099e836a84b89c0f8da0f6a901107389600f9ef0d83bbd532f7f45948",
+      "photo.js": "18224d964d2337052cd755da607ff4a6735c59f717e4b32a32c7c335ac23111e",
+      "pipeline.js": "28ec1e23816456f4c1df77303560658d1d1ca9cbc68168dd2ab089265dace5bd",
+      "assets.json": "9c632ebb2301aa932c96dd13aeea7dea2d6483229df880e6c7a6ca813946ef8f"
+    },
+    "coordinates": "original_image_pixels",
+    "indexBase": 0,
+    "results": "unmodified JSON downloads from browser UI"
+  }
+}

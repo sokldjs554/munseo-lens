@@ -1,0 +1,250 @@
+{
+  "browser": "156.0.8078.79",
+  "release": "v2.1",
+  "cases": {
+    "desktop": {
+      "first_screen": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": null,
+        "selected_box": null,
+        "value": {
+          "rect": [
+            1064.2,
+            407.7,
+            314.8,
+            23.3
+          ],
+          "visible_area_px2": 7318,
+          "visible_fraction": 1
+        },
+        "crop": null,
+        "overflow": false
+      },
+      "normal_after_amount_click": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": {
+          "rect": [
+            229.3,
+            352.5,
+            465,
+            515
+          ],
+          "visible_area_px2": 239475,
+          "visible_fraction": 1
+        },
+        "selected_box": {
+          "rect": [
+            504.3,
+            600.5,
+            147,
+            25
+          ],
+          "visible_area_px2": 3673,
+          "visible_fraction": 1
+        },
+        "value": {
+          "rect": [
+            1064.2,
+            468,
+            314.8,
+            31
+          ],
+          "visible_area_px2": 9757,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            992.3,
+            597.5,
+            306,
+            62
+          ],
+          "visible_area_px2": 18972,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      },
+      "discount_after_amount_click": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": {
+          "rect": [
+            80.3,
+            352.5,
+            763,
+            564.9
+          ],
+          "visible_area_px2": 417743,
+          "visible_fraction": 0.969
+        },
+        "selected_box": {
+          "rect": [
+            279.8,
+            442,
+            28.6,
+            220.8
+          ],
+          "visible_area_px2": 6317,
+          "visible_fraction": 1
+        },
+        "value": {
+          "rect": [
+            1064.2,
+            468,
+            314.8,
+            31
+          ],
+          "visible_area_px2": 9757,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            920.5,
+            597.5,
+            449.5,
+            70.8
+          ],
+          "visible_area_px2": 31828,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      }
+    },
+    "mobile": {
+      "first_screen": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": null,
+        "selected_box": null,
+        "value": {
+          "rect": [
+            139.4,
+            781.1,
+            220.6,
+            23.3
+          ],
+          "visible_area_px2": 5128,
+          "visible_fraction": 1
+        },
+        "crop": null,
+        "overflow": false
+      },
+      "normal_after_amount_click": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_scroll_y": 614,
+        "field": "amount",
+        "source": {
+          "rect": [
+            32,
+            -278.4,
+            326,
+            361
+          ],
+          "visible_area_px2": 26951,
+          "visible_fraction": 0.229
+        },
+        "selected_box": {
+          "rect": [
+            224.8,
+            -104.5,
+            103,
+            17.5
+          ],
+          "visible_area_px2": 0,
+          "visible_fraction": 0
+        },
+        "value": {
+          "rect": [
+            139.4,
+            415.1,
+            220.6,
+            31
+          ],
+          "visible_area_px2": 6838,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            42,
+            539.7,
+            306,
+            62
+          ],
+          "visible_area_px2": 18972,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      },
+      "discount_after_amount_click": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_scroll_y": 482,
+        "field": "amount",
+        "source": {
+          "rect": [
+            32,
+            -146.4,
+            326,
+            241.4
+          ],
+          "visible_area_px2": 30965,
+          "visible_fraction": 0.394
+        },
+        "selected_box": {
+          "rect": [
+            117.3,
+            -108.1,
+            12.2,
+            94.3
+          ],
+          "visible_area_px2": 0,
+          "visible_fraction": 0
+        },
+        "value": {
+          "rect": [
+            139.4,
+            427.5,
+            220.6,
+            31
+          ],
+          "visible_area_px2": 6838,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            39,
+            552,
+            312,
+            49.2
+          ],
+          "visible_area_px2": 15337,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      }
+    }
+  }
+}
