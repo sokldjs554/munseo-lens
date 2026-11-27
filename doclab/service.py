@@ -12,7 +12,8 @@ from PIL import Image, UnidentifiedImageError
 from doclab.pipeline import VARIANTS, _check_size, run_pipeline
 
 MAX_UPLOAD_BYTES = 8 * 1024 * 1024
-IMAGE_FORMATS = {'image/png': 'PNG', 'image/jpeg': 'JPEG', 'image/webp': 'WEBP'}
+# A camera JPEG can carry an auxiliary depth/HDR frame. Pillow labels that container MPO.
+IMAGE_FORMATS = {'image/png': ('PNG',), 'image/jpeg': ('JPEG', 'MPO'), 'image/webp': ('WEBP',)}
 LOOPBACK_NAMES = {'localhost', '127.0.0.1', '::1'}
 
 
@@ -92,9 +93,7 @@ class Handler(BaseHTTPRequestHandler):
             if len(raw) != size:
                 return self.reply(400, {'error': 'Incomplete image payload.'})
             with Image.open(io.BytesIO(raw)) as image:
-                # Smartphone JPEGs may contain an auxiliary depth/HDR frame.
-                primary_mpo = variant == 'receipt' and mime == 'image/jpeg' and image.format == 'MPO'
-                if image.format != IMAGE_FORMATS[mime] and not primary_mpo:
+                if image.format not in IMAGE_FORMATS[mime]:
                     return self.reply(415, {'error': 'Content-Type does not match image format.'})
                 try:
                     _check_size(*image.size)

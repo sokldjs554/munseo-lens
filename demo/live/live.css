@@ -1340,3 +1340,47 @@ body:not(.live-editor) .paper a {
     font-size: 0.65rem;
   }
 }
+
+.live-editor .review-paths {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 36px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 0;
+}
+.live-editor .review-paths > div,
+.live-editor .path-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 12px;
+}
+.live-editor .review-paths h2 {
+  font-size: 0.84rem;
+  letter-spacing: -0.035em;
+}
+.live-editor .path-links a {
+  color: var(--blue);
+  font-size: 0.8rem;
+  text-underline-offset: 3px;
+}
+.live-editor #release-link code {
+  font-family: var(--mono);
+  font-size: 0.96em;
+}
+@media (max-width: 720px) {
+  .live-editor .review-paths {
+    display: grid;
+    gap: 7px;
+    padding: 9px 0;
+  }
+  .live-editor .review-paths > div,
+  .live-editor .path-links {
+    gap: 4px 9px;
+  }
+  .live-editor .review-paths h2,
+  .live-editor .path-links a {
+    font-size: 0.76rem;
+  }
+}

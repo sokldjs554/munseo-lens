@@ -10,3 +10,7 @@
 직접 제작한 쇼케이스 문서 이미지, 정답 및 회전된 사진 예제에는 합성 데이터와 같은 CC BY 4.0 표시를 적용한다. HumynLabs 사진 2장에서는 검수를 위해 미리 지정한 날짜·금액 부분만 남기고 다른 픽셀과 메타데이터를 제거했다. 해당 파생 이미지는 원본의 CC BY 4.0 출처·변경사항을 함께 제공한다. [쇼케이스](showcase.md) · [외부 표본 및 저작자](transfer.md) · [마스킹 이미지 고지](../demo/transfer/NOTICE.md)
 
 영어 OCR 언어 파일도 tessdata_fast의 Apache 2.0 자료다. 브라우저 엔진 Tesseract.js, Tesseract.js-core, ONNX Runtime Web의 버전·원본·패키지 해시와 라이선스를 따로 보관했다. 소스 압축본에서 엔진을 다시 받는 방법은 브라우저 문서에 있다. [브라우저 라이선스](../demo/live/about.html) · [고정 자산 취득 코드](../scripts/prepare_browser.py)
+
+## 새 양식 평가 자료
+
+출고 확인서, 정비 명세서, 협력사 정산서의 합성 이미지 72장과 직접 작성한 정답에는 CC BY 4.0을 적용한다. 재사용 시 “Munseo Lens v2.3.0 synthetic forms”, 출처 URL과 변경 여부를 표시한다. 공급자·거래·금액은 이 평가를 위해 생성했다. [생성기와 입력 고정 기록](unseen-forms.md)

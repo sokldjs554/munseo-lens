@@ -1,0 +1,8282 @@
+[
+  {
+    "id": "new-dispatch-01-clean",
+    "document": "new-dispatch-01",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-01-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 정원지도운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    23,377원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 37,820원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도운송",
+      "date": "2027-01-01",
+      "amount": "37820"
+    }
+  },
+  {
+    "id": "new-dispatch-01-rotation",
+    "document": "new-dispatch-01",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-01-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 정원지도운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    23,377원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 37,820원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도운송",
+      "date": "2027-01-01",
+      "amount": "37820"
+    }
+  },
+  {
+    "id": "new-dispatch-01-low_res",
+    "document": "new-dispatch-01",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-01-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 정원지도운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    23,377원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 37,820원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도운송",
+      "date": "2027-01-01",
+      "amount": "37820"
+    }
+  },
+  {
+    "id": "new-dispatch-02-clean",
+    "document": "new-dispatch-02",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-02-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 유리나무운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    29,217원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    10,323원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 39,540원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무운송",
+      "date": "2027-01-05",
+      "amount": "39540"
+    }
+  },
+  {
+    "id": "new-dispatch-02-rotation",
+    "document": "new-dispatch-02",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-02-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 유리나무운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    29,217원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    10,323원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 39,540원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무운송",
+      "date": "2027-01-05",
+      "amount": "39540"
+    }
+  },
+  {
+    "id": "new-dispatch-02-low_res",
+    "document": "new-dispatch-02",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-02-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 유리나무운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    29,217원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    10,323원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 39,540원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무운송",
+      "date": "2027-01-05",
+      "amount": "39540"
+    }
+  },
+  {
+    "id": "new-dispatch-03-clean",
+    "document": "new-dispatch-03",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-03-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 기린창고운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 26,355원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고운송",
+      "date": "2027-01-09",
+      "amount": "26355"
+    }
+  },
+  {
+    "id": "new-dispatch-03-rotation",
+    "document": "new-dispatch-03",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-03-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 기린창고운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 26,355원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고운송",
+      "date": "2027-01-09",
+      "amount": "26355"
+    }
+  },
+  {
+    "id": "new-dispatch-03-low_res",
+    "document": "new-dispatch-03",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-03-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 기린창고운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 26,355원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고운송",
+      "date": "2027-01-09",
+      "amount": "26355"
+    }
+  },
+  {
+    "id": "new-dispatch-04-clean",
+    "document": "new-dispatch-04",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-04-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 은하도장운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 30,005원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장운송",
+      "date": "2027-01-13",
+      "amount": "30005"
+    }
+  },
+  {
+    "id": "new-dispatch-04-rotation",
+    "document": "new-dispatch-04",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-04-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 은하도장운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 30,005원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장운송",
+      "date": "2027-01-13",
+      "amount": "30005"
+    }
+  },
+  {
+    "id": "new-dispatch-04-low_res",
+    "document": "new-dispatch-04",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-04-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 은하도장운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 30,005원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장운송",
+      "date": "2027-01-13",
+      "amount": "30005"
+    }
+  },
+  {
+    "id": "new-dispatch-05-clean",
+    "document": "new-dispatch-05",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-05-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 별채조명운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 31,250원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명운송",
+      "date": "2027-01-17",
+      "amount": "31250"
+    }
+  },
+  {
+    "id": "new-dispatch-05-rotation",
+    "document": "new-dispatch-05",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-05-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 별채조명운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 31,250원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명운송",
+      "date": "2027-01-17",
+      "amount": "31250"
+    }
+  },
+  {
+    "id": "new-dispatch-05-low_res",
+    "document": "new-dispatch-05",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-05-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 별채조명운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 31,250원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명운송",
+      "date": "2027-01-17",
+      "amount": "31250"
+    }
+  },
+  {
+    "id": "new-dispatch-06-clean",
+    "document": "new-dispatch-06",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-06-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 돌담필름운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    27,757원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 41,685원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름운송",
+      "date": "2027-01-21",
+      "amount": "41685"
+    }
+  },
+  {
+    "id": "new-dispatch-06-rotation",
+    "document": "new-dispatch-06",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-06-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 돌담필름운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    27,757원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 41,685원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름운송",
+      "date": "2027-01-21",
+      "amount": "41685"
+    }
+  },
+  {
+    "id": "new-dispatch-06-low_res",
+    "document": "new-dispatch-06",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-06-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 돌담필름운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    27,757원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    13,928원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 41,685원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름운송",
+      "date": "2027-01-21",
+      "amount": "41685"
+    }
+  },
+  {
+    "id": "new-dispatch-07-clean",
+    "document": "new-dispatch-07",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-07-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 단풍기록운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-25",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    14,617원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          323,
+          369
+        ],
+        "text": "배송 작업  1건    8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 22,880원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록운송",
+      "date": "2027-01-25",
+      "amount": "22880"
+    }
+  },
+  {
+    "id": "new-dispatch-07-rotation",
+    "document": "new-dispatch-07",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-07-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 단풍기록운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-25",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    14,617원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          342,
+          330,
+          390
+        ],
+        "text": "배송 작업  1건    8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 22,880원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록운송",
+      "date": "2027-01-25",
+      "amount": "22880"
+    }
+  },
+  {
+    "id": "new-dispatch-07-low_res",
+    "document": "new-dispatch-07",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-07-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 단풍기록운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-25",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    14,617원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          323,
+          369
+        ],
+        "text": "배송 작업  1건    8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 22,880원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록운송",
+      "date": "2027-01-25",
+      "amount": "22880"
+    }
+  },
+  {
+    "id": "new-dispatch-08-clean",
+    "document": "new-dispatch-08",
+    "template": "dispatch",
+    "quality": "clean",
+    "image": "images/new-dispatch-08-clean.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 오월공예운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-29",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    28,487원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 42,930원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예운송",
+      "date": "2027-01-29",
+      "amount": "42930"
+    }
+  },
+  {
+    "id": "new-dispatch-08-rotation",
+    "document": "new-dispatch-08",
+    "template": "dispatch",
+    "quality": "rotation",
+    "image": "images/new-dispatch-08-rotation.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          22,
+          36,
+          286,
+          94
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          561,
+          25,
+          656,
+          54
+        ],
+        "text": "전표 D-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          30,
+          132,
+          258,
+          177
+        ],
+        "text": "발행처 오월공예운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          34,
+          187,
+          249,
+          230
+        ],
+        "text": "발행일 2027-01-29",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          280,
+          339,
+          329
+        ],
+        "text": "운반 용기  1건    28,487원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          341,
+          344,
+          390
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          431,
+          434,
+          650,
+          489
+        ],
+        "text": "합계 42,930원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예운송",
+      "date": "2027-01-29",
+      "amount": "42930"
+    }
+  },
+  {
+    "id": "new-dispatch-08-low_res",
+    "document": "new-dispatch-08",
+    "template": "dispatch",
+    "quality": "low_res",
+    "image": "images/new-dispatch-08-low_res.png",
+    "width": 720,
+    "height": 565,
+    "regions": [
+      {
+        "box": [
+          39,
+          32,
+          300,
+          71
+        ],
+        "text": "물품 출고 확인서",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          578,
+          47,
+          671,
+          68
+        ],
+        "text": "전표 D-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          41,
+          126,
+          266,
+          154
+        ],
+        "text": "발행처 오월공예운송",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          41,
+          180,
+          254,
+          207
+        ],
+        "text": "발행일 2027-01-29",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          66,
+          279,
+          337,
+          308
+        ],
+        "text": "운반 용기  1건    28,487원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          66,
+          340,
+          337,
+          369
+        ],
+        "text": "배송 작업  1건    14,443원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          420,
+          454,
+          635,
+          493
+        ],
+        "text": "합계 42,930원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예운송",
+      "date": "2027-01-29",
+      "amount": "42930"
+    }
+  },
+  {
+    "id": "new-service-01-clean",
+    "document": "new-service-01",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-01-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "정원지도수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.01.24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   15,473원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "31,550원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도수리",
+      "date": "2027-01-24",
+      "amount": "31550"
+    }
+  },
+  {
+    "id": "new-service-01-rotation",
+    "document": "new-service-01",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-01-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "정원지도수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.01.24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   15,473원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "31,550원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도수리",
+      "date": "2027-01-24",
+      "amount": "31550"
+    }
+  },
+  {
+    "id": "new-service-01-low_res",
+    "document": "new-service-01",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-01-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "정원지도수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.01.24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   15,473원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "31,550원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도수리",
+      "date": "2027-01-24",
+      "amount": "31550"
+    }
+  },
+  {
+    "id": "new-service-02-clean",
+    "document": "new-service-02",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-02-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "유리나무수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.01.28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   26,297원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "44,860원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무수리",
+      "date": "2027-01-28",
+      "amount": "44860"
+    }
+  },
+  {
+    "id": "new-service-02-rotation",
+    "document": "new-service-02",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-02-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "유리나무수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.01.28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   26,297원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "44,860원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무수리",
+      "date": "2027-01-28",
+      "amount": "44860"
+    }
+  },
+  {
+    "id": "new-service-02-low_res",
+    "document": "new-service-02",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-02-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "유리나무수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.01.28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   26,297원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "44,860원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무수리",
+      "date": "2027-01-28",
+      "amount": "44860"
+    }
+  },
+  {
+    "id": "new-service-03-clean",
+    "document": "new-service-03",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-03-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "기린창고수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          267,
+          503
+        ],
+        "text": "부품 교체   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "26,530원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고수리",
+      "date": "2027-02-01",
+      "amount": "26530"
+    }
+  },
+  {
+    "id": "new-service-03-rotation",
+    "document": "new-service-03",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-03-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "기린창고수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          473,
+          274,
+          517
+        ],
+        "text": "부품 교체   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "26,530원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고수리",
+      "date": "2027-02-01",
+      "amount": "26530"
+    }
+  },
+  {
+    "id": "new-service-03-low_res",
+    "document": "new-service-03",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-03-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "기린창고수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.01",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          267,
+          503
+        ],
+        "text": "부품 교체   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "26,530원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고수리",
+      "date": "2027-02-01",
+      "amount": "26530"
+    }
+  },
+  {
+    "id": "new-service-04-clean",
+    "document": "new-service-04",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-04-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "은하도장수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "30,565원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장수리",
+      "date": "2027-02-05",
+      "amount": "30565"
+    }
+  },
+  {
+    "id": "new-service-04-rotation",
+    "document": "new-service-04",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-04-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "은하도장수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "30,565원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장수리",
+      "date": "2027-02-05",
+      "amount": "30565"
+    }
+  },
+  {
+    "id": "new-service-04-low_res",
+    "document": "new-service-04",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-04-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "은하도장수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.05",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "30,565원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장수리",
+      "date": "2027-02-05",
+      "amount": "30565"
+    }
+  },
+  {
+    "id": "new-service-05-clean",
+    "document": "new-service-05",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-05-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "별채조명수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   34,327원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,048원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "52,375원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명수리",
+      "date": "2027-02-09",
+      "amount": "52375"
+    }
+  },
+  {
+    "id": "new-service-05-rotation",
+    "document": "new-service-05",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-05-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "별채조명수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   34,327원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   18,048원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "52,375원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명수리",
+      "date": "2027-02-09",
+      "amount": "52375"
+    }
+  },
+  {
+    "id": "new-service-05-low_res",
+    "document": "new-service-05",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-05-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "별채조명수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.09",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   34,327원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,048원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "52,375원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명수리",
+      "date": "2027-02-09",
+      "amount": "52375"
+    }
+  },
+  {
+    "id": "new-service-06-clean",
+    "document": "new-service-06",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-06-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "돌담필름수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   19,078원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "35,155원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름수리",
+      "date": "2027-02-13",
+      "amount": "35155"
+    }
+  },
+  {
+    "id": "new-service-06-rotation",
+    "document": "new-service-06",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-06-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "돌담필름수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   19,078원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "35,155원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름수리",
+      "date": "2027-02-13",
+      "amount": "35155"
+    }
+  },
+  {
+    "id": "new-service-06-low_res",
+    "document": "new-service-06",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-06-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "돌담필름수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.13",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   16,077원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   19,078원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "35,155원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름수리",
+      "date": "2027-02-13",
+      "amount": "35155"
+    }
+  },
+  {
+    "id": "new-service-07-clean",
+    "document": "new-service-07",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-07-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "단풍기록수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "23,265원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록수리",
+      "date": "2027-02-17",
+      "amount": "23265"
+    }
+  },
+  {
+    "id": "new-service-07-rotation",
+    "document": "new-service-07",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-07-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "단풍기록수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "23,265원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록수리",
+      "date": "2027-02-17",
+      "amount": "23265"
+    }
+  },
+  {
+    "id": "new-service-07-low_res",
+    "document": "new-service-07",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-07-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "단풍기록수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.17",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   12,427원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "23,265원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록수리",
+      "date": "2027-02-17",
+      "amount": "23265"
+    }
+  },
+  {
+    "id": "new-service-08-clean",
+    "document": "new-service-08",
+    "template": "service",
+    "quality": "clean",
+    "image": "images/new-service-08-clean.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "오월공예수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "38,290원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예수리",
+      "date": "2027-02-21",
+      "amount": "38290"
+    }
+  },
+  {
+    "id": "new-service-08-rotation",
+    "document": "new-service-08",
+    "template": "service",
+    "quality": "rotation",
+    "image": "images/new-service-08-rotation.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          36,
+          38,
+          260,
+          91
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          42,
+          115,
+          170,
+          145
+        ],
+        "text": "작업번호 S-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          46,
+          182,
+          101,
+          206
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          206,
+          240,
+          251
+        ],
+        "text": "오월공예수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          54,
+          290,
+          108,
+          315
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          317,
+          222,
+          351
+        ],
+        "text": "2027.02.21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          421,
+          284,
+          466
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          68,
+          472,
+          288,
+          517
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          77,
+          592,
+          155,
+          620
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          323,
+          620,
+          484,
+          674
+        ],
+        "text": "38,290원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          88,
+          745,
+          196,
+          774
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예수리",
+      "date": "2027-02-21",
+      "amount": "38290"
+    }
+  },
+  {
+    "id": "new-service-08-low_res",
+    "document": "new-service-08",
+    "template": "service",
+    "quality": "low_res",
+    "image": "images/new-service-08-low_res.png",
+    "width": 530,
+    "height": 822,
+    "regions": [
+      {
+        "box": [
+          62,
+          39,
+          283,
+          76
+        ],
+        "text": "정비 작업 명세",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          109,
+          189,
+          130
+        ],
+        "text": "작업번호 S-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          63,
+          171,
+          115,
+          191
+        ],
+        "text": "상호명",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          205,
+          252,
+          237
+        ],
+        "text": "오월공예수리",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          63,
+          280,
+          115,
+          300
+        ],
+        "text": "작성일",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          84,
+          315,
+          226,
+          338
+        ],
+        "text": "2027.02.21",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          64,
+          423,
+          281,
+          452
+        ],
+        "text": "점검 수리   19,727원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          474,
+          281,
+          503
+        ],
+        "text": "부품 교체   18,563원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          584,
+          141,
+          606
+        ],
+        "text": "청구금액",
+        "role": "total",
+        "field": null
+      },
+      {
+        "box": [
+          308,
+          635,
+          465,
+          677
+        ],
+        "text": "38,290원",
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "box": [
+          65,
+          740,
+          171,
+          760
+        ],
+        "text": "담당자 확인란",
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예수리",
+      "date": "2027-02-21",
+      "amount": "38290"
+    }
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "document": "new-settlement-01",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-01-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 정원지도물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   30,677원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   46,665원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          239,
+          446
+        ],
+        "text": "약정 할인   350원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   46,315원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도물류",
+      "date": "2027-02-16",
+      "amount": "46315"
+    }
+  },
+  {
+    "id": "new-settlement-01-rotation",
+    "document": "new-settlement-01",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-01-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 정원지도물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/02/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   30,677원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   46,665원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          433,
+          251,
+          472
+        ],
+        "text": "약정 할인   350원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   46,315원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도물류",
+      "date": "2027-02-16",
+      "amount": "46315"
+    }
+  },
+  {
+    "id": "new-settlement-01-low_res",
+    "document": "new-settlement-01",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-01-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-001",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 정원지도물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   30,677원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   46,665원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          239,
+          446
+        ],
+        "text": "약정 할인   350원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   46,315원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "정원지도물류",
+      "date": "2027-02-16",
+      "amount": "46315"
+    }
+  },
+  {
+    "id": "new-settlement-02-clean",
+    "document": "new-settlement-02",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-02-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 유리나무물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/20",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   24,107원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          268,
+          316
+        ],
+        "text": "현장 작업   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   32,370원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          239,
+          446
+        ],
+        "text": "약정 할인   700원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   31,670원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무물류",
+      "date": "2027-02-20",
+      "amount": "31670"
+    }
+  },
+  {
+    "id": "new-settlement-02-rotation",
+    "document": "new-settlement-02",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-02-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 유리나무물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/02/20",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   24,107원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          298,
+          271,
+          342
+        ],
+        "text": "현장 작업   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   32,370원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          433,
+          251,
+          472
+        ],
+        "text": "약정 할인   700원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   31,670원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무물류",
+      "date": "2027-02-20",
+      "amount": "31670"
+    }
+  },
+  {
+    "id": "new-settlement-02-low_res",
+    "document": "new-settlement-02",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-02-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-002",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 유리나무물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/20",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   24,107원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          268,
+          316
+        ],
+        "text": "현장 작업   8,263원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   32,370원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          239,
+          446
+        ],
+        "text": "약정 할인   700원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   31,670원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "유리나무물류",
+      "date": "2027-02-20",
+      "amount": "31670"
+    }
+  },
+  {
+    "id": "new-settlement-03-clean",
+    "document": "new-settlement-03",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-03-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 기린창고물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   29,105원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,050원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   28,055원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고물류",
+      "date": "2027-02-24",
+      "amount": "28055"
+    }
+  },
+  {
+    "id": "new-settlement-03-rotation",
+    "document": "new-settlement-03",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-03-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 기린창고물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/02/24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   29,105원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   1,050원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   28,055원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고물류",
+      "date": "2027-02-24",
+      "amount": "28055"
+    }
+  },
+  {
+    "id": "new-settlement-03-low_res",
+    "document": "new-settlement-03",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-03-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-003",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 기린창고물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/24",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   10,838원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   29,105원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,050원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   28,055원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "기린창고물류",
+      "date": "2027-02-24",
+      "amount": "28055"
+    }
+  },
+  {
+    "id": "new-settlement-04-clean",
+    "document": "new-settlement-04",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-04-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 은하도장물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   17,018원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   33,825원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,400원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   32,425원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장물류",
+      "date": "2027-02-28",
+      "amount": "32425"
+    }
+  },
+  {
+    "id": "new-settlement-04-rotation",
+    "document": "new-settlement-04",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-04-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 은하도장물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/02/28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   17,018원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   33,825원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   1,400원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   32,425원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장물류",
+      "date": "2027-02-28",
+      "amount": "32425"
+    }
+  },
+  {
+    "id": "new-settlement-04-low_res",
+    "document": "new-settlement-04",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-04-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-004",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 은하도장물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/02/28",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   17,018원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   33,825원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,400원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   32,425원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "은하도장물류",
+      "date": "2027-02-28",
+      "amount": "32425"
+    }
+  },
+  {
+    "id": "new-settlement-05-clean",
+    "document": "new-settlement-05",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-05-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 별채조명물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/04",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          268,
+          316
+        ],
+        "text": "현장 작업   6,718원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   24,985원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,750원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   23,235원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명물류",
+      "date": "2027-03-04",
+      "amount": "23235"
+    }
+  },
+  {
+    "id": "new-settlement-05-rotation",
+    "document": "new-settlement-05",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-05-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 별채조명물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/03/04",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          298,
+          271,
+          342
+        ],
+        "text": "현장 작업   6,718원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   24,985원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   1,750원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   23,235원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명물류",
+      "date": "2027-03-04",
+      "amount": "23235"
+    }
+  },
+  {
+    "id": "new-settlement-05-low_res",
+    "document": "new-settlement-05",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-05-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-005",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 별채조명물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/04",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   18,267원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          268,
+          316
+        ],
+        "text": "현장 작업   6,718원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   24,985원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   1,750원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   23,235원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "별채조명물류",
+      "date": "2027-03-04",
+      "amount": "23235"
+    }
+  },
+  {
+    "id": "new-settlement-06-clean",
+    "document": "new-settlement-06",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-06-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 돌담필름물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/08",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   20,108원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   36,915원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,100원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   34,815원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름물류",
+      "date": "2027-03-08",
+      "amount": "34815"
+    }
+  },
+  {
+    "id": "new-settlement-06-rotation",
+    "document": "new-settlement-06",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-06-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 돌담필름물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/03/08",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   20,108원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   36,915원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   2,100원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   34,815원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름물류",
+      "date": "2027-03-08",
+      "amount": "34815"
+    }
+  },
+  {
+    "id": "new-settlement-06-low_res",
+    "document": "new-settlement-06",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-06-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-006",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 돌담필름물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/08",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   16,807원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   20,108원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   36,915원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,100원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   34,815원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "돌담필름물류",
+      "date": "2027-03-08",
+      "amount": "34815"
+    }
+  },
+  {
+    "id": "new-settlement-07-clean",
+    "document": "new-settlement-07",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-07-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 단풍기록물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/12",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   33,597원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   21,138원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   54,735원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,450원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   52,285원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록물류",
+      "date": "2027-03-12",
+      "amount": "52285"
+    }
+  },
+  {
+    "id": "new-settlement-07-rotation",
+    "document": "new-settlement-07",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-07-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 단풍기록물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/03/12",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   33,597원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   21,138원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   54,735원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   2,450원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   52,285원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록물류",
+      "date": "2027-03-12",
+      "amount": "52285"
+    }
+  },
+  {
+    "id": "new-settlement-07-low_res",
+    "document": "new-settlement-07",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-07-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-007",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 단풍기록물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/12",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   33,597원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   21,138원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   54,735원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,450원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   52,285원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "단풍기록물류",
+      "date": "2027-03-12",
+      "amount": "52285"
+    }
+  },
+  {
+    "id": "new-settlement-08-clean",
+    "document": "new-settlement-08",
+    "template": "settlement",
+    "quality": "clean",
+    "image": "images/new-settlement-08-clean.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 오월공예물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   27,027원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   43,015원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,800원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   40,215원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예물류",
+      "date": "2027-03-16",
+      "amount": "40215"
+    }
+  },
+  {
+    "id": "new-settlement-08-rotation",
+    "document": "new-settlement-08",
+    "template": "settlement",
+    "quality": "rotation",
+    "image": "images/new-settlement-08-rotation.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          26,
+          38,
+          283,
+          95
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          677,
+          19,
+          799,
+          49
+        ],
+        "text": "정산번호 B-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          44,
+          148,
+          253,
+          189
+        ],
+        "text": "공급자 오월공예물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          436,
+          119,
+          659,
+          164
+        ],
+        "text": "거래일자 2027/03/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          61,
+          244,
+          281,
+          289
+        ],
+        "text": "자재 준비   27,027원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          297,
+          285,
+          342
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          70,
+          388,
+          231,
+          428
+        ],
+        "text": "소계   43,015원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          73,
+          431,
+          271,
+          474
+        ],
+        "text": "약정 할인   2,800원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          487,
+          474,
+          823,
+          534
+        ],
+        "text": "최종 결제금액   40,215원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예물류",
+      "date": "2027-03-16",
+      "amount": "40215"
+    }
+  },
+  {
+    "id": "new-settlement-08-low_res",
+    "document": "new-settlement-08",
+    "template": "settlement",
+    "quality": "low_res",
+    "image": "images/new-settlement-08-low_res.png",
+    "width": 860,
+    "height": 580,
+    "regions": [
+      {
+        "box": [
+          44,
+          29,
+          298,
+          67
+        ],
+        "text": "협력사 정산 내역",
+        "role": "title",
+        "field": null
+      },
+      {
+        "box": [
+          695,
+          46,
+          815,
+          66
+        ],
+        "text": "정산번호 B-008",
+        "role": "field",
+        "field": null
+      },
+      {
+        "box": [
+          54,
+          136,
+          261,
+          162
+        ],
+        "text": "공급자 오월공예물류",
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "box": [
+          447,
+          136,
+          668,
+          164
+        ],
+        "text": "거래일자 2027/03/16",
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "box": [
+          65,
+          234,
+          282,
+          263
+        ],
+        "text": "자재 준비   27,027원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          65,
+          287,
+          282,
+          316
+        ],
+        "text": "현장 작업   15,988원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          374,
+          222,
+          402
+        ],
+        "text": "소계   43,015원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          64,
+          420,
+          259,
+          448
+        ],
+        "text": "약정 할인   2,800원",
+        "role": "item",
+        "field": null
+      },
+      {
+        "box": [
+          473,
+          501,
+          806,
+          537
+        ],
+        "text": "최종 결제금액   40,215원",
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "오월공예물류",
+      "date": "2027-03-16",
+      "amount": "40215"
+    }
+  }
+]

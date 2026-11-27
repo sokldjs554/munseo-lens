@@ -1,58 +1,89 @@
-# 문서렌즈 · Munseo Lens
+# 문서렌즈 · 한국어 결제 문서 검수
 
-한국어 문서 한 장에서 **어떤 값이 추출됐고 원문의 어느 줄이 그 근거인지** 확인하는 문서 이해 프로젝트다. 인쇄 양식에는 OCR·학습형 행 분류·필드 선택을 연결하고, 휴대전화 영수증에는 여러 OCR 판독에서 거래일과 최종 결제액을 고르는 경로를 제공한다.
+영수증에서 가장 큰 숫자는 결제액일까? 첫 예제의 소계는 18,000원이다. 원문에서 할인 3,000원과 최종 결제 15,000원이 각각 어디에 찍혔는지 확인하고, 필드를 눌러 결제액을 고른 근거 줄로 이동할 수 있다. 문서렌즈는 영수증·청구서에서 발행처, 날짜, 금액을 읽고 각 값에 원본 좌표를 연결한다.
 
-[할인 영수증 검수 및 직접 실행](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [브라우저 검수 전후 화면](docs/live-release.md) · [모델별 저장 결과 비교](https://munseo-lens-lab.ykh13571.chatgpt.site/compare.html) · [검수 화면 전후 비교](https://munseo-lens-lab.ykh13571.chatgpt.site/study/) · [공고 요건 대조표와 실험 보고서](REPORT.md)
+**[공개 검수실](https://munseo-lens-lab.ykh13571.chatgpt.site/live/)** · [날짜 누락](https://munseo-lens-lab.ykh13571.chatgpt.site/live/?case=missing-date) · [금액 충돌](https://munseo-lens-lab.ykh13571.chatgpt.site/live/?case=conflicting-amounts) · [실물 영수증의 연도 오독](https://munseo-lens-lab.ykh13571.chatgpt.site/compare.html?doc=receipt-02&model=v2&field=date)
 
-| 보고 싶은 것 | 재현 자료 |
+첫 화면은 저장된 브라우저 출력이다. **예제 직접 분석**을 누르면 같은 이미지에서 OCR과 행 분류를 다시 실행한다. **내 문서 분석**은 기기 안에서 처리한다. 값이 없는 필드는 확인이 필요한 이유를 보여준다. 같은 우선순위의 합계가 충돌할 때는 두 원문 후보를 검수할 수 있다. [화면 전후와 검수 방법](docs/live-release.md) · [직무별 기능·코드·테스트 대조표](REPORT.md)
+
+## 무엇이 일반화됐나
+
+| 검증 자료 | 같은 입력에서 얻은 결과 | 해석 |
+|---|---|---|
+| 기존 합성 평가 48장, 144필드 | 초기 CNN·규칙 96개 → 개선 CNN·규칙 103개 → 학습형 보완 포함 109개 정답 | 학습 180장, 검증 24장과 서식이 분리돼 있다. 출시 뒤에도 반복 사용한 회귀 평가다. [데이터 카드](docs/data.md) · [평가 원본](experiments/forms/metrics.json) |
+| **새 합성 서식 3종, 거래 24건 × 화질 3조건** | 같은 216필드에서 초기 56개, 개선 규칙 108개, 학습형 보완 포함 109개 정답. 마지막 경로의 OCR CER 16.47%, 행 역할·상자 F1 0.5934 | 학습형 보완은 날짜 1개를 복구하고 비어 있던 발행처 24개를 오답으로 채웠다. 세 필드를 모두 맞힌 이미지는 두 개선 경로 모두 12/72장이다. [사전 규약·양식별 실패 분석](docs/unseen-forms.md) · [행·좌표·필드별 출력](experiments/unseen_forms/predictions.json) |
+| HumynLabs 공개 한국어 영수증 사진 15장, 중복 고려 후 독립 거래 12건 | 최종액과 거래일을 모두 맞힌 건수는 기준 Python 0/12, 개선 Python 7/12, 브라우저 6/12 | 한 출처의 소표본이다. 원문 전체 전사와 영역 정답이 없어 이 집단의 전체 OCR·레이아웃 점수는 측정하지 않았다. [사진 선정 및 CC BY 4.0 출처](docs/transfer.md) · [Python 원본](experiments/transfer/results.json) · [브라우저 원본](experiments/transfer/browser_results.json) |
+
+## 한 장을 읽는 경로
+
+| 단계 | 구현과 검증 근거 |
 |---|---|
-| 처음 보는 한국어 영수증에서 실제로 읽은 값 | [거래 중복을 점검한 사진 평가](docs/transfer.md), [각 사진의 결과](experiments/transfer/results.json) |
-| 어떤 데이터를 학습했고 무엇이 달라졌는지 | [한국어 문서 252장 데이터 카드](docs/data.md), [행 역할 CNN·비교 ViT](docs/model.md), [학습형 KIE](docs/learned-kie.md) |
-| 양자화·서빙의 크기, 정확도와 시간 | [ONNX와 Triton](docs/model.md), [HTTP 벤치마크](experiments/http_benchmark.json) |
-| UI에 표시된 결과의 출처 | [브라우저 실추론 검증](docs/browser.md), [합성 예제 원본](docs/showcase.md), [제품·검수 도구 조사](docs/design.md) |
-| 참고한 기존 구현·법적 이용 범위 | [기존 저장소 6개와 공고](docs/prior-work.md), [자산별 출처·이용 조건](docs/rights.md) |
+| 입력·OCR | Python은 이미지·다쪽 PDF를 받고 브라우저는 이미지를 받는다. Tesseract로 글자와 상자를 얻는다. 휴대전화 사진 경로에서는 용지·방향을 먼저 추정하고 여러 판독 결과에서 날짜와 금액 후보를 수집한다. [사진 전처리·단계 제거 실험](docs/receipt.md) · [CLI 및 HTTP 오류 처리](docs/runtime.md) |
+| 레이아웃 | PyTorch CNN이 행 이미지와 위치를 받아 제목·항목·필드·합계를 분류한다. 같은 검증 기준으로 작은 ViT와 비교했다. 정답 상자 331개에서 개선 CNN은 331개, ViT는 323개의 역할을 맞혔다. 검출까지 포함한 별도 지표는 위 표의 F1이다. [구조·학습·평가](docs/model.md) |
+| 필드와 근거 | Python 양식은 규칙이 비운 필드에 학습된 후보 순위 모델을 적용하고 명시적 충돌은 보류한다. 브라우저는 Tesseract.js·ONNX Runtime Web FP32 행 분류·모드별 JavaScript 선택 규칙을 실행한다. 사진의 결제액 선정은 거래 의미와 판독 간 일치 여부를 사용한다. [Python KIE](docs/learned-kie.md) · [브라우저 구현 범위](docs/browser.md) |
+| 경량화·서빙 | 행 8개 배치의 ONNX FP32 → INT8에서 54,995 → 28,127바이트, CPU p50은 0.161 → 0.204ms였다. Triton V2 HTTP는 CPU에서 검증 문서 24장 × 3회를 요청해 직접 ORT와 로짓을 대조했다. GPU TensorRT·vLLM 실행 측정은 없다. [측정 조건과 원본](docs/model.md) |
 
-## 실행
+[국내외 오픈소스의 구현·평가·데모 비교](docs/open-source-review.md) · [CLOVA OCR 등 실제 검수 제품 화면과 설계 결정](docs/design.md) · [참고한 사용자 저장소와 재사용 범위](docs/prior-work.md) · [데이터·모델 이용 조건](docs/rights.md)
 
-Python 3.12, Tesseract 5 실행 파일이 필요하다. CPython 3.12.14, Tesseract 5.5.0, Linux x86-64 CPU에서 검증했다. 한국어·영어 OCR 언어 파일과 학습된 ONNX 모델을 포함한다. 합성 데이터를 다시 렌더링할 때는 Noto Sans CJK KR Regular가 필요하다.
+## 릴리스와 실행
+
+v2.3.0의 Git 커밋과 배포된 각 파일의 SHA-256은 릴리스 명세에 있다. Git 번들은 태그와 이력을 포함하며, ZIP은 같은 커밋의 파일을 제공한다. [릴리스 명세](https://munseo-lens-lab.ykh13571.chatgpt.site/release.json) · [Git 번들](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.bundle) · [소스 ZIP](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.zip)
+
+Linux x86-64 CPU, Python 3.12, Tesseract 5 실행 파일을 사용한다. 한국어·영어 인식 가중치, 학습된 CNN·KIE, 예제와 정답은 소스에 포함돼 있다.
 
 ```bash
+curl -fLO https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.bundle
+git clone munseo-lens.bundle munseo-lens
+cd munseo-lens
+git checkout --detach v2.3.0
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
 python -m pip install -r requirements-dev.txt
-python -m doclab.forms demo/showcase/studio-statement.png --output form.json
 python -m doclab.pipeline demo/live/receipt-photo-example.jpg --variant receipt --output photo.json
+python -m doclab.forms demo/showcase/studio-statement.png --output form.json
 python -m pytest -q
 ```
 
-두 CLI 모두 PDF를 주면 페이지별로 읽는다. `doclab.forms`는 빈 필드를 신경망으로 보완하고, `--variant receipt`는 종이 영역 및 방향 추정, 한·영 OCR, 거래 의미와 여러 판독의 일치 여부를 사용한다. JSON에는 원본 좌표·행 역할·값·근거 인덱스·경고가 들어 있다. 로컬 HTTP는 `python -m doclab.service`로 시작하고 `POST /predict?variant=receipt`에 PNG/JPEG/WebP 바이트를 보낸다. [입출력 형식](docs/runtime.md) · [사진 판독 방식](docs/receipt.md)
+사진 예제는 가상문방·2025-03-19·15,000원을 반환한다. 청구서 예제는 온결제작소·349,800원을 반환하고 날짜를 비운다. JSON의 페이지별 `fields`, `evidence`, `regions`로 값에서 실제 행까지 추적할 수 있다. `python -m doclab.service`로 로컬 이미지 HTTP 서비스를 실행할 수 있다. [요청 형식과 다쪽 PDF 예시](docs/runtime.md)
 
-## 재현
+### 동결한 모델 재평가
 
 ```bash
-python train.py
-python -m experiments.model_vit
-python evaluate.py
-python train_learned_kie.py --ocr-cache /tmp/munseo-kie-ocr.json
-python experiments/forms/select.py
-python experiments/forms/evaluate.py
-python experiments/paired/run.py
-python benchmark_service.py
+python -m experiments.unseen_forms.evaluate verify
+python -m experiments.unseen_forms.score
 python experiments/transfer/check.py
 ```
 
-학습·평가 명령은 해당 모델과 결과 파일을 갱신한다. 외부 재현 스크립트는 공개 릴리스에서 고정한 모델과 자료의 해시를 검증하므로, 도구 버전이 다른 환경에서는 배포 모델을 보존한 별도 체크아웃에서 실행한다. 최초 학습 재현에는 `data/manifest.json` 및 252장 PNG가 이미 준비되어 있다. Triton의 별도 실행 환경과 가중치 보정 설정은 모델 문서에 있다.
+첫 명령은 72개 PNG에서 OCR을 새로 실행해 저장된 예측과 비교한다. 마지막 명령은 고정 리비전의 실제 사진을 다시 내려받아 무결성을 확인하고 결과를 재계산한다. 외부 사진을 받으려면 네트워크가 필요하다. 과거 기준선은 함께 제공한 패치로 복원하고 결과 해시를 점검한다.
 
-## 로컬 웹 데모
+### 학습 재현
+
+학습 명령은 체크포인트와 결과를 기록하므로, 동결한 평가와 별개 작업 디렉터리에서 실행한다. 각 모델의 검증 기준과 학습 조건은 [레이아웃](docs/model.md), [KIE](docs/learned-kie.md), [입력 조건 실험](docs/forms.md)에 있다.
+
+```bash
+git worktree add --detach ../munseo-training v2.3.0
+cd ../munseo-training
+python train.py
+python -m experiments.model_vit
+python train_learned_kie.py --ocr-cache /tmp/munseo-training-ocr.json
+python evaluate.py
+```
+
+### 검수실·보고서·소스가 함께 있는 로컬 사이트
+
+아래 명령은 릴리스 체크아웃의 루트에서 실행한다. 브라우저 엔진을 고정 버전으로 내려받고 해시를 검사한다.
 
 ```bash
 python scripts/prepare_browser.py
-python -m http.server 8080 --directory demo
+python scripts/build_release.py /tmp/munseo-v230 --tag v2.3.0
+python -m http.server 8080 --directory /tmp/munseo-v230
 ```
 
-`http://localhost:8080/`에서 저장된 영수증을 검수하고 예제를 다시 분석하거나 직접 이미지를 선택한다. 이전의 모델별 비교 화면은 `/compare.html`에서 열린다. 브라우저용 엔진은 버전과 해시를 고정해 같은 출처에서 제공한다. 방문자가 고른 이미지와 OCR 텍스트는 기기 안에서만 처리한다. 두 브라우저 모드는 네이티브 Python과 별도 구현이며 각각의 측정값을 사용한다.
+`http://localhost:8080/live/`에서 직접 분석한다. 별도 터미널에서 아래 명령을 실행하면 로컬 빌드의 명세와 서버가 보낸 모든 파일의 크기·해시를 대조할 수 있다. [검증 코드](scripts/verify_delivery.py)
 
-공개 릴리스 전체를 재생성하려면 깨끗한 태그 체크아웃에서 브라우저 의존성을 준비하고 `python scripts/build_release.py /tmp/munseo-release --tag v2.2.0`을 실행한다. 이 명령은 실험 근거 페이지, 화면 비교, 데모, 전체 소스 ZIP과 Git 번들을 만든다. 전체 릴리스는 `python -m http.server 8080 --directory /tmp/munseo-release`로 열 수 있다. 커밋 이력이 필요한 경우 공개 사이트에서 내려받은 `munseo-lens.bundle`을 `git clone munseo-lens.bundle munseo-lens`로 연다.
+```bash
+python scripts/verify_delivery.py http://localhost:8080 /tmp/munseo-v230/release.json
+```
 
-**기여 범위.** 사용자는 지원 직무와 문제 정의, 선행 저장소, 평가·디자인 요구 및 재작업을 요청했다. 이 릴리스의 구현·데이터 주석·학습·검증·배포는 Codex가 수행했다.
+**기여 구분.** 사용자는 지원 직무와 핵심 문제, 참고 저장소, 화면·평가 요구사항을 정하고 결과에 피드백을 제공했다. Codex가 이번 릴리스의 코드, 합성 자료, 전사·실험·테스트, 공개 데모와 문서를 제작했다.

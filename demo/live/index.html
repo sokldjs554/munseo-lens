@@ -8,6 +8,7 @@
     <title>문서 검수 · 문서렌즈</title>
     <link rel="stylesheet" href="./live.css" />
     <script type="module" src="./app.js"></script>
+    <script type="module" src="./release-links.js"></script>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23263fba'/%3E%3Cpath d='M8 16V9h7m10 0h7v7m0 8v7h-7m-10 0H8v-7' fill='none' stroke='white' stroke-width='2.5'/%3E%3Ccircle cx='20' cy='20' r='6' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E"
@@ -138,13 +139,36 @@
           <div id="warnings" hidden></div>
         </section>
       </section>
+      <section class="review-paths" aria-label="사례와 독립 평가">
+        <div>
+          <h2>어떤 값을 맞히고 보류했나?</h2>
+          <div class="path-links">
+            <a href="?case=normal-form">세 필드 정답</a>
+            <a href="?case=missing-date">거래일 누락</a>
+            <a href="?case=conflicting-amounts">결제액 후보 충돌</a>
+          </div>
+        </div>
+        <div>
+          <h2>새 문서에서도 맞혔나?</h2>
+          <div class="path-links">
+            <a href="../docs/unseen-forms.html" data-packaged hidden>미학습 양식 독립 평가</a>
+            <a href="../experiments/unseen_forms/predictions.json" data-packaged hidden
+              >문서별 원시 예측</a
+            >
+            <a href="../compare.html?doc=receipt-02&amp;model=v2&amp;field=date"
+              >실물 영수증 오독</a
+            >
+            <a href="../transfer/metrics.json">실물 영수증 원자료</a>
+          </div>
+        </div>
+      </section>
       <section class="notes" aria-label="추론과 실험 자료">
         <details id="detail" hidden>
           <summary>인식한 줄과 역할 <span id="count"></span></summary>
           <ol id="lines"></ol>
         </details>
         <details id="algorithm-detail">
-          <summary>모델과 실험 결과</summary>
+          <summary>모델 구조와 추론 속도</summary>
           <div class="methodbody">
             <p>
               Tesseract.js가 원본에서 글자를 줄 단위로 읽습니다. FP32 ONNX 모델은 각 줄의 픽셀과
@@ -158,11 +182,12 @@
               OCR과 이미지 전처리를 제외한 측정값입니다.
             </p>
             <div class="method-links">
-              <a href="../docs/learned-kie.html">Python 학습형 KIE</a
-              ><a href="../docs/live-inspection.html">검수 화면 설계 근거</a
-              ><a href="../docs/model.html">FP32·INT8 측정 조건</a
-              ><a href="../docs/transfer.html">실물 영수증 검증</a
-              ><a href="../report.html">실험 보고서</a><a href="about.html">실행 모델 안내</a>
+              <a href="../docs/learned-kie.html" data-packaged hidden>Python 학습형 KIE</a
+              ><a href="../docs/live-inspection.html" data-packaged hidden>검수 화면 설계 근거</a
+              ><a href="../docs/model.html" data-packaged hidden>FP32·INT8 측정 조건</a
+              ><a href="../docs/transfer.html" data-packaged hidden>실물 영수증 검증</a
+              ><a href="../report.html" data-packaged hidden>실험 보고서</a
+              ><a href="about.html">실행 모델 안내</a>
             </div>
           </div>
         </details>
@@ -173,9 +198,12 @@
       </section>
     </main>
     <footer>
-      <span>문서렌즈 <em lang="en">Munseo Lens</em></span
-      ><a href="../compare.html">양식 모델 비교</a><a href="../study/">설계 비교</a
-      ><a href="../report.html">실험 보고서</a>
+      <span>문서렌즈 <em lang="en">Munseo Lens</em></span>
+      <a href="../compare.html">양식 모델 비교</a>
+      <a href="../study/">설계 비교</a>
+      <a href="../report.html" data-packaged hidden>실험 보고서</a>
+      <a href="assets.json" id="release-link">모델 파일 해시</a>
+      <a href="../munseo-lens.zip" data-packaged hidden download>소스 ZIP</a>
     </footer>
   </body>
 </html>

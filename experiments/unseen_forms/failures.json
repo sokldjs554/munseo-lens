@@ -1,0 +1,965 @@
+[
+  {
+    "id": "new-dispatch-01-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-01",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-02-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-05",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-03-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-09",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-04-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-13",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-05-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-17",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-05-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "별채조명운송",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-06-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-21",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-07-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "22880",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-07-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-25",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-07-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "22880",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-07-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-25",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-08-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-01-29",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-dispatch-08-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "오월공예운송",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-service-01-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "정원지도수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-01-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "정원지도수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-01-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "정원지도수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-02-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "유리나무수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-02-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "유리나무수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-02-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "44860",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-service-02-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "유리나무수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-03-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "기린창고수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-03-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "기린창고수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-03-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "기린창고수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-04-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "은하도장수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-04-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "은하도장수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-04-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "은하도장수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-05-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "별채조명수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-05-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "별채조명수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-05-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "별채조명수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-06-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "돌담필름수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-06-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "돌담필름수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-06-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "돌담필름수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-07-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "단풍기록수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-07-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "단풍기록수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-07-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "단풍기록수리",
+    "returned": "구금액",
+    "field_source": "neural",
+    "chosen_text": "첨구금액"
+  },
+  {
+    "id": "new-service-08-clean",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "오월공예수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-08-rotation",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "오월공예수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-service-08-low_res",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "오월공예수리",
+    "returned": "청구금액",
+    "field_source": "neural",
+    "chosen_text": "청구금액"
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "정원지도물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "46315",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "정원지도물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "46315",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "정원지도물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-01-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "46315",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "유리나무물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-20",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "31670",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "유리나무물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-20",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "31670",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "유리나무물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-20",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-02-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "31670",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "기린창고물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-24",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "28055",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "기린창고물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-24",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "28055",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "기린창고물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-24",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-03-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "28055",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "은하도장물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-28",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "32425",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "은하도장물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-28",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "32425",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "은하도장물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-02-28",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-04-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "32425",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "별채조명물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-04",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "23235",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "별채조명물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "별채조명물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-04",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-05-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "23235",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "돌담필름물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-08",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "34815",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "돌담필름물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-08",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-rotation",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "34815",
+    "returned": "36915",
+    "field_source": "rule",
+    "chosen_text": "소계 36,915원"
+  },
+  {
+    "id": "new-settlement-06-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "돌담필름물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-08",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-06-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "34815",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "단풍기록물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-12",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "52285",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "단풍기록물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-12",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "52285",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "단풍기록물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-12",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-07-low_res",
+    "field": "amount",
+    "state": "null",
+    "expected": "52285",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-clean",
+    "field": "issuer",
+    "state": "null",
+    "expected": "오월공예물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-clean",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-clean",
+    "field": "amount",
+    "state": "null",
+    "expected": "40215",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-rotation",
+    "field": "issuer",
+    "state": "null",
+    "expected": "오월공예물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-rotation",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-rotation",
+    "field": "amount",
+    "state": "null",
+    "expected": "40215",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-low_res",
+    "field": "issuer",
+    "state": "null",
+    "expected": "오월공예물류",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  },
+  {
+    "id": "new-settlement-08-low_res",
+    "field": "date",
+    "state": "null",
+    "expected": "2027-03-16",
+    "returned": null,
+    "field_source": "none",
+    "chosen_text": null
+  }
+]

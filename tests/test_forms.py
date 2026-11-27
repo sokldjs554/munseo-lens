@@ -44,3 +44,34 @@ def test_ranker_keeps_conflicting_amounts_empty():
     recovered=forms.backfill_fields(result,Stub())
     assert recovered["fields"]["amount"] is None
     assert recovered["warnings"] == ["ambiguous_amount"]
+
+
+@pytest.mark.parametrize("entrypoint", [
+    ("doclab.forms",),
+    ("doclab.pipeline", "--variant", "onnx"),
+])
+def test_scanned_pdf_pages_keep_independent_values_and_evidence(tmp_path, entrypoint):
+    import subprocess
+    import sys
+
+    def source(name):
+        with Image.open(ROOT / "demo/live/cases" / (name + ".png")) as image:
+            return image.convert("RGB")
+
+    first = source("normal-form")
+    pages = [Image.new("RGB", first.size, "white"), source("missing-date"), source("conflicting-amounts")]
+    document, report = tmp_path / "scans.pdf", tmp_path / "result.json"
+    first.save(document, save_all=True, append_images=pages, resolution=150)
+    module, *options = entrypoint
+    subprocess.run([sys.executable, "-m", module, str(document), *options, "--output", str(report)],
+                   cwd=ROOT, check=True, capture_output=True, timeout=45)
+    results = json.loads(report.read_text(encoding="utf-8"))["pages"]
+    assert [r["page"] for r in results] == [1, 2, 3, 4]
+    filled, blank, no_date, conflict = results
+    assert filled["fields"] == {"issuer":"모래서점", "date":"2024-04-30", "amount":"53600"}
+    assert blank["fields"] == blank["evidence"] == dict.fromkeys(filled["fields"])
+    assert blank["regions"] == [] and "no_text_detected" in blank["warnings"]
+    assert no_date["fields"]["date"] is no_date["evidence"]["date"] is None
+    assert no_date["fields"]["amount"] == "15000" and "missing_date" in no_date["warnings"]
+    assert conflict["fields"]["amount"] is conflict["evidence"]["amount"] is None
+    assert conflict["fields"]["date"] == "2025-03-19" and "ambiguous_amount" in conflict["warnings"]

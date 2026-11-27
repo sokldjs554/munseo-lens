@@ -1,0 +1,57 @@
+{
+  "design": "preregistered before generating any new image or executing any model",
+  "snapshot_commit": "f3202b91b484dc7012c38d8d8cc00b7cfdea8014",
+  "frozen_sha256": {
+    "doclab/forms.py": "a92f2ddb071ae85a5305555cdcc90b484176cb0af159e9ea1bf4f0c4959ea3ac",
+    "doclab/pipeline.py": "7b2193a230997cc8cf69cbbb3d67ade9dba2e552005ac610d3b5a5d0a71988ca",
+    "doclab/metrics.py": "de8259d27d8fac1eaa1d6a6264d0dcb33d9c25c40fef7d336d15a1e41f33bf04",
+    "doclab/model.py": "75b43eb78d10eae7eaeed52ec5ad6b5bac4df92935dff04c3946ecaeb38e6d9b",
+    "doclab/torch_layout.py": "548d5393f87707f26a26278cfd2c560d3a1242c80b9a3f2f953bf436d8c4d676",
+    "doclab/learned_kie.py": "98a3caa1e0ca5c5041fe3d98dad8b0bf5384bdfc6f78a747b7f718cb91b0b0a0",
+    "models/baseline.pt": "092bd2cd22263cf7ac5b278da1f09af82676f179c5acf2219e0a0a2e76300904",
+    "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028",
+    "models/kie_ranker.onnx": "cea574b6896870f34b3089e52a655bdb1549501f0bd6e1f1d06745b15b7ffa4f",
+    "models/kie_config.json": "0bd8c014e1090fe93c9e1deb87726fce046145fba83b88f9395ad3d0dc763a10",
+    "assets/tessdata/kor.traineddata": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2",
+    "data/manifest.json": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1"
+  },
+  "unit": "24 fictional transactions. Eight unique transactions in each of three new layouts, each rendered under identical clean, rotated and downsampled conditions. 72 observations, 216 field slots.",
+  "lineage": {
+    "generator": "A newly written Pillow renderer. No import, coordinates, issuer stems, images, labels, item list, template IDs or records copied from doclab.data. Same domain, field definitions and font family; some field-label words intentionally overlap. Synthetic participants and dates 2027 onward. Compare fingerprints/IDs/values with all 252 prior documents.",
+    "registry": [
+      "dispatch: monochrome logistics dispatch voucher; header with number, vertically stacked sender/date, lower boxed settlement and item list.",
+      "service: portrait job-completion statement; labels and values on separate rows; amount-value detached from total label; service items and nonmonetary footer.",
+      "settlement: landscape two-column billing panel; supplier and date at same vertical level in separate cells; charges, discount and final total in footer."
+    ]
+  },
+  "seed": 73121,
+  "qualities": {
+    "clean": "rendered source",
+    "rotation": "same logical page and content, fixed 4-degree rotation around page center; gold corners transformed and reboxed",
+    "low_res": "same page downsampled to 38% with BOX and upsampled with bilinear; original coordinate canvas"
+  },
+  "fields": {
+    "issuer": "printed seller/provider name, Hangul no spaces",
+    "date": "issued transaction date ISO YYYY-MM-DD",
+    "amount": "final payable integer KRW after stated discount; all three fields present in all documents"
+  },
+  "role_policy": "Exactly four legacy roles. Document name=title, seller/date labels and values, identifiers and metadata=field, item/dis­count/subtotal detail lines=item, payable total labels and values=total. Drawn rules unlabelled. Text spans separated into their own boxes for independent keys in the same row. Printed issue labels/values on separate rows count as separate regions.",
+  "systems": {
+    "baseline": "PyTorch clean-trained v1 CNN + strict v1 field rules; original scale Korean Tesseract --psm 6",
+    "rules": "v1 improved ONNX CNN + improved rules; same OCR",
+    "current": "default FormsReader(scale=1,learned=True): same improved CNN and rules, with learned missing-field recovery. No receipt-photo mode."
+  },
+  "evaluation": "Two independently started full end-to-end executions from PNG, each producing fresh OCR, with no caching across runs. On any one run share unlabelled OCR rows among three readers (their identical fixed OCR). Check predictions bytewise via canonical JSON SHA across runs. Holdout is evaluation-only; retain difficult cases without tuning.",
+  "metrics": {
+    "cer": "existing doclab.metrics whitespace-stripped NFC page transcript, sorted by vertical box centers then horizontal coordinate; orientation and multicolumn may change reading order. Corpus edit distance / gold characters.",
+    "layout": "existing doclab.metrics role-aware micro F1, one-to-one Hungarian, IoU>=.5",
+    "kie": "3-field exact match with null incorrect, whole-document exact; report per template/quality/field and wrong vs null",
+    "uncertainty": "paired document-cluster bootstrap (10,000 seed 73121), resampling eight base transactions within each of three layouts (all three quality views travel together). Report current-minus-rules and current-minus-baseline KIE 95% percentile intervals. These intervals condition on the three layouts."
+  },
+  "lock_order": [
+    "Write this protocol and input-model checksums",
+    "Generate and lock manifest, renderer, images and overlap report",
+    "Run fresh inference twice",
+    "Compute paired contrasts/inspect failures without changes"
+  ]
+}
