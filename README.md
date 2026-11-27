@@ -31,7 +31,7 @@
 
 ## 릴리스와 실행
 
-v2.3.0의 Git 커밋과 배포된 각 파일의 SHA-256은 릴리스 명세에 있다. Git 번들은 태그와 이력을 포함하며, ZIP은 같은 커밋의 파일을 제공한다. [릴리스 명세](https://munseo-lens-lab.ykh13571.chatgpt.site/release.json) · [Git 번들](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.bundle) · [소스 ZIP](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.zip)
+v2.3.1의 Git 커밋과 배포된 각 파일의 SHA-256은 릴리스 명세에 있다. Git 번들은 태그와 이력을 포함하며, ZIP은 같은 커밋의 파일을 제공한다. [릴리스 명세](https://munseo-lens-lab.ykh13571.chatgpt.site/release.json) · [Git 번들](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.bundle) · [소스 ZIP](https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.zip)
 
 Linux x86-64 CPU, Python 3.12, Tesseract 5 실행 파일을 사용한다. 한국어·영어 인식 가중치, 학습된 CNN·KIE, 예제와 정답은 소스에 포함돼 있다.
 
@@ -39,7 +39,7 @@ Linux x86-64 CPU, Python 3.12, Tesseract 5 실행 파일을 사용한다. 한국
 curl -fLO https://munseo-lens-lab.ykh13571.chatgpt.site/munseo-lens.bundle
 git clone munseo-lens.bundle munseo-lens
 cd munseo-lens
-git checkout --detach v2.3.0
+git checkout --detach v2.3.1
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
@@ -66,7 +66,7 @@ python experiments/transfer/check.py
 학습 명령은 체크포인트와 결과를 기록하므로, 동결한 평가와 별개 작업 디렉터리에서 실행한다. 각 모델의 검증 기준과 학습 조건은 [레이아웃](docs/model.md), [KIE](docs/learned-kie.md), [입력 조건 실험](docs/forms.md)에 있다.
 
 ```bash
-git worktree add --detach ../munseo-training v2.3.0
+git worktree add --detach ../munseo-training v2.3.1
 cd ../munseo-training
 python train.py
 python -m experiments.model_vit
@@ -80,14 +80,14 @@ python evaluate.py
 
 ```bash
 python scripts/prepare_browser.py
-python scripts/build_release.py /tmp/munseo-v230 --tag v2.3.0
-python -m http.server 8080 --directory /tmp/munseo-v230
+python scripts/build_release.py /tmp/munseo-v231 --tag v2.3.1
+python -m http.server 8080 --directory /tmp/munseo-v231
 ```
 
 `http://localhost:8080/live/`에서 직접 분석한다. 별도 터미널에서 아래 명령을 실행하면 로컬 빌드의 명세와 서버가 보낸 모든 파일의 크기·해시를 대조할 수 있다. [검증 코드](scripts/verify_delivery.py)
 
 ```bash
-python scripts/verify_delivery.py http://localhost:8080 /tmp/munseo-v230/release.json
+python scripts/verify_delivery.py http://localhost:8080 /tmp/munseo-v231/release.json
 ```
 
 **기여 구분.** 사용자는 지원 직무와 핵심 문제, 참고 저장소, 화면·평가 요구사항을 정하고 결과에 피드백을 제공했다. Codex가 이번 릴리스의 코드, 합성 자료, 전사·실험·테스트, 공개 데모와 문서를 제작했다.

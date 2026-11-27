@@ -44,10 +44,9 @@ CORD v2로 미세조정된 Donut의 Transformers 형식 체크포인트를 내�
 
 문서렌즈의 두 행은 같은 사진과 같은 거래 그룹을 사용한 기존 기록이다. 문서렌즈의 영수증 모드는 별도 한국어 개발 사진 5장을 보고 설계됐고, Donut에는 한국어·공급자별 추가 학습이나 규칙 보강을 적용하지 않았다. 따라서 위 수치는 이 두 배포 설정에서 최종 결제액을 가져오려는 경우의 전이 결과다. [Python 원시 판정](../experiments/transfer/results.json) · [브라우저 원시 판정](../experiments/transfer/browser_results.json)
 
-<details>
-<summary>Donut의 문서별 판정과 재현 설정</summary>
+### Donut의 문서별 판정과 재현 설정
 
-전체 15장의 원본 파일번호 기준으로 정답은 **3**, 오답은 **없음**, 판정용 값 없음은 **14, 15, 16, 17, 18, 19, 2, 20, 4, 5, 6, 7, 8, 9**이었다. 독립 거래 집계에서는 기존 규약대로 4·5·9번을 제외했다.
+3번 사진에서는 최종 결제액 **157,600원**을 맞혔다. 다른 14장의 출력에는 정해 둔 경로와 형식의 결제액이 없었다. 독립 거래 집계에서는 기존 규약대로 4·5·9번을 제외했다.
 
 PyTorch 2.6.0+cpu, Transformers 4.46.3, CPU 4스레드, 배치 1에서 실행했다. 모델 리비전은 `8003d433113256b4ce3a0f5bf604b29ff78a7451`, 가중치 `pytorch_model.bin`의 SHA-256은 `31b78e3d3891072de8e2bf3553b71782242a1f3b589b914ec2b03feff7b14c54`이다. 각 원본 JPEG의 SHA-256을 확인하고 EXIF 방향을 보정한 RGB 이미지 전체를 동일 리비전의 `DonutProcessor`에 넣었다. 시작 토큰은 `<s_cord-v2>`, 디코딩은 빔 1개·샘플링 없음·캐시 사용·최대 길이 768, 모델 토크나이저의 EOS/PAD와 UNK 제외 설정을 썼다. 첫 과제 토큰과 EOS/PAD를 제거한 문자열을 `processor.token2json`에 넘겼다. 15장 중 11장의 출력 시퀀스가 최대 길이 768에 도달했다. 이 한계에 도달한 사진도 모두 분모에 포함했다. 원본 이미지·OCR 전문·잘못 추출한 임의 숫자는 이 문서에 싣지 않았다. [원본 해시](../experiments/transfer/image_hashes.json) · [체크포인트 설정](https://huggingface.co/naver-clova-ix/donut-base-finetuned-cord-v2/blob/8003d433113256b4ce3a0f5bf604b29ff78a7451/config.json)
 
@@ -59,7 +58,6 @@ python -m pip install -r experiments/donut_transfer/requirements.txt
 python experiments/donut_transfer/run.py --model-dir /tmp/munseo-donut --output /tmp/munseo-donut-results.json
 ```
 
-</details>
 
 
 ## PaddleOCR PP-StructureV3는 어느 단위를 복원하나

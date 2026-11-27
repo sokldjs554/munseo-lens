@@ -37,8 +37,13 @@ def verify(browser, site, manifest):
         link = urlsplit(page.url)
         assert link.netloc == urlsplit(site).netloc
         assert parse_qs(link.query) == {"doc": ["receipt-02"], "model": ["v2"], "field": ["date"]}
+        page.goto(site.rstrip("/") + "/docs/open-source-review.html")
+        raw = page.locator('a[href$="/experiments/donut_transfer/results.json"]')
+        with page.expect_response(lambda r: r.url.endswith("/donut_transfer/results.json")) as response:
+            raw.click()
+        assert response.value.json()["independent"] == {"exact": 1, "wrong": 0, "missing": 11}
         results.append({"width": width, "height": height, "cases_opened": 3, "prediction_pages": len(predictions),
-                        "mistake_figure_decoded": True, "photo_date_error_opened": True})
+                        "mistake_figure_decoded": True, "photo_date_error_opened": True, "donut_results_checked": True})
         page.close()
     return {"browser": browser.version, "site": site, "tag": manifest["tag"], "commit": manifest["commit"],
             "viewports": results}
