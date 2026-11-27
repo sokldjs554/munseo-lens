@@ -155,6 +155,11 @@ function caseAddress(id) {
 }
 function chooseEntry(next) {
   entry = next;
+  for (const link of document.querySelectorAll(".case-links a")) {
+    const active = new URL(link.href).searchParams.get("case") === next?.id;
+    if (active) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
   $("#case-select").value = next?.id || "";
   $("#run-case").disabled = busy || !next;
 }

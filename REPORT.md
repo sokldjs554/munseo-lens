@@ -1,10 +1,12 @@
 # 문서렌즈 실험 및 검수 보고서
 
-**v2.3.1 · 2026년 11월 27일 · 한국어 영수증 사진 및 인쇄 양식**
+**v3.0.0 · 2026년 11월 27일 · 한국어 영수증 사진 및 인쇄 양식**
 
 [할인 영수증을 검수하는 공개 데모](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [신규 양식 평가](docs/unseen-forms.md) · [공개 배포 버전과 파일 식별 정보](https://munseo-lens-lab.ykh13571.chatgpt.site/release.json)
 
 영수증에 적힌 **소계, 할인액, 최종 결제액**은 다른 값이다. v1은 외부 사진에서 날짜와 금액을 모두 비워 뒀다. v2에서는 종이와 글자가 놓인 방향을 찾고, 여러 판독에서 얻은 후보 중 어떤 줄이 실제 결제액을 뜻하는지 구분한다. 독립 거래 12건에서 두 값을 모두 맞힌 경우는 **Python 7건, 브라우저 6건**이었다. [내 문서로 실행](https://munseo-lens-lab.ykh13571.chatgpt.site/live/) · [모델별 비교와 실물 자료](https://munseo-lens-lab.ykh13571.chatgpt.site/compare.html) · [기존 릴리스 보고서](REPORT-v1.md)
+
+v3.0.0은 검수 화면을 편집 지면형으로 개편한 릴리스다. 아래 모델 실험은 v2.3.1에서 기록한 결과다. [새 지면·공식 화면 조사·검증](docs/editorial-design.md)
 
 ## 새 양식에서 드러난 오류
 

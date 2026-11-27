@@ -1,0 +1,20 @@
+문서렌즈 웹 글꼴
+
+Munseo Editorial SemiBold (굵기 600)
+Noto Serif KR SemiBold 2.003의 한국어 서브셋이다. 저작권은 © 2017–2024 Adobe이며 Noto는 Google Inc.의 상표다. 한국어 케이스 제목, 정적 검수 문구, 예제의 발행처와 OCR 텍스트 등에 필요한 글자를 선택했다. 원본은 지정된 커밋의 Serif/SubsetOTF/KR/NotoSerifKR-SemiBold.otf다.
+https://github.com/notofonts/noto-cjk/blob/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/SubsetOTF/KR/NotoSerifKR-SemiBold.otf
+원본 SHA-256 a63051d299d7219132a98ff3c2b76a62022344e50e9f3b50fdb9b0ee4560f583
+라이선스 전문은 OFL-editorial.txt에 있다.
+https://github.com/notofonts/noto-cjk/blob/9b0f1436e455d902de067a2501422e5dc71ad16b/Serif/LICENSE
+
+Munseo Numerals Medium (굵기 500)
+IBM Plex Mono Medium 2.005를 라틴 문자, 숫자, 원화 기호와 구두점으로 줄였다. © 2017 IBM Corp. 원본은 지정된 커밋의 packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Medium.ttf다. 0부터 9까지 글자 폭은 모두 600 단위다.
+https://github.com/IBM/plex/blob/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-mono/fonts/complete/ttf/IBMPlexMono-Medium.ttf
+원본 SHA-256 98fbd727aae340b236955879dabed4d991aac9e8e90b3b2a67ce4a59221cc97c
+라이선스 전문은 OFL-numerals.txt에 있다.
+https://github.com/IBM/plex/blob/ba3013d72a8419a22c758cc51c44e04ac7ea565b/LICENSE.txt
+
+두 수정본은 원본과 같은 SIL Open Font License 1.1로 배포한다. IBM은 “Plex”를 예약 글꼴명으로 지정했다. 두 서브셋의 패밀리·전체 이름·고유 식별자·PostScript 이름을 별도로 정했으며, CFF 이름도 함께 변경했다. 파일의 원저작권·라이선스 기록은 보존했다.
+https://openfontlicense.org/ofl-faq/
+
+제작 도구는 FontTools 4.57.0, Brotli 1.1.0이다. FontTools의 Unicode 서브셋과 WOFF2 압축을 사용했다. 검수기 HTML·JS와 네 케이스 JSON에서 한글을 모으고, 추가 검수 샘플의 상호·공통 검수 용어 및 ASCII와 통화·구두점을 포함했다. 사용자 업로드의 임의 문자열은 브라우저가 시스템 글꼴로 보완한다. CSS에서 편집용 제목은 “Munseo Editorial” 뒤에 한국어 시스템 세리프와 serif를, 수치는 “Munseo Numerals” 뒤에 한국어 시스템 산세리프와 monospace를 지정할 수 있다.

@@ -4,8 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
-    <meta name="theme-color" content="#17232c" />
+    <meta name="theme-color" content="#fffdf9" />
     <title>문서 검수 · 문서렌즈</title>
+    <link rel="preload" href="./type/munseo-editorial.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="./live.css" />
     <script type="module" src="./app.js"></script>
     <script type="module" src="./release-links.js"></script>
@@ -41,16 +42,8 @@
     <a class="skip" href="#workspace">문서 검수로 건너뛰기</a>
     <header class="mast">
       <nav aria-label="문서 분석 도구">
-        <a class="brand" href="./"
-          ><span class="mark"
-            ><svg class="icon" aria-hidden="true"><use href="#lens" /></svg></span
-          ><strong>문서렌즈</strong><em lang="en">Munseo Lens</em></a
-        >
-        <div class="case-control">
-          <label for="case-select">검수 예제</label>
-          <select id="case-select" aria-label="검수 예제 선택"></select>
-          <button id="run-case" class="run-case" type="button">예제 직접 분석</button>
-        </div>
+        <a class="brand" href="./"><i class="brand-glyph" aria-hidden="true"></i><strong>문서렌즈</strong></a>
+        <a class="journal-link" href="../report.html" data-packaged hidden>실험 노트 ↗</a>
         <button id="upload-open" type="button" aria-haspopup="dialog" aria-controls="upload-dialog">
           <svg class="icon" aria-hidden="true"><use href="#upload" /></svg><span>내 문서 분석</span>
         </button>
@@ -87,8 +80,15 @@
     </dialog>
     <main>
       <div class="case-head">
-        <h1 id="case-name">문서 검수</h1>
-        <span id="result-origin">저장된 예제</span>
+        <div class="case-intro">
+          <div class="origin-line"><span>문서 검수</span><span id="result-origin">저장된 예제</span></div>
+          <div class="title-picker">
+            <h1 id="case-name">문서 검수</h1>
+            <span class="picker-glyph" aria-hidden="true">⌄</span>
+            <select id="case-select" aria-label="검수 예제 선택"></select>
+          </div>
+        </div>
+        <button id="run-case" class="run-case" type="button"><i aria-hidden="true"></i>예제 직접 분석</button>
       </div>
       <div class="status-line">
         <div id="status" role="status" aria-live="polite"></div>
@@ -96,12 +96,36 @@
         ><progress id="progress" hidden max="100" value="0" aria-label="분석 진행률"></progress>
       </div>
       <section class="workbench" id="workspace" aria-label="원본 및 추출값 검수">
+        <section class="inspector" aria-label="필드와 원본 근거">
+          <section class="fields-panel" aria-labelledby="resultheading">
+            <h2 id="resultheading" class="sr">추출한 값</h2>
+            <div id="values"></div>
+          </section>
+          <section id="evidence-panel" aria-labelledby="evidence-title" hidden>
+            <div class="crophead">
+              <h2 id="evidence-title">
+                <svg class="icon" aria-hidden="true"><use href="#target" /></svg>원문 확대
+              </h2>
+              <span id="evidence-number"></span>
+            </div>
+            <div id="crop-frame">
+              <canvas id="crop" aria-label="선택한 줄의 실제 원본 픽셀"></canvas>
+            </div>
+            <div id="evidence-reason"></div>
+            <details class="transcription">
+              <summary>OCR 전사 확인</summary>
+              <p id="evidence-text"></p><small id="evidence-meta"></small>
+            </details>
+          </section>
+          <div id="amount-explanation" hidden></div>
+          <div id="warnings" hidden></div>
+        </section>
         <section class="source-panel" id="preview" aria-labelledby="source-heading">
           <div class="docbar">
             <div class="doc-title">
               <svg class="icon" aria-hidden="true"><use href="#file-icon" /></svg>
               <h2 id="source-heading">원본 문서</h2>
-              <span id="dimensions"></span><span id="filename" class="sr"></span>
+              <span id="filename" class="sr"></span>
             </div>
             <div class="zoom" role="group" aria-label="원본 배율">
               <button type="button" id="zoom-fit" aria-pressed="true">맞춤</button
@@ -115,50 +139,27 @@
               <div id="boxes"></div>
             </div>
           </div>
-        </section>
-        <section class="inspector" aria-label="필드와 원본 근거">
-          <section class="fields-panel" aria-labelledby="resultheading">
-            <h2 id="resultheading">추출한 값</h2>
-            <div id="values"></div>
-          </section>
-          <section id="evidence-panel" aria-labelledby="evidence-title" hidden>
-            <div class="crophead">
-              <h2 id="evidence-title">
-                <svg class="icon" aria-hidden="true"><use href="#target" /></svg>선택한 원본 근거
-              </h2>
-              <span id="evidence-number"></span>
-            </div>
-            <div id="crop-frame">
-              <canvas id="crop" aria-label="선택한 줄의 실제 원본 픽셀"></canvas>
-            </div>
-            <p id="evidence-text"></p>
-            <div id="evidence-reason"></div>
-            <small id="evidence-meta"></small>
-          </section>
-          <div id="amount-explanation" hidden></div>
-          <div id="warnings" hidden></div>
+          <div class="image-caption"><span id="dimensions"></span></div>
         </section>
       </section>
-      <section class="review-paths" aria-label="사례와 독립 평가">
-        <div>
-          <h2>어떤 값을 맞히고 보류했나?</h2>
-          <div class="path-links">
-            <a href="?case=normal-form">세 필드 정답</a>
-            <a href="?case=missing-date">거래일 누락</a>
-            <a href="?case=conflicting-amounts">결제액 후보 충돌</a>
+      <section class="review-paths" aria-label="검수 예제와 실험">
+        <div class="case-shelf">
+          <h2>다른 문서 검수</h2>
+          <div class="case-links">
+            <a href="?case=discount-photo"><img alt="" src="./cases/discount-photo.jpg" class="sideways"><span>할인 영수증</span></a>
+            <a href="?case=normal-form"><img alt="" src="./cases/normal-form.png"><span>일반 영수증</span></a>
+            <a href="?case=missing-date"><img alt="" src="./cases/missing-date.png"><span>거래일 누락</span></a>
+            <a href="?case=conflicting-amounts"><img alt="" src="./cases/conflicting-amounts.png"><span>결제액 충돌</span></a>
           </div>
         </div>
-        <div>
-          <h2>새 문서에서도 맞혔나?</h2>
+        <div class="research-links">
+          <h2>실험 노트</h2>
           <div class="path-links">
             <a href="../docs/unseen-forms.html" data-packaged hidden>미학습 양식 독립 평가</a>
-            <a href="../experiments/unseen_forms/predictions.json" data-packaged hidden
-              >문서별 원시 예측</a
-            >
-            <a href="../compare.html?doc=receipt-02&amp;model=v2&amp;field=date"
-              >실물 영수증 오독</a
-            >
+            <a href="../experiments/unseen_forms/predictions.json" data-packaged hidden>문서별 원시 예측</a>
+            <a href="../compare.html?doc=receipt-02&amp;model=v2&amp;field=date">실물 영수증 오독</a>
             <a href="../transfer/metrics.json">실물 영수증 원자료</a>
+            <a href="../docs/editorial-design.html" data-packaged hidden>디자인 조사와 화면 비교</a>
           </div>
         </div>
       </section>
@@ -200,7 +201,7 @@
     <footer>
       <span>문서렌즈 <em lang="en">Munseo Lens</em></span>
       <a href="../compare.html">양식 모델 비교</a>
-      <a href="../study/">설계 비교</a>
+      <a href="../study/">이전 화면 연구</a>
       <a href="../report.html" data-packaged hidden>실험 보고서</a>
       <a href="assets.json" id="release-link">모델 파일 해시</a>
       <a href="../munseo-lens.zip" data-packaged hidden download>소스 ZIP</a>

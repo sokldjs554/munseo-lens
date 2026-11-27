@@ -6,7 +6,7 @@ const roleNames = {
   item: "품목",
   total: "합계",
 };
-const fieldNames = { issuer: "발행처", date: "거래일", amount: "최종 결제액" };
+const fieldNames = { amount: "최종 결제액", issuer: "발행처", date: "거래일" };
 const won = (value) => BigInt(value).toLocaleString("ko-KR") + "원";
 
 function node(tag, text, cls) {
@@ -125,7 +125,6 @@ export function createReviewView() {
     selectedField = null;
   const original = $("source-image"),
     regionBoxes = $("boxes");
-  let movement = 0;
   function setZoom(native) {
     const surface = $("surface");
     surface.classList.toggle("pixel", native);
@@ -153,24 +152,21 @@ export function createReviewView() {
       });
     }
     if (!viewport) return;
-    const generation = ++movement;
-    requestAnimationFrame(() => {
-      if (generation !== movement || !mark.isConnected) return;
-      const a = mark.getBoundingClientRect(),
-        crop = $("crop-frame").getBoundingClientRect();
-      const top = Math.min(a.top, crop.top) - 14,
-        bottom = Math.max(a.bottom, crop.bottom) + 14;
-      if (bottom - top <= innerHeight && (bottom > innerHeight || top < 0)) {
-        window.scrollBy({
-          top: bottom > innerHeight ? bottom - innerHeight : top,
-          behavior: "instant",
-        });
-      } else if (crop.top < 0 || crop.bottom > innerHeight)
-        $("crop-frame").scrollIntoView({
-          block: "nearest",
-          behavior: "instant",
-        });
-    });
+    const visibleMark = mark.getBoundingClientRect(),
+      crop = $("crop-frame").getBoundingClientRect();
+    const field = $("values").querySelector("button.selected")?.getBoundingClientRect();
+    const top = Math.min(visibleMark.top, crop.top, field?.top ?? visibleMark.top) - 10,
+      bottom = Math.max(visibleMark.bottom, crop.bottom, field?.bottom ?? visibleMark.bottom) + 10;
+    if (bottom - top <= innerHeight && (bottom > innerHeight || top < 0)) {
+      window.scrollBy({
+        top: bottom > innerHeight ? bottom - innerHeight : top,
+        behavior: "instant",
+      });
+    } else if (crop.top < 0 || crop.bottom > innerHeight)
+      $("crop-frame").scrollIntoView({
+        block: "nearest",
+        behavior: "instant",
+      });
   }
   function cropLine(i) {
     const r = result.regions[i];
@@ -221,7 +217,6 @@ export function createReviewView() {
   }
   function clearSource() {
     selectedLine = null;
-    ++movement;
     $("crop").width = $("crop").height = 1;
     $("crop-frame").hidden = true;
     ["evidence-text", "evidence-meta", "evidence-number"].forEach(
@@ -279,7 +274,7 @@ export function createReviewView() {
     if (selectedField !== "amount") return;
     const parts = discountBreakdown(result);
     if (!parts) return;
-    panel.append(node("h3", "원문의 금액 세 줄"));
+    panel.append(node("h3", "금액 줄 비교"));
     const eq = node("div", null, "calculation");
     for (const part of parts) {
       const item = watchLine(part.i, null, "calculation-part", () =>
@@ -295,7 +290,9 @@ export function createReviewView() {
                 "입니다.",
         ),
       );
-      item.append(node("small", part.label), node("strong", won(part.value)));
+      const accepted = part.i === result.evidence.amount;
+      item.setAttribute("aria-label", part.label + " " + won(part.value) + " 원문 보기");
+      item.append(node("small", part.label), node("strong", accepted ? "채택한 줄 ↗" : won(part.value)));
       eq.append(item);
     }
     panel.append(eq);
@@ -403,13 +400,14 @@ export function createReviewView() {
       row.type = "button";
       row.dataset.field = field;
       if (i != null) row.dataset.line = String(i);
+      const value = node("strong", val == null ? "확인 필요" : val, val == null ? "value empty" : "value");
+      if (field === "amount" && val != null) {
+        value.textContent = BigInt(val).toLocaleString("ko-KR");
+        value.append(node("span", "원", "currency"));
+      }
       row.append(
         node("small", label),
-        node(
-          "strong",
-          val == null ? "확인 필요" : field === "amount" ? won(val) : val,
-          val == null ? "value empty" : "value",
-        ),
+        value,
         node(
           "span",
           i != null
@@ -436,6 +434,7 @@ export function createReviewView() {
       $("lines").append(item);
       const box = watchLine(i, "", "source-box", () => inspectAny(i));
       box.title = r.text;
+      box.dataset.position = String(i + 1).padStart(2, "0");
       box.setAttribute("aria-label", i + 1 + "줄 " + r.text);
       const [l, t, right, b] = uprightBox(
         r.box,

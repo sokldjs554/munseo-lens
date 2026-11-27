@@ -1,0 +1,2551 @@
+{
+  "browser": "156.0.8078.79",
+  "label": "local",
+  "live_url": "loopback HTTP",
+  "cases": {
+    "desktop": {
+      "initial_view": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": {
+          "rect": [
+            808.2,
+            327.2,
+            409.4,
+            553
+          ],
+          "visible_area_px2": 226395,
+          "visible_fraction": 1
+        },
+        "selected_box": {
+          "rect": [
+            873.1,
+            714.8,
+            160,
+            20.7
+          ],
+          "visible_area_px2": 3318,
+          "visible_fraction": 1
+        },
+        "value": {
+          "rect": [
+            64.8,
+            267.6,
+            513.9,
+            145.1
+          ],
+          "visible_area_px2": 74583,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            84.8,
+            577,
+            444.3,
+            70
+          ],
+          "visible_area_px2": 31093,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      },
+      "saved": [
+        "discount-photo",
+        "normal-form",
+        "missing-date",
+        "conflicting-amounts",
+        "discount-photo",
+        "normal-form",
+        "missing-date",
+        "conflicting-amounts"
+      ],
+      "fresh": [
+        {
+          "case": "discount-photo",
+          "repeat": 1,
+          "fields": {
+            "issuer": "가상문방",
+            "date": "2025-03-19",
+            "amount": "15000"
+          },
+          "warnings": [],
+          "ocr_rows": 12
+        },
+        {
+          "case": "normal-form",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2024-04-30",
+            "amount": "53600"
+          },
+          "warnings": [],
+          "ocr_rows": 6
+        },
+        {
+          "case": "missing-date",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": null,
+            "amount": "15000"
+          },
+          "warnings": [
+            "missing_date"
+          ],
+          "ocr_rows": 6
+        },
+        {
+          "case": "conflicting-amounts",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2025-03-19",
+            "amount": null
+          },
+          "warnings": [
+            "ambiguous_amount"
+          ],
+          "ocr_rows": 7
+        },
+        {
+          "case": "discount-photo",
+          "repeat": 2,
+          "fields": {
+            "issuer": "가상문방",
+            "date": "2025-03-19",
+            "amount": "15000"
+          },
+          "warnings": [],
+          "ocr_rows": 12
+        },
+        {
+          "case": "normal-form",
+          "repeat": 2,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2024-04-30",
+            "amount": "53600"
+          },
+          "warnings": [],
+          "ocr_rows": 6
+        },
+        {
+          "case": "missing-date",
+          "repeat": 2,
+          "fields": {
+            "issuer": "모래서점",
+            "date": null,
+            "amount": "15000"
+          },
+          "warnings": [
+            "missing_date"
+          ],
+          "ocr_rows": 6
+        },
+        {
+          "case": "conflicting-amounts",
+          "repeat": 2,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2025-03-19",
+            "amount": null
+          },
+          "warnings": [
+            "ambiguous_amount"
+          ],
+          "ocr_rows": 7
+        }
+      ],
+      "selection_geometry": {
+        "discount-photo": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 378,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  808.2,
+                  -50.8,
+                  409.4,
+                  553
+                ],
+                "visible_area_px2": 205592,
+                "visible_fraction": 0.908
+              },
+              "selected_box": {
+                "rect": [
+                  873.1,
+                  55,
+                  120.2,
+                  16.5
+                ],
+                "visible_area_px2": 1979,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  34.7,
+                  244.7,
+                  99.8
+                ],
+                "visible_area_px2": 24426,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  199,
+                  420,
+                  70
+                ],
+                "visible_area_px2": 29400,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 146016,
+            "index": 10
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 378,
+              "field": "date",
+              "source": {
+                "rect": [
+                  808.2,
+                  -50.8,
+                  409.4,
+                  553
+                ],
+                "visible_area_px2": 205592,
+                "visible_fraction": 0.908
+              },
+              "selected_box": {
+                "rect": [
+                  872,
+                  86.4,
+                  147.3,
+                  17.5
+                ],
+                "visible_area_px2": 2582,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  309.5,
+                  34.7,
+                  269.2,
+                  99.8
+                ],
+                "visible_area_px2": 26870,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  199.9,
+                  473.9,
+                  68.2
+                ],
+                "visible_area_px2": 32308,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 186960,
+            "index": 11
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 258,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  808.2,
+                  69.2,
+                  409.4,
+                  553
+                ],
+                "visible_area_px2": 226395,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  873.1,
+                  456.8,
+                  160,
+                  20.7
+                ],
+                "visible_area_px2": 3318,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  9.6,
+                  513.9,
+                  145.1
+                ],
+                "visible_area_px2": 74583,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  319,
+                  444.3,
+                  70
+                ],
+                "visible_area_px2": 31093,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 243824,
+            "index": 8
+          },
+          "amount_source_rows": [
+            {
+              "ocr": "소계 18,000원",
+              "view": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "page_scroll_y": 258,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    808.2,
+                    69.2,
+                    409.4,
+                    553
+                  ],
+                  "visible_area_px2": 226395,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    872.6,
+                    385.5,
+                    104.2,
+                    17.5
+                  ],
+                  "visible_area_px2": 1827,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    64.8,
+                    9.6,
+                    513.9,
+                    145.1
+                  ],
+                  "visible_area_px2": 74583,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    84.8,
+                    319,
+                    348.3,
+                    70
+                  ],
+                  "visible_area_px2": 24374,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 133824,
+              "index": 6
+            },
+            {
+              "ocr": "할인 3,000원",
+              "view": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "page_scroll_y": 258,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    808.2,
+                    69.2,
+                    409.4,
+                    553
+                  ],
+                  "visible_area_px2": 226395,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    873.1,
+                    420.1,
+                    94.1,
+                    17.5
+                  ],
+                  "visible_area_px2": 1650,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    64.8,
+                    9.6,
+                    513.9,
+                    145.1
+                  ],
+                  "visible_area_px2": 74583,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    84.8,
+                    319,
+                    315.8,
+                    70
+                  ],
+                  "visible_area_px2": 22104,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 121360,
+              "index": 7
+            },
+            {
+              "ocr": "최종결제 15,000원",
+              "view": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "page_scroll_y": 258,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    808.2,
+                    69.2,
+                    409.4,
+                    553
+                  ],
+                  "visible_area_px2": 226395,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    873.1,
+                    456.8,
+                    160,
+                    20.7
+                  ],
+                  "visible_area_px2": 3318,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    64.8,
+                    9.6,
+                    513.9,
+                    145.1
+                  ],
+                  "visible_area_px2": 74583,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    84.8,
+                    319,
+                    444.3,
+                    70
+                  ],
+                  "visible_area_px2": 31093,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 243824,
+              "index": 8
+            }
+          ]
+        },
+        "normal-form": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 378,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  780.5,
+                  -31.8,
+                  465,
+                  515
+                ],
+                "visible_area_px2": 224682,
+                "visible_fraction": 0.938
+              },
+              "selected_box": {
+                "rect": [
+                  1066.5,
+                  40.2,
+                  137,
+                  20
+                ],
+                "visible_area_px2": 2740,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  34.7,
+                  244.7,
+                  99.8
+                ],
+                "visible_area_px2": 24426,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  208,
+                  286,
+                  52
+                ],
+                "visible_area_px2": 14872,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 59488,
+            "index": 1
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 378,
+              "field": "date",
+              "source": {
+                "rect": [
+                  780.5,
+                  -31.8,
+                  465,
+                  515
+                ],
+                "visible_area_px2": 224682,
+                "visible_fraction": 0.938
+              },
+              "selected_box": {
+                "rect": [
+                  1037.5,
+                  172.2,
+                  168,
+                  19
+                ],
+                "visible_area_px2": 3192,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  309.5,
+                  34.7,
+                  269.2,
+                  99.8
+                ],
+                "visible_area_px2": 26870,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  209,
+                  348,
+                  50
+                ],
+                "visible_area_px2": 17400,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 69600,
+            "index": 4
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 258,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  780.5,
+                  88.2,
+                  465,
+                  515
+                ],
+                "visible_area_px2": 239475,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  1055.5,
+                  336.2,
+                  147,
+                  25
+                ],
+                "visible_area_px2": 3673,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  9.6,
+                  513.9,
+                  145.1
+                ],
+                "visible_area_px2": 74583,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  323,
+                  306,
+                  62
+                ],
+                "visible_area_px2": 18972,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 75888,
+            "index": 5
+          }
+        },
+        "missing-date": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 378,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  729.2,
+                  -50.8,
+                  567.4,
+                  553
+                ],
+                "visible_area_px2": 284943,
+                "visible_fraction": 0.908
+              },
+              "selected_box": {
+                "rect": [
+                  775.4,
+                  87.7,
+                  181.8,
+                  26
+                ],
+                "visible_area_px2": 4717,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  34.7,
+                  244.7,
+                  99.8
+                ],
+                "visible_area_px2": 24426,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  201,
+                  390,
+                  66
+                ],
+                "visible_area_px2": 25740,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 102960,
+            "index": 1
+          },
+          "date": {
+            "abstention": true,
+            "message": "거래일의 형식과 문맥에 맞는 값을 찾지 못했습니다.\n\n전체 OCR 줄을 열어 원본에 해당 값이 인쇄되어 있는지 확인하세요."
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 258,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  729.2,
+                  69.2,
+                  567.4,
+                  553
+                ],
+                "visible_area_px2": 313775,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  774.4,
+                  423.1,
+                  164.5,
+                  28.8
+                ],
+                "visible_area_px2": 4743,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  9.6,
+                  513.9,
+                  145.1
+                ],
+                "visible_area_px2": 74583,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  319,
+                  329.7,
+                  70
+                ],
+                "visible_area_px2": 23076,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 108832,
+            "index": 5
+          }
+        },
+        "conflicting-amounts": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 376,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  729.2,
+                  -48.8,
+                  567.4,
+                  553
+                ],
+                "visible_area_px2": 286078,
+                "visible_fraction": 0.912
+              },
+              "selected_box": {
+                "rect": [
+                  775.4,
+                  89.7,
+                  181.8,
+                  26
+                ],
+                "visible_area_px2": 4717,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  64.8,
+                  9.6,
+                  244.7,
+                  99.8
+                ],
+                "visible_area_px2": 24426,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  175.9,
+                  390,
+                  66
+                ],
+                "visible_area_px2": 25740,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 102960,
+            "index": 1
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                1440,
+                900
+              ],
+              "page_scroll_y": 376,
+              "field": "date",
+              "source": {
+                "rect": [
+                  729.2,
+                  -48.8,
+                  567.4,
+                  553
+                ],
+                "visible_area_px2": 286078,
+                "visible_fraction": 0.912
+              },
+              "selected_box": {
+                "rect": [
+                  775.4,
+                  143.5,
+                  223.1,
+                  26
+                ],
+                "visible_area_px2": 5790,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  309.5,
+                  9.6,
+                  269.2,
+                  99.8
+                ],
+                "visible_area_px2": 26870,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  84.8,
+                  176,
+                  473.9,
+                  65.7
+                ],
+                "visible_area_px2": 31138,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 125664,
+            "index": 2
+          },
+          "amount": {
+            "abstention": true,
+            "message": "최종 결제액 후보가 같은 우선순위로 충돌해 값을 보류했습니다.\n\n15,000원 · 4줄\n18,000원 · 5줄"
+          },
+          "amount_source_rows": [
+            {
+              "ocr": "합계 15,000원",
+              "view": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "page_scroll_y": 258,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    729.2,
+                    69.2,
+                    567.4,
+                    553
+                  ],
+                  "visible_area_px2": 313775,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    774.4,
+                    315.4,
+                    164.5,
+                    28.8
+                  ],
+                  "visible_area_px2": 4743,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    64.8,
+                    9.6,
+                    513.9,
+                    118
+                  ],
+                  "visible_area_px2": 60643,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    84.8,
+                    291.9,
+                    329.7,
+                    70
+                  ],
+                  "visible_area_px2": 23076,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 108832,
+              "index": 3
+            },
+            {
+              "ocr": "합계 18,000원",
+              "view": {
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "page_scroll_y": 258,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    729.2,
+                    69.2,
+                    567.4,
+                    553
+                  ],
+                  "visible_area_px2": 313775,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    774.4,
+                    369.2,
+                    164.5,
+                    28.8
+                  ],
+                  "visible_area_px2": 4743,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    64.8,
+                    9.6,
+                    513.9,
+                    118
+                  ],
+                  "visible_area_px2": 60643,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    84.8,
+                    291.9,
+                    329.7,
+                    70
+                  ],
+                  "visible_area_px2": 23076,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 108832,
+              "index": 4
+            }
+          ]
+        }
+      },
+      "cold_progress_trace": [
+        {
+          "ms": 35,
+          "badge": "준비 중",
+          "label": "이미지 형식과 크기를 확인하고 있습니다.",
+          "value": 1
+        },
+        {
+          "ms": 62,
+          "badge": "모델 준비",
+          "label": "한국어 OCR 엔진을 준비하고 있습니다.",
+          "value": 8
+        },
+        {
+          "ms": 337,
+          "badge": "사진 OCR",
+          "label": "방향과 글자 확인",
+          "value": 15
+        },
+        {
+          "ms": 805,
+          "badge": "사진 OCR",
+          "label": "반대 방향 비교",
+          "value": 29
+        },
+        {
+          "ms": 1296,
+          "badge": "사진 OCR",
+          "label": "밝기 보정 후 단락 인식",
+          "value": 42
+        },
+        {
+          "ms": 1640,
+          "badge": "사진 OCR",
+          "label": "흩어진 금액과 날짜 인식",
+          "value": 57
+        },
+        {
+          "ms": 2069,
+          "badge": "사진 OCR",
+          "label": "한·영 혼합 글자 인식",
+          "value": 69
+        },
+        {
+          "ms": 2858,
+          "badge": "줄 분류",
+          "label": "줄 역할과 필드별 근거를 확인하고 있습니다.",
+          "value": 82
+        },
+        {
+          "ms": 3747,
+          "badge": "분석 완료",
+          "label": "인식한 줄 12개 · 추출한 필드 3/3개",
+          "value": null
+        }
+      ],
+      "cold_engine_requested": [
+        "eng.traineddata.gz",
+        "kor.traineddata.gz",
+        "layout.onnx",
+        "ort-wasm-simd.wasm.gz",
+        "ort.wasm.min.js",
+        "tesseract-core-simd-lstm.wasm.js",
+        "tesseract.min.js",
+        "worker.min.js"
+      ]
+    },
+    "mobile": {
+      "initial_view": {
+        "viewport": [
+          390,
+          844
+        ],
+        "page_scroll_y": 0,
+        "field": "amount",
+        "source": {
+          "rect": [
+            202.6,
+            169.1,
+            159.8,
+            215.9
+          ],
+          "visible_area_px2": 34497,
+          "visible_fraction": 1
+        },
+        "selected_box": {
+          "rect": [
+            228,
+            320.4,
+            62.5,
+            8.1
+          ],
+          "visible_area_px2": 506,
+          "visible_fraction": 1
+        },
+        "value": {
+          "rect": [
+            16,
+            132.1,
+            162.1,
+            85.9
+          ],
+          "visible_area_px2": 13924,
+          "visible_fraction": 1
+        },
+        "crop": {
+          "rect": [
+            28,
+            465.4,
+            272.9,
+            43
+          ],
+          "visible_area_px2": 11731,
+          "visible_fraction": 1
+        },
+        "overflow": false
+      },
+      "saved": [
+        "discount-photo",
+        "normal-form",
+        "missing-date",
+        "conflicting-amounts"
+      ],
+      "fresh": [
+        {
+          "case": "discount-photo",
+          "repeat": 1,
+          "fields": {
+            "issuer": "가상문방",
+            "date": "2025-03-19",
+            "amount": "15000"
+          },
+          "warnings": [],
+          "ocr_rows": 12
+        },
+        {
+          "case": "normal-form",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2024-04-30",
+            "amount": "53600"
+          },
+          "warnings": [],
+          "ocr_rows": 6
+        },
+        {
+          "case": "missing-date",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": null,
+            "amount": "15000"
+          },
+          "warnings": [
+            "missing_date"
+          ],
+          "ocr_rows": 6
+        },
+        {
+          "case": "conflicting-amounts",
+          "repeat": 1,
+          "fields": {
+            "issuer": "모래서점",
+            "date": "2025-03-19",
+            "amount": null
+          },
+          "warnings": [
+            "ambiguous_amount"
+          ],
+          "ocr_rows": 7
+        }
+      ],
+      "selection_geometry": {
+        "discount-photo": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 179,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  202.6,
+                  -9.9,
+                  159.8,
+                  215.9
+                ],
+                "visible_area_px2": 32909,
+                "visible_fraction": 0.954
+              },
+              "selected_box": {
+                "rect": [
+                  228,
+                  31.4,
+                  46.9,
+                  6.4
+                ],
+                "visible_area_px2": 301,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  38.9,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  286.4,
+                  258,
+                  43
+                ],
+                "visible_area_px2": 11094,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 146016,
+            "index": 10
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 179,
+              "field": "date",
+              "source": {
+                "rect": [
+                  202.6,
+                  -9.9,
+                  159.8,
+                  215.9
+                ],
+                "visible_area_px2": 32909,
+                "visible_fraction": 0.954
+              },
+              "selected_box": {
+                "rect": [
+                  227.5,
+                  43.6,
+                  57.5,
+                  6.8
+                ],
+                "visible_area_px2": 393,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  106,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  286.4,
+                  298.9,
+                  43
+                ],
+                "visible_area_px2": 12848,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 186960,
+            "index": 11
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 122,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  202.6,
+                  47.1,
+                  159.8,
+                  215.9
+                ],
+                "visible_area_px2": 34497,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  228,
+                  198.4,
+                  62.5,
+                  8.1
+                ],
+                "visible_area_px2": 506,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  10.1,
+                  162.1,
+                  85.9
+                ],
+                "visible_area_px2": 13924,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  343.4,
+                  272.9,
+                  43
+                ],
+                "visible_area_px2": 11731,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 243824,
+            "index": 8
+          },
+          "amount_source_rows": [
+            {
+              "ocr": "소계 18,000원",
+              "view": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "page_scroll_y": 122,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    202.6,
+                    47.1,
+                    159.8,
+                    215.9
+                  ],
+                  "visible_area_px2": 34497,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    227.8,
+                    170.5,
+                    40.7,
+                    6.8
+                  ],
+                  "visible_area_px2": 278,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    16,
+                    10.1,
+                    162.1,
+                    85.9
+                  ],
+                  "visible_area_px2": 13924,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    28,
+                    343.4,
+                    213.9,
+                    43
+                  ],
+                  "visible_area_px2": 9196,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 133824,
+              "index": 6
+            },
+            {
+              "ocr": "할인 3,000원",
+              "view": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "page_scroll_y": 122,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    202.6,
+                    47.1,
+                    159.8,
+                    215.9
+                  ],
+                  "visible_area_px2": 34497,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    228,
+                    184,
+                    36.7,
+                    6.8
+                  ],
+                  "visible_area_px2": 251,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    16,
+                    10.1,
+                    162.1,
+                    85.9
+                  ],
+                  "visible_area_px2": 13924,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    28,
+                    343.4,
+                    194,
+                    43
+                  ],
+                  "visible_area_px2": 8340,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 121360,
+              "index": 7
+            },
+            {
+              "ocr": "최종결제 15,000원",
+              "view": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "page_scroll_y": 122,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    202.6,
+                    47.1,
+                    159.8,
+                    215.9
+                  ],
+                  "visible_area_px2": 34497,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    228,
+                    198.4,
+                    62.5,
+                    8.1
+                  ],
+                  "visible_area_px2": 506,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    16,
+                    10.1,
+                    162.1,
+                    85.9
+                  ],
+                  "visible_area_px2": 13924,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    28,
+                    343.4,
+                    272.9,
+                    43
+                  ],
+                  "visible_area_px2": 11731,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 243824,
+              "index": 8
+            }
+          ]
+        },
+        "normal-form": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 152,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  197.1,
+                  17.1,
+                  170.8,
+                  189.2
+                ],
+                "visible_area_px2": 32324,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  302.2,
+                  43.5,
+                  50.3,
+                  7.3
+                ],
+                "visible_area_px2": 370,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  65.9,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  286.8,
+                  236.5,
+                  43
+                ],
+                "visible_area_px2": 10170,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 59488,
+            "index": 1
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 152,
+              "field": "date",
+              "source": {
+                "rect": [
+                  197.1,
+                  17.1,
+                  170.8,
+                  189.2
+                ],
+                "visible_area_px2": 32324,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  291.6,
+                  92,
+                  61.7,
+                  7
+                ],
+                "visible_area_px2": 430,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  133,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  286.8,
+                  299.3,
+                  43
+                ],
+                "visible_area_px2": 12864,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 69600,
+            "index": 4
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 122,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  197.1,
+                  47.1,
+                  170.8,
+                  189.2
+                ],
+                "visible_area_px2": 32324,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  298.2,
+                  138.2,
+                  54,
+                  9.2
+                ],
+                "visible_area_px2": 495,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  10.1,
+                  162.1,
+                  85.9
+                ],
+                "visible_area_px2": 13924,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  316.8,
+                  212.2,
+                  43
+                ],
+                "visible_area_px2": 9122,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 75888,
+            "index": 5
+          }
+        },
+        "missing-date": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 4,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  197.1,
+                  165.1,
+                  170.8,
+                  166.5
+                ],
+                "visible_area_px2": 28445,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  211,
+                  206.8,
+                  54.7,
+                  7.8
+                ],
+                "visible_area_px2": 427,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  213.9,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  412.1,
+                  254.1,
+                  43
+                ],
+                "visible_area_px2": 10921,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 102960,
+            "index": 1
+          },
+          "date": {
+            "abstention": true,
+            "message": "거래일의 형식과 문맥에 맞는 값을 찾지 못했습니다.\n\n전체 OCR 줄을 열어 원본에 해당 값이 인쇄되어 있는지 확인하세요."
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 4,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  197.1,
+                  165.1,
+                  170.8,
+                  166.5
+                ],
+                "visible_area_px2": 28445,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  210.8,
+                  271.6,
+                  49.5,
+                  8.7
+                ],
+                "visible_area_px2": 429,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  128.1,
+                  162.1,
+                  85.9
+                ],
+                "visible_area_px2": 13924,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  412.1,
+                  202.5,
+                  43
+                ],
+                "visible_area_px2": 8706,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 108832,
+            "index": 5
+          }
+        },
+        "conflicting-amounts": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 159,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  197.1,
+                  11.8,
+                  170.8,
+                  166.5
+                ],
+                "visible_area_px2": 28445,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  211,
+                  53.5,
+                  54.7,
+                  7.8
+                ],
+                "visible_area_px2": 427,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  71.1,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  260.6,
+                  254.1,
+                  43
+                ],
+                "visible_area_px2": 10921,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 102960,
+            "index": 1
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                390,
+                844
+              ],
+              "page_scroll_y": 159,
+              "field": "date",
+              "source": {
+                "rect": [
+                  197.1,
+                  11.8,
+                  170.8,
+                  166.5
+                ],
+                "visible_area_px2": 28445,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  211,
+                  69.7,
+                  67.2,
+                  7.8
+                ],
+                "visible_area_px2": 525,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  16,
+                  138.1,
+                  162.1,
+                  67
+                ],
+                "visible_area_px2": 10866,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  28,
+                  260.6,
+                  310.1,
+                  43
+                ],
+                "visible_area_px2": 13330,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 125664,
+            "index": 2
+          },
+          "amount": {
+            "abstention": true,
+            "message": "최종 결제액 후보가 같은 우선순위로 충돌해 값을 보류했습니다.\n\n15,000원 · 4줄\n18,000원 · 5줄"
+          },
+          "amount_source_rows": [
+            {
+              "ocr": "합계 15,000원",
+              "view": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "page_scroll_y": 122,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    197.1,
+                    48.8,
+                    170.8,
+                    166.5
+                  ],
+                  "visible_area_px2": 28445,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    210.8,
+                    123,
+                    49.5,
+                    8.7
+                  ],
+                  "visible_area_px2": 429,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    16,
+                    10.1,
+                    162.1,
+                    98
+                  ],
+                  "visible_area_px2": 15890,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    28,
+                    297.6,
+                    202.5,
+                    43
+                  ],
+                  "visible_area_px2": 8706,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 108832,
+              "index": 3
+            },
+            {
+              "ocr": "합계 18,000원",
+              "view": {
+                "viewport": [
+                  390,
+                  844
+                ],
+                "page_scroll_y": 122,
+                "field": "amount",
+                "source": {
+                  "rect": [
+                    197.1,
+                    48.8,
+                    170.8,
+                    166.5
+                  ],
+                  "visible_area_px2": 28445,
+                  "visible_fraction": 1
+                },
+                "selected_box": {
+                  "rect": [
+                    210.8,
+                    139.2,
+                    49.5,
+                    8.7
+                  ],
+                  "visible_area_px2": 429,
+                  "visible_fraction": 1
+                },
+                "value": {
+                  "rect": [
+                    16,
+                    10.1,
+                    162.1,
+                    98
+                  ],
+                  "visible_area_px2": 15890,
+                  "visible_fraction": 1
+                },
+                "crop": {
+                  "rect": [
+                    28,
+                    297.6,
+                    202.5,
+                    43
+                  ],
+                  "visible_area_px2": 8706,
+                  "visible_fraction": 1
+                },
+                "overflow": false
+              },
+              "crop_rgba_bytes_checked": 108832,
+              "index": 4
+            }
+          ]
+        }
+      },
+      "cold_progress_trace": [
+        {
+          "ms": 29,
+          "badge": "준비 중",
+          "label": "이미지 형식과 크기를 확인하고 있습니다.",
+          "value": 1
+        },
+        {
+          "ms": 52,
+          "badge": "모델 준비",
+          "label": "한국어 OCR 엔진을 준비하고 있습니다.",
+          "value": 8
+        },
+        {
+          "ms": 311,
+          "badge": "사진 OCR",
+          "label": "방향과 글자 확인",
+          "value": 15
+        },
+        {
+          "ms": 664,
+          "badge": "사진 OCR",
+          "label": "반대 방향 비교",
+          "value": 29
+        },
+        {
+          "ms": 1075,
+          "badge": "사진 OCR",
+          "label": "밝기 보정 후 단락 인식",
+          "value": 42
+        },
+        {
+          "ms": 1358,
+          "badge": "사진 OCR",
+          "label": "흩어진 금액과 날짜 인식",
+          "value": 57
+        },
+        {
+          "ms": 1716,
+          "badge": "사진 OCR",
+          "label": "한·영 혼합 글자 인식",
+          "value": 69
+        },
+        {
+          "ms": 2283,
+          "badge": "줄 분류",
+          "label": "줄 역할과 필드별 근거를 확인하고 있습니다.",
+          "value": 82
+        },
+        {
+          "ms": 2928,
+          "badge": "분석 완료",
+          "label": "인식한 줄 12개 · 추출한 필드 3/3개",
+          "value": null
+        }
+      ],
+      "cold_engine_requested": [
+        "eng.traineddata.gz",
+        "kor.traineddata.gz",
+        "layout.onnx",
+        "ort-wasm-simd.wasm.gz",
+        "ort.wasm.min.js",
+        "tesseract-core-simd-lstm.wasm.js",
+        "tesseract.min.js",
+        "worker.min.js"
+      ],
+      "360x640": {
+        "issuer": {
+          "view": {
+            "viewport": [
+              360,
+              640
+            ],
+            "page_scroll_y": 0,
+            "field": "issuer",
+            "source": {
+              "rect": [
+                201,
+                169,
+                119,
+                160.8
+              ],
+              "visible_area_px2": 19138,
+              "visible_fraction": 1
+            },
+            "selected_box": {
+              "rect": [
+                219.9,
+                199.8,
+                34.9,
+                4.8
+              ],
+              "visible_area_px2": 167,
+              "visible_fraction": 1
+            },
+            "value": {
+              "rect": [
+                16,
+                215.3,
+                148,
+                65.5
+              ],
+              "visible_area_px2": 9690,
+              "visible_fraction": 1
+            },
+            "crop": {
+              "rect": [
+                28,
+                410.3,
+                258,
+                43
+              ],
+              "visible_area_px2": 11094,
+              "visible_fraction": 1
+            },
+            "overflow": false
+          },
+          "crop_rgba_bytes_checked": 146016,
+          "index": 10
+        },
+        "date": {
+          "view": {
+            "viewport": [
+              360,
+              640
+            ],
+            "page_scroll_y": 0,
+            "field": "date",
+            "source": {
+              "rect": [
+                201,
+                169,
+                119,
+                160.8
+              ],
+              "visible_area_px2": 19138,
+              "visible_fraction": 1
+            },
+            "selected_box": {
+              "rect": [
+                219.5,
+                208.9,
+                42.8,
+                5.1
+              ],
+              "visible_area_px2": 218,
+              "visible_fraction": 1
+            },
+            "value": {
+              "rect": [
+                16,
+                280.7,
+                148,
+                65.5
+              ],
+              "visible_area_px2": 9690,
+              "visible_fraction": 1
+            },
+            "crop": {
+              "rect": [
+                28,
+                410.3,
+                298.9,
+                43
+              ],
+              "visible_area_px2": 12848,
+              "visible_fraction": 1
+            },
+            "overflow": false
+          },
+          "crop_rgba_bytes_checked": 186960,
+          "index": 11
+        },
+        "amount": {
+          "view": {
+            "viewport": [
+              360,
+              640
+            ],
+            "page_scroll_y": 0,
+            "field": "amount",
+            "source": {
+              "rect": [
+                201,
+                169,
+                119,
+                160.8
+              ],
+              "visible_area_px2": 19138,
+              "visible_fraction": 1
+            },
+            "selected_box": {
+              "rect": [
+                219.9,
+                281.7,
+                46.5,
+                6
+              ],
+              "visible_area_px2": 280,
+              "visible_fraction": 1
+            },
+            "value": {
+              "rect": [
+                16,
+                132,
+                148,
+                83.2
+              ],
+              "visible_area_px2": 12320,
+              "visible_fraction": 1
+            },
+            "crop": {
+              "rect": [
+                28,
+                410.3,
+                272.9,
+                43
+              ],
+              "visible_area_px2": 11731,
+              "visible_fraction": 1
+            },
+            "overflow": false
+          },
+          "crop_rgba_bytes_checked": 243824,
+          "index": 8
+        }
+      },
+      "additional_viewports": {
+        "844x390": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                844,
+                390
+              ],
+              "page_scroll_y": 0,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  542.6,
+                  149.5,
+                  148,
+                  200
+                ],
+                "visible_area_px2": 29605,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  566,
+                  187.8,
+                  43.5,
+                  6
+                ],
+                "visible_area_px2": 259,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  22,
+                  177.9,
+                  173.4,
+                  70.4
+                ],
+                "visible_area_px2": 12208,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  36,
+                  283.8,
+                  192,
+                  32
+                ],
+                "visible_area_px2": 6144,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 146016,
+            "index": 10
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                844,
+                390
+              ],
+              "page_scroll_y": 0,
+              "field": "date",
+              "source": {
+                "rect": [
+                  542.6,
+                  149.5,
+                  148,
+                  200
+                ],
+                "visible_area_px2": 29605,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  565.6,
+                  199.1,
+                  53.3,
+                  6.3
+                ],
+                "visible_area_px2": 338,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  195.4,
+                  177.9,
+                  190.8,
+                  70.4
+                ],
+                "visible_area_px2": 13431,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  36,
+                  283.8,
+                  222.4,
+                  32
+                ],
+                "visible_area_px2": 7115,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 186960,
+            "index": 11
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                844,
+                390
+              ],
+              "page_scroll_y": 0,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  542.6,
+                  149.5,
+                  148,
+                  200
+                ],
+                "visible_area_px2": 29605,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  566,
+                  289.7,
+                  57.9,
+                  7.5
+                ],
+                "visible_area_px2": 433,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  22,
+                  111.9,
+                  364.3,
+                  66
+                ],
+                "visible_area_px2": 24058,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  36,
+                  283.8,
+                  203.1,
+                  32
+                ],
+                "visible_area_px2": 6496,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 243824,
+            "index": 8
+          }
+        },
+        "1280x720": {
+          "issuer": {
+            "view": {
+              "viewport": [
+                1280,
+                720
+              ],
+              "page_scroll_y": 0,
+              "field": "issuer",
+              "source": {
+                "rect": [
+                  756,
+                  311.1,
+                  288.8,
+                  390
+                ],
+                "visible_area_px2": 112613,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  801.8,
+                  385.8,
+                  84.8,
+                  11.6
+                ],
+                "visible_area_px2": 985,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  57.6,
+                  385.8,
+                  217.5,
+                  95.7
+                ],
+                "visible_area_px2": 20825,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  77.6,
+                  546,
+                  383.4,
+                  63.9
+                ],
+                "visible_area_px2": 24504,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 146016,
+            "index": 10
+          },
+          "date": {
+            "view": {
+              "viewport": [
+                1280,
+                720
+              ],
+              "page_scroll_y": 0,
+              "field": "date",
+              "source": {
+                "rect": [
+                  756,
+                  311.1,
+                  288.8,
+                  390
+                ],
+                "visible_area_px2": 112613,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  801,
+                  407.9,
+                  103.9,
+                  12.4
+                ],
+                "visible_area_px2": 1285,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  275.1,
+                  385.8,
+                  239.3,
+                  95.7
+                ],
+                "visible_area_px2": 22909,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  77.6,
+                  548,
+                  416.8,
+                  60
+                ],
+                "visible_area_px2": 24990,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 186960,
+            "index": 11
+          },
+          "amount": {
+            "view": {
+              "viewport": [
+                1280,
+                720
+              ],
+              "page_scroll_y": 0,
+              "field": "amount",
+              "source": {
+                "rect": [
+                  756,
+                  311.1,
+                  288.8,
+                  390
+                ],
+                "visible_area_px2": 112613,
+                "visible_fraction": 1
+              },
+              "selected_box": {
+                "rect": [
+                  801.8,
+                  584.5,
+                  112.9,
+                  14.6
+                ],
+                "visible_area_px2": 1651,
+                "visible_fraction": 1
+              },
+              "value": {
+                "rect": [
+                  57.6,
+                  251.5,
+                  456.8,
+                  134.3
+                ],
+                "visible_area_px2": 61336,
+                "visible_fraction": 1
+              },
+              "crop": {
+                "rect": [
+                  77.6,
+                  546,
+                  405.6,
+                  63.9
+                ],
+                "visible_area_px2": 25914,
+                "visible_fraction": 1
+              },
+              "overflow": false
+            },
+            "crop_rgba_bytes_checked": 243824,
+            "index": 8
+          }
+        }
+      }
+    }
+  },
+  "simultaneous_visibility": "Unscrolled after click. Same viewport: original image, original selected box, field value, enlarged crop. DOM rect edge subdivisions with hit testing.",
+  "runtime": "Tesseract.js Korean OCR and ONNX Runtime Web WASM",
+  "served_sha256_matching_local": {
+    "index.html": "a20477bc8266d8e9acb400c86a2ef842b8531cd593bca44e3780f99cc1ae781e",
+    "app.js": "ca83ef83bd3230b8e7edbee9beaae76e851dceecf5b5f8e6748aca7c5cbebd8c",
+    "live.css": "4b8bdcc976475a2fa6677d9c27e48e9ce73a4e7edd9ced8aed52f0caf540353c",
+    "evidence-view.js": "dffcd37edeb1cf0eeb1441a69f729357184b4c9ab8d1d14b36be6c66e246e411",
+    "pipeline.js": "28ec1e23816456f4c1df77303560658d1d1ca9cbc68168dd2ab089265dace5bd",
+    "photo.js": "18224d964d2337052cd755da607ff4a6735c59f717e4b32a32c7c335ac23111e",
+    "assets.json": "9c632ebb2301aa932c96dd13aeea7dea2d6483229df880e6c7a6ca813946ef8f",
+    "cases/manifest.json": "875dbe44745301b4fe7a059e5da750fe756f56fd96cc5af68801f83c0a77c060"
+  },
+  "stale": {
+    "late_saved_response": "newer case retained",
+    "case_http_503": "old export, crop and box cleared; retry succeeded",
+    "cold_engine_http_503": "stale export disabled, crop and box cleared; real OCR retry succeeded"
+  }
+}

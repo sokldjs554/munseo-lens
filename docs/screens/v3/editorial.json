@@ -1,0 +1,178 @@
+{
+  "browser": "156.0.8078.79",
+  "url": "loopback HTTP",
+  "first_view": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scroll": 0,
+      "overflow": false,
+      "fonts": [
+        "Munseo Editorial",
+        "Munseo Numerals"
+      ],
+      "amount": {
+        "left": 64.796875,
+        "right": 361.625,
+        "top": 300.09375,
+        "bottom": 397.71875,
+        "width": 296.828125,
+        "height": 97.625
+      },
+      "image": {
+        "left": 808.234375,
+        "right": 1217.65625,
+        "top": 327.1875,
+        "bottom": 880.171875,
+        "width": 409.421875,
+        "height": 552.984375
+      },
+      "mark": {
+        "left": 873.09375,
+        "right": 1033.125,
+        "top": 714.796875,
+        "bottom": 735.53125,
+        "width": 160.03125,
+        "height": 20.734375
+      },
+      "crop": {
+        "left": 84.796875,
+        "right": 529.078125,
+        "top": 577.03125,
+        "bottom": 647.015625,
+        "width": 444.28125,
+        "height": 69.984375
+      },
+      "fontsize": 86.4
+    },
+    {
+      "width": 875,
+      "height": 660,
+      "scroll": 0,
+      "overflow": false,
+      "fonts": [
+        "Munseo Editorial",
+        "Munseo Numerals"
+      ],
+      "amount": {
+        "left": 22,
+        "right": 223.375,
+        "top": 209.28125,
+        "bottom": 275.515625,
+        "width": 201.375,
+        "height": 66.234375
+      },
+      "image": {
+        "left": 497.984375,
+        "right": 780.796875,
+        "top": 236.390625,
+        "bottom": 618.359375,
+        "width": 282.8125,
+        "height": 381.96875
+      },
+      "mark": {
+        "left": 542.78125,
+        "right": 653.328125,
+        "top": 504.125,
+        "bottom": 518.4375,
+        "width": 110.546875,
+        "height": 14.3125
+      },
+      "crop": {
+        "left": 42,
+        "right": 283.171875,
+        "top": 444.40625,
+        "bottom": 482.390625,
+        "width": 241.171875,
+        "height": 37.984375
+      },
+      "fontsize": 58.625
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 0,
+      "overflow": false,
+      "fonts": [
+        "Munseo Editorial",
+        "Munseo Numerals"
+      ],
+      "amount": {
+        "left": 16,
+        "right": 120.484375,
+        "top": 157.5625,
+        "bottom": 191.9375,
+        "width": 104.484375,
+        "height": 34.375
+      },
+      "image": {
+        "left": 202.640625,
+        "right": 362.46875,
+        "top": 169.0625,
+        "bottom": 384.921875,
+        "width": 159.828125,
+        "height": 215.859375
+      },
+      "mark": {
+        "left": 227.953125,
+        "right": 290.421875,
+        "top": 320.359375,
+        "bottom": 328.453125,
+        "width": 62.46875,
+        "height": 8.09375
+      },
+      "crop": {
+        "left": 28,
+        "right": 300.90625,
+        "top": 465.421875,
+        "bottom": 508.40625,
+        "width": 272.90625,
+        "height": 42.984375
+      },
+      "fontsize": 30.42
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scroll": 0,
+      "overflow": false,
+      "fonts": [
+        "Munseo Editorial",
+        "Munseo Numerals"
+      ],
+      "amount": {
+        "left": 16,
+        "right": 112.453125,
+        "top": 157.546875,
+        "bottom": 189.265625,
+        "width": 96.453125,
+        "height": 31.71875
+      },
+      "image": {
+        "left": 201,
+        "right": 320.046875,
+        "top": 169.046875,
+        "bottom": 329.828125,
+        "width": 119.046875,
+        "height": 160.78125
+      },
+      "mark": {
+        "left": 219.859375,
+        "right": 266.390625,
+        "top": 281.734375,
+        "bottom": 287.75,
+        "width": 46.53125,
+        "height": 6.015625
+      },
+      "crop": {
+        "left": 28,
+        "right": 300.90625,
+        "top": 410.328125,
+        "bottom": 453.3125,
+        "width": 272.90625,
+        "height": 42.984375
+      },
+      "fontsize": 28.08
+    }
+  ]
+}

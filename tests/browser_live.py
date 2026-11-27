@@ -80,7 +80,7 @@ def verify(browser, url):
     assert uploaded['fields'] == {'issuer': None, 'date': '2024-03-05', 'amount': '312700'}
     assert 'missing_issuer' in uploaded['warnings'] and len(uploaded['regions']) == 6
     assert uploaded['regions'][uploaded['evidence']['amount']]['role'] == 'total'
-    page.locator('#values .evidence').last.click()
+    page.locator('#values button[data-field="amount"]').click()
     expect(page.locator('#boxes .selected')).to_have_attribute('data-line', str(uploaded['evidence']['amount']))
 
     boxes = [r['box'] for r in uploaded['regions']] + [[1, 1, 3, 3], [0, 0, 440, 550]]
@@ -141,7 +141,7 @@ def verify(browser, url):
         r = photo['regions'][photo['evidence'][key]]
         assert left <= (r['box'][0]+r['box'][2])/2 <= right, (key,r['box'])
         assert r['role'] in ('title','field','item','total')
-    page.locator('#values .evidence').last.click()
+    page.locator('#values button[data-field="amount"]').click()
     expect(page.locator('#boxes .selected')).to_have_attribute('data-line',str(photo['evidence']['amount']))
     selection = page.evaluate("""async () => {
       const {photoFields}=await import('./photo.js');
