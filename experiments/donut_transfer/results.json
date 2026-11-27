@@ -1,0 +1,161 @@
+{
+  "model": "naver-clova-ix/donut-base-finetuned-cord-v2",
+  "revision": "8003d433113256b4ce3a0f5bf604b29ff78a7451",
+  "weights_sha256": "31b78e3d3891072de8e2bf3553b71782242a1f3b589b914ec2b03feff7b14c54",
+  "torch": "2.6.0+cpu",
+  "transformers": "4.46.3",
+  "device": "cpu",
+  "cpu_threads": 4,
+  "batch_size": 1,
+  "max_length": 768,
+  "beams": 1,
+  "prompt": "<s_cord-v2>",
+  "target_path": "total.total_price",
+  "all_images": {
+    "exact": 1,
+    "wrong": 0,
+    "missing": 14
+  },
+  "independent": {
+    "exact": 1,
+    "wrong": 0,
+    "missing": 11
+  },
+  "rows": [
+    {
+      "filename": "Kgen_Korean Receipts_1005_14.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 218
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_15.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_16.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_17.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_18.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_19.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "dict",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_2.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "dict",
+      "field_present": false,
+      "generated_tokens": 202
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_20.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "dict",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_3.JPEG",
+      "independent": true,
+      "outcome": "exact",
+      "normalized_total": 157600,
+      "root_type": "dict",
+      "field_present": true,
+      "generated_tokens": 151
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_4.JPEG",
+      "independent": false,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_5.JPEG",
+      "independent": false,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_6.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "dict",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_7.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_8.JPEG",
+      "independent": true,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 412
+    },
+    {
+      "filename": "Kgen_Korean Receipts_1005_9.JPEG",
+      "independent": false,
+      "outcome": "missing",
+      "normalized_total": null,
+      "root_type": "list",
+      "field_present": false,
+      "generated_tokens": 768
+    }
+  ]
+}

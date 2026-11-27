@@ -1,0 +1,343 @@
+{
+  "protocol_sha256": "f724f7cf6186efc406a733a4c13afd266090138d5679190cd7fcc3cc792d637f",
+  "native_versions": {
+    "lstmtraining": "5.5.0",
+    "combine_tessdata": "5.5.0",
+    "tesseract": "tesseract 5.5.0"
+  },
+  "lstm_train_config_sha256": "3d1f8e5ab4e41467fdd938dc4d266eea081b477f8d74ab6b198dd1d854b5301c",
+  "split": {
+    "train": {
+      "documents": 113,
+      "lines": 160
+    },
+    "val": {
+      "documents": 24,
+      "lines": 171
+    },
+    "test": {
+      "documents": 48,
+      "lines": 331
+    }
+  },
+  "train_ids": [
+    "train-receipt-076-06",
+    "train-receipt-007-02",
+    "train-invoice-078-03",
+    "train-invoice-020-01",
+    "train-invoice-003-03",
+    "train-receipt-009-04",
+    "train-receipt-082-05",
+    "train-receipt-086-01",
+    "train-invoice-035-05",
+    "train-receipt-027-03",
+    "train-invoice-089-05",
+    "train-receipt-079-00",
+    "train-receipt-054-06",
+    "train-receipt-054-07",
+    "train-receipt-039-05",
+    "train-receipt-036-02",
+    "train-receipt-022-07",
+    "train-receipt-051-00",
+    "train-invoice-066-01",
+    "train-invoice-056-00",
+    "train-receipt-068-00",
+    "train-invoice-042-02",
+    "train-invoice-014-00",
+    "train-invoice-065-00",
+    "train-receipt-047-06",
+    "train-invoice-018-05",
+    "train-receipt-048-03",
+    "train-invoice-046-02",
+    "train-receipt-021-00",
+    "train-invoice-072-02",
+    "train-receipt-041-02",
+    "train-invoice-076-02",
+    "train-invoice-088-07",
+    "train-invoice-048-02",
+    "train-invoice-019-00",
+    "train-receipt-060-02",
+    "train-invoice-035-03",
+    "train-receipt-088-06",
+    "train-invoice-001-05",
+    "train-receipt-003-00",
+    "train-receipt-072-07",
+    "train-invoice-036-00",
+    "train-receipt-066-02",
+    "train-invoice-033-00",
+    "train-invoice-079-03",
+    "train-receipt-006-03",
+    "train-invoice-081-05",
+    "train-invoice-054-02",
+    "train-receipt-040-00",
+    "train-receipt-072-03",
+    "train-receipt-067-00",
+    "train-invoice-047-01",
+    "train-receipt-086-04",
+    "train-receipt-014-02",
+    "train-invoice-054-05",
+    "train-invoice-070-04",
+    "train-receipt-089-02",
+    "train-invoice-086-07",
+    "train-invoice-019-03",
+    "train-receipt-079-03",
+    "train-invoice-061-03",
+    "train-invoice-085-04",
+    "train-invoice-038-05",
+    "train-invoice-001-03",
+    "train-receipt-075-04",
+    "train-invoice-018-06",
+    "train-invoice-005-01",
+    "train-receipt-075-03",
+    "train-receipt-052-00",
+    "train-invoice-038-02",
+    "train-receipt-038-00",
+    "train-receipt-030-00",
+    "train-invoice-044-00",
+    "train-invoice-077-02",
+    "train-invoice-015-07",
+    "train-invoice-001-07",
+    "train-invoice-067-03",
+    "train-receipt-042-00",
+    "train-invoice-032-01",
+    "train-receipt-032-03",
+    "train-invoice-089-00",
+    "train-invoice-034-01",
+    "train-receipt-045-06",
+    "train-invoice-058-02",
+    "train-invoice-047-07",
+    "train-invoice-000-03",
+    "train-invoice-028-00",
+    "train-invoice-074-02",
+    "train-receipt-081-00",
+    "train-receipt-082-03",
+    "train-invoice-007-00",
+    "train-invoice-085-05",
+    "train-invoice-032-05",
+    "train-invoice-062-00",
+    "train-receipt-047-02",
+    "train-invoice-036-02",
+    "train-invoice-042-00",
+    "train-receipt-078-00",
+    "train-receipt-029-05",
+    "train-invoice-080-05",
+    "train-invoice-049-05",
+    "train-receipt-049-00",
+    "train-receipt-016-04",
+    "train-receipt-040-07",
+    "train-receipt-051-05",
+    "train-invoice-058-03",
+    "train-receipt-062-07",
+    "train-invoice-024-01",
+    "train-receipt-058-03",
+    "train-receipt-009-00",
+    "train-receipt-087-05",
+    "train-receipt-005-02",
+    "train-invoice-046-03",
+    "train-invoice-025-03",
+    "train-receipt-000-01",
+    "train-receipt-001-03",
+    "train-receipt-073-02",
+    "train-invoice-033-01",
+    "train-invoice-048-06",
+    "train-receipt-069-07",
+    "train-invoice-027-04",
+    "train-invoice-086-02",
+    "train-receipt-077-02",
+    "train-invoice-023-02",
+    "train-receipt-058-00",
+    "train-invoice-062-07",
+    "train-invoice-029-04",
+    "train-invoice-016-05",
+    "train-invoice-023-01",
+    "train-receipt-010-00",
+    "train-receipt-017-00",
+    "train-invoice-069-00",
+    "train-invoice-030-02",
+    "train-receipt-073-01",
+    "train-invoice-068-00",
+    "train-invoice-038-04",
+    "train-invoice-008-06",
+    "train-receipt-005-00",
+    "train-receipt-064-00",
+    "train-invoice-041-00",
+    "train-invoice-056-06",
+    "train-receipt-026-00",
+    "train-invoice-077-05",
+    "train-receipt-074-02",
+    "train-receipt-007-05",
+    "train-invoice-074-04",
+    "train-receipt-044-02",
+    "train-receipt-055-00",
+    "train-receipt-036-03",
+    "train-invoice-005-00",
+    "train-receipt-060-05",
+    "train-receipt-042-02",
+    "train-receipt-081-01",
+    "train-invoice-012-06",
+    "train-receipt-015-03",
+    "train-invoice-000-05",
+    "train-receipt-048-00",
+    "train-invoice-088-02",
+    "train-receipt-025-00",
+    "train-invoice-068-07"
+  ],
+  "train_roles": {
+    "total": 40,
+    "item": 40,
+    "field": 40,
+    "title": 40
+  },
+  "models": {
+    "base": {
+      "size_bytes": 12528128,
+      "sha256": "f888d4038348a0c3d25151e7f452bda0d74ca275b18cab146798bcbb94084fff"
+    },
+    "48": {
+      "size_bytes": 12528128,
+      "sha256": "5035e5975daf57f1950820f2017b74e100ff5000c871393cefb614ad8567f8db"
+    },
+    "120": {
+      "size_bytes": 12528128,
+      "sha256": "b24bb225a3e4436a22b4bef0792e0682808bca434091c785cb7b3ecd0419e6e3"
+    }
+  },
+  "validation": {
+    "base": {
+      "lines": 171,
+      "chars": 1788,
+      "edits": 31,
+      "cer": 0.017337807606263984,
+      "exact_lines": 149
+    },
+    "48": {
+      "lines": 171,
+      "chars": 1788,
+      "edits": 30,
+      "cer": 0.016778523489932886,
+      "exact_lines": 151
+    },
+    "120": {
+      "lines": 171,
+      "chars": 1788,
+      "edits": 32,
+      "cer": 0.017897091722595078,
+      "exact_lines": 153
+    }
+  },
+  "selected_budget": 48,
+  "test": {
+    "base": {
+      "lines": 331,
+      "chars": 3452,
+      "edits": 135,
+      "cer": 0.03910776361529548,
+      "exact_lines": 271
+    },
+    "48": {
+      "lines": 331,
+      "chars": 3452,
+      "edits": 118,
+      "cer": 0.034183082271147164,
+      "exact_lines": 281
+    }
+  },
+  "quality": {
+    "blur": {
+      "base": {
+        "lines": 55,
+        "chars": 571,
+        "edits": 25,
+        "cer": 0.043782837127845885,
+        "exact_lines": 47
+      },
+      "48": {
+        "lines": 55,
+        "chars": 571,
+        "edits": 24,
+        "cer": 0.04203152364273205,
+        "exact_lines": 46
+      }
+    },
+    "clean": {
+      "base": {
+        "lines": 51,
+        "chars": 529,
+        "edits": 0,
+        "cer": 0.0,
+        "exact_lines": 51
+      },
+      "48": {
+        "lines": 51,
+        "chars": 529,
+        "edits": 0,
+        "cer": 0.0,
+        "exact_lines": 51
+      }
+    },
+    "low_res": {
+      "base": {
+        "lines": 55,
+        "chars": 563,
+        "edits": 42,
+        "cer": 0.07460035523978685,
+        "exact_lines": 29
+      },
+      "48": {
+        "lines": 55,
+        "chars": 563,
+        "edits": 33,
+        "cer": 0.0586145648312611,
+        "exact_lines": 33
+      }
+    },
+    "occlusion": {
+      "base": {
+        "lines": 59,
+        "chars": 627,
+        "edits": 25,
+        "cer": 0.03987240829346093,
+        "exact_lines": 51
+      },
+      "48": {
+        "lines": 59,
+        "chars": 627,
+        "edits": 25,
+        "cer": 0.03987240829346093,
+        "exact_lines": 51
+      }
+    },
+    "skew": {
+      "base": {
+        "lines": 56,
+        "chars": 594,
+        "edits": 38,
+        "cer": 0.06397306397306397,
+        "exact_lines": 43
+      },
+      "48": {
+        "lines": 56,
+        "chars": 594,
+        "edits": 35,
+        "cer": 0.058922558922558925,
+        "exact_lines": 46
+      }
+    },
+    "small_print": {
+      "base": {
+        "lines": 55,
+        "chars": 568,
+        "edits": 5,
+        "cer": 0.008802816901408451,
+        "exact_lines": 50
+      },
+      "48": {
+        "lines": 55,
+        "chars": 568,
+        "edits": 1,
+        "cer": 0.0017605633802816902,
+        "exact_lines": 54
+      }
+    }
+  }
+}

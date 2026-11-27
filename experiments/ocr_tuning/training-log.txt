@@ -1,0 +1,23 @@
+train, iteration budget 48
+Loaded file <WORK>/base/kor.lstm, unpacking...
+Warning: LSTMTrainer deserialized an LSTMRecognizer!
+Continuing from <WORK>/base/kor.lstm
+2 Percent improvement time=38, best error was 100 @ 0
+At iteration 38/48/48, mean rms=1.514%, delta=5.605%, BCER train=8.508%, BWER train=20.833%, skip ratio=0.000%, New best BCER = 8.508 Transitioned to stage 1 wrote best model:<WORK>/fit-48/model_8.508_38_48.checkpoint wrote checkpoint.
+Finished! Selected model with minimal training error rate (BCER) = 8.508
+
+export, iteration budget 48
+Loaded file <WORK>/fit-48/model_checkpoint, unpacking...
+
+train, iteration budget 120
+Loaded file <WORK>/base/kor.lstm, unpacking...
+Warning: LSTMTrainer deserialized an LSTMRecognizer!
+Continuing from <WORK>/base/kor.lstm
+2 Percent improvement time=61, best error was 100 @ 0
+At iteration 61/100/100, mean rms=1.297%, delta=4.679%, BCER train=7.000%, BWER train=15.500%, skip ratio=0.000%, New best BCER = 7.000 Transitioned to stage 1 wrote best model:<WORK>/fit-120/model_7.000_61_100.checkpoint wrote checkpoint.
+2 Percent improvement time=72, best error was 100 @ 0
+At iteration 72/120/120, mean rms=1.269%, delta=4.473%, BCER train=6.806%, BWER train=14.583%, skip ratio=0.000%, New best BCER = 6.806 wrote checkpoint.
+Finished! Selected model with minimal training error rate (BCER) = 6.806
+
+export, iteration budget 120
+Loaded file <WORK>/fit-120/model_checkpoint, unpacking...

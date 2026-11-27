@@ -5,18 +5,21 @@ from functools import partial
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
+import subprocess
 from urllib.parse import quote, urlsplit
-from urllib.request import Request, urlopen
 
 
 def fetch_record(url):
-    request = Request(url, headers={"Accept-Encoding": "identity", "Cache-Control": "no-cache"})
     digest = hashlib.sha256()
     size = 0
-    with urlopen(request, timeout=45) as response:
-        for block in iter(lambda: response.read(256 * 1024), b""):
+    command = ["curl", "--fail", "--silent", "--show-error", "--location",
+               "--max-time", "45", "--proto", "=http,https", "--", url]
+    with subprocess.Popen(command, stdout=subprocess.PIPE) as transfer:
+        for block in iter(lambda: transfer.stdout.read(256 * 1024), b""):
             size += len(block)
             digest.update(block)
+        if transfer.wait() != 0:
+            raise OSError(f"curl exited with status {transfer.returncode}")
     return {"bytes": size, "sha256": digest.hexdigest()}
 
 

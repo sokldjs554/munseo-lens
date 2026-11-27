@@ -1,0 +1,24 @@
+{
+  "browser": "156.0.8078.79",
+  "site": "https://munseo-lens-lab.ykh13571.chatgpt.site",
+  "tag": "v2.3.0-rc.1",
+  "commit": "bebee729b1f836d58ae62ab260235743f18066c1",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "cases_opened": 3,
+      "prediction_pages": 72,
+      "mistake_figure_decoded": true,
+      "photo_date_error_opened": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cases_opened": 3,
+      "prediction_pages": 72,
+      "mistake_figure_decoded": true,
+      "photo_date_error_opened": true
+    }
+  ]
+}

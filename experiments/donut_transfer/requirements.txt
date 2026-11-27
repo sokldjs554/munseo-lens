@@ -1,0 +1,4 @@
+# Install alongside the project dependencies using its CPU build of torch 2.6.0.
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece==0.2.1

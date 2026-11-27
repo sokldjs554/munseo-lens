@@ -19,6 +19,7 @@ from doclab.pipeline import ocr_regions, run_pipeline
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 EXPECTED_PROTOCOL="26d3704b6fd1d42949715fb1cb2e01211d7564f807e3e1c8ffc34885b7bdc1d9"
+EXPECTED_INPUT_LOCK="addf939093e0b2383b39ff92435995b107e733a7f0dc48741eb95bee9526e9f8"
 EXPECTED_MANIFEST="2b0eb0463a7e735464872ead47ad0ce0263cfe042c44af2cb3780d56f6725813"
 
 
@@ -33,6 +34,8 @@ def encode(rows):
 def verify():
     if sha(HERE/"protocol.json")!=EXPECTED_PROTOCOL or sha(HERE/"manifest.json")!=EXPECTED_MANIFEST:
         raise ValueError("The preregistered protocol or reference images changed.")
+    if sha(HERE/"input-lock.json") != EXPECTED_INPUT_LOCK:
+        raise ValueError("Input lock differs from the recorded pre-inference snapshot.")
     protocol=json.loads((HERE/"protocol.json").read_text())
     lock=json.loads((HERE/"input-lock.json").read_text())
     for key,digest in protocol["frozen_sha256"].items():

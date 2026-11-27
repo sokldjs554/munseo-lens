@@ -1,0 +1,30 @@
+{
+  "question": "Does short native LSTM fine-tuning improve Korean recognition on known line crops from the existing split?",
+  "base_revision": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec",
+  "base_sha256": "f888d4038348a0c3d25151e7f452bda0d74ca275b18cab146798bcbb94084fff",
+  "license_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+  "manifest_sha256": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+  "seed": 1729,
+  "train_per_role": 40,
+  "roles": [
+    "title",
+    "field",
+    "item",
+    "total"
+  ],
+  "train_sampling": "Seeded shuffle without replacement within each role, then shuffle selected lines. No test, validation, external or newer unseen-form data in training.",
+  "crop": "Gold box from the existing manifest, grayscale, six white pixels on each side; no deskew, resizing or gold-text input to evaluation.",
+  "checkpoints_iterations": [
+    48,
+    120
+  ],
+  "learning_rate": 0.0001,
+  "selection": "Choose the fine-tuned candidate with lowest validation aggregate CER, then earlier checkpoint on ties. Compare that single candidate with its frozen tessdata_best float parent on all test lines.",
+  "metric": "Sum of line-level Unicode NFC whitespace-stripped Levenshtein edit distances divided by total reference characters. Digits and punctuation retained.",
+  "deployment": "Experiment only. Shipped tessdata_fast weights and all previously measured pipelines stay frozen.",
+  "native_page_modes": {
+    "training_pack": 13,
+    "validation_and_test": 7,
+    "reason": "Training boxes are presegmented lines. PSM 7 skipped an input during packing; raw-line PSM 13 retains it. All inference variants share PSM 7."
+  }
+}

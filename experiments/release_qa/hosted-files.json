@@ -1,0 +1,8 @@
+{
+  "site": "https://munseo-lens-lab.ykh13571.chatgpt.site",
+  "tag": "v2.3.0-rc.1",
+  "commit": "bebee729b1f836d58ae62ab260235743f18066c1",
+  "manifest_sha256": "5b44604c683decaef6c446362ef85bcad36189389ebda5a6b67cc64e0ff29bf9",
+  "verified_files_excluding_manifest": 331,
+  "verified_bytes_excluding_manifest": 56927589
+}

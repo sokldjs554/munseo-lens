@@ -4,7 +4,7 @@
 
 **[공개 검수실](https://munseo-lens-lab.ykh13571.chatgpt.site/live/)** · [날짜 누락](https://munseo-lens-lab.ykh13571.chatgpt.site/live/?case=missing-date) · [금액 충돌](https://munseo-lens-lab.ykh13571.chatgpt.site/live/?case=conflicting-amounts) · [실물 영수증의 연도 오독](https://munseo-lens-lab.ykh13571.chatgpt.site/compare.html?doc=receipt-02&model=v2&field=date)
 
-첫 화면은 저장된 브라우저 출력이다. **예제 직접 분석**을 누르면 같은 이미지에서 OCR과 행 분류를 다시 실행한다. **내 문서 분석**은 기기 안에서 처리한다. 값이 없는 필드는 확인이 필요한 이유를 보여준다. 같은 우선순위의 합계가 충돌할 때는 두 원문 후보를 검수할 수 있다. [화면 전후와 검수 방법](docs/live-release.md) · [직무별 기능·코드·테스트 대조표](REPORT.md)
+첫 화면은 저장된 브라우저 출력이다. **예제 직접 분석**을 누르면 같은 이미지에서 OCR과 행 분류를 다시 실행한다. **내 문서 분석**은 기기 안에서 처리한다. 값이 없는 필드는 확인이 필요한 이유를 보여준다. 같은 우선순위의 합계가 충돌할 때는 두 원문 후보를 검수할 수 있다. [수정 전후 화면과 공개 검증 원본](docs/release-validation.md) · [직무별 기능·코드·테스트 대조표](REPORT.md)
 
 ## 무엇이 일반화됐나
 
@@ -13,6 +13,10 @@
 | 기존 합성 평가 48장, 144필드 | 초기 CNN·규칙 96개 → 개선 CNN·규칙 103개 → 학습형 보완 포함 109개 정답 | 학습 180장, 검증 24장과 서식이 분리돼 있다. 출시 뒤에도 반복 사용한 회귀 평가다. [데이터 카드](docs/data.md) · [평가 원본](experiments/forms/metrics.json) |
 | **새 합성 서식 3종, 거래 24건 × 화질 3조건** | 같은 216필드에서 초기 56개, 개선 규칙 108개, 학습형 보완 포함 109개 정답. 마지막 경로의 OCR CER 16.47%, 행 역할·상자 F1 0.5934 | 학습형 보완은 날짜 1개를 복구하고 비어 있던 발행처 24개를 오답으로 채웠다. 세 필드를 모두 맞힌 이미지는 두 개선 경로 모두 12/72장이다. [사전 규약·양식별 실패 분석](docs/unseen-forms.md) · [행·좌표·필드별 출력](experiments/unseen_forms/predictions.json) |
 | HumynLabs 공개 한국어 영수증 사진 15장, 중복 고려 후 독립 거래 12건 | 최종액과 거래일을 모두 맞힌 건수는 기준 Python 0/12, 개선 Python 7/12, 브라우저 6/12 | 한 출처의 소표본이다. 원문 전체 전사와 영역 정답이 없어 이 집단의 전체 OCR·레이아웃 점수는 측정하지 않았다. [사진 선정 및 CC BY 4.0 출처](docs/transfer.md) · [Python 원본](experiments/transfer/results.json) · [브라우저 원본](experiments/transfer/browser_results.json) |
+
+같은 독립 실물 거래 12건에 공개 Donut CORD-v2를 적용해 최종액을 1건 맞혔고, 11건에서는 해당 필드가 비었다. 같은 금액 기준으로 Python 사진 경로는 9건, 브라우저는 7건을 맞혔다. [외부 모델 전이 실험](docs/open-source-review.md)
+
+한국어 OCR도 별도로 미세조정했다. 정답 상자로 자른 테스트 331줄에서 Tesseract LSTM의 문자 오류는 135개에서 118개로 줄었다(3,452자). ‘36,000’을 ‘36,009’로 오독하는 등 5줄에서는 결과가 나빠졌다. 배포 경로의 페이지 단위 OCR과 분리한 줄 인식 실험이다. [학습 조건·검증·줄별 예측](docs/ocr-tuning.md)
 
 ## 한 장을 읽는 경로
 

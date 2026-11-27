@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "f724f7cf6186efc406a733a4c13afd266090138d5679190cd7fcc3cc792d637f",
+  "replay": "New working directory and native trainer processes, fresh training input packing, independent export and recognition from the same parent and split.",
+  "artifact_sha256": {
+    "results.json": {
+      "original": "832c8207f441e6b7f5403086e3ecb3659778e397f3168ec55980d55caec7fb1a",
+      "repeat": "832c8207f441e6b7f5403086e3ecb3659778e397f3168ec55980d55caec7fb1a"
+    },
+    "test-lines.json": {
+      "original": "ee46abf4f48058ddb38a8a731c04b3e7087df1fbc981117f24ea38d435d0edfe",
+      "repeat": "ee46abf4f48058ddb38a8a731c04b3e7087df1fbc981117f24ea38d435d0edfe"
+    },
+    "training-log.txt": {
+      "original": "3c62faae0fb5ca8c16db317daad874011774e26b9b931b2c9354dac215ba4d14",
+      "repeat": "3c62faae0fb5ca8c16db317daad874011774e26b9b931b2c9354dac215ba4d14"
+    }
+  }
+}
