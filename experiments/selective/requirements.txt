@@ -1,0 +1,4 @@
+# Runtime for the CPU-only blind exercise (Python 3.12; system Tesseract 5).
+numpy==2.5.5
+Pillow==13.0.0
+onnxruntime==1.21.0
