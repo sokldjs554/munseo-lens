@@ -1,7 +1,7 @@
 {
   "archive_revision": "512ef31",
   "scope": "Fresh per-arm page OCR and inference. Compare every published output key and value after removing the additional audit envelope.",
-  "policy_sha256": "3ade60fc1fd39af8335a32845e1fbf21db8fb4fa990c41946c5963005e5327c8",
+  "policy_sha256": "35c67245fcc5a3cc62acd0834e88ae0bb1466c79196ab85c12e11f5dfbc2674c",
   "runtime": {
     "python": "3.12.14",
     "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
