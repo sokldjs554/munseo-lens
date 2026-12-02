@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#fbf8f1">
+  <title>두 열 문서의 판독 실패 · 문서렌즈</title>
+  <link rel="stylesheet" href="./columns.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./columns.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">본문으로 이동</a>
+<header class="mast">
+  <div class="mast-inner">
+    <a class="brand" href="#diagnosis" aria-label="문서렌즈 실패 문서로 이동"><span class="brand-icon" aria-hidden="true"><i></i><i></i></span>문서렌즈</a>
+    <span class="mast-note">문서 판독 연구</span>
+    <nav aria-label="실험 탐색">
+      <a href="#diagnosis">실패 문서</a><a href="#comparison">조건 비교</a><a href="#holdout">최종 시험</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <header class="intro">
+    <div class="eyebrow"><span class="index-rule" aria-hidden="true"></span><span id="chapter"></span></div>
+    <h1 id="headline"></h1>
+    <p id="deck"></p>
+  </header>
+  <section id="diagnosis-view" class="view" aria-label="실패 문서 분석">
+    <div class="case-grid">
+      <figure class="document">
+        <div class="figure-head"><strong>원본 문서</strong><button type="button" id="enlarge" class="zoom-button" aria-haspopup="dialog">원본 확대 <span aria-hidden="true">⤢</span></button></div>
+        <div class="mat"><div class="paper" id="document-paper">
+          <img id="source-image" src="../../experiments/unseen_forms/images/new-settlement-01-clean.png" width="860" height="580" alt="협력사 정산 내역. 위쪽 두 칸에 공급자와 거래일자, 오른쪽 아래에 최종 결제금액 46,315원이 적혀 있다.">
+          <div id="markers" class="markers"></div>
+        </div></div>
+        <figcaption><span>합성 정산서 · 깨끗한 원본</span><span class="mono">860 × 580 px</span></figcaption>
+      </figure>
+      <section class="diagnosis-panel" id="diagnosis-panel" aria-label="기존 모델의 판독 기록"></section>
+    </div>
+    <div class="source-line"><span>발견에 사용한 문서</span><a href="../../experiments/unseen_forms/predictions.json">기존 판독 JSON ↗</a><a href="../../experiments/unseen_forms/manifest.json">정답 좌표 JSON ↗</a></div>
+  </section>
+  <section id="comparison-view" class="view" aria-label="같은 문서 조건 비교" hidden>
+    <div id="comparison-record"></div>
+    <section class="live" id="live-panel" hidden aria-label="선택한 조건으로 서버에서 다시 추론">
+      <div><h3>지금 다시 추론</h3><p>서버에 있는 이 원본을 선택한 조건으로 다시 읽습니다.</p></div>
+      <button id="rerun" class="button secondary">이 문서 다시 추론 <span aria-hidden="true">↻</span></button>
+      <div id="live-result" class="live-result" role="status"></div>
+    </section>
+    <div class="source-line"><span>발견 문서의 실험 기록</span><a href="../../experiments/columns/runs/discovery.json">네 조건의 원시 출력 ↗</a><a href="../../experiments/columns/protocol.json">실험 설계 ↗</a></div>
+    <a class="next" href="#holdout">새 양식의 최종 시험 보기 <span aria-hidden="true">→</span></a>
+  </section>
+  <section id="holdout-view" class="view" aria-label="잠근 시험 세트와 회귀 점검" hidden>
+    <div id="holdout-record"></div>
+    <div class="source-line"><span>시험 근거 자료</span><a href="../../experiments/columns/results/summary.json">시험 집계 ↗</a><a href="../../experiments/columns/results/failures.json">오답·보류 원장 ↗</a><a href="../../experiments/columns/runs/test.json">시험 원시 출력 ↗</a><a href="../../experiments/columns/results/timing.json">CPU 시간 ↗</a><a href="../../experiments/columns/training-benchmark.json">학습 시간 ↗</a><a href="../../experiments/columns/results/browser-timing.json">브라우저 응답 시간 ↗</a><a href="../../experiments/columns/results/regression/summary.json">회귀 집계 ↗</a><a href="../../experiments/columns/runs/regression.json">회귀 원시 출력 ↗</a></div>
+  </section>
+  <dialog id="zoom-dialog" aria-labelledby="zoom-title"><div class="zoom-head"><strong id="zoom-title">협력사 정산 내역 · 원본 크기</strong><form method="dialog"><button class="secondary button">닫기 ×</button></form></div><div class="zoom-scroll" tabindex="0" aria-label="원본 이미지, 가로로 스크롤할 수 있습니다"><img src="../../experiments/unseen_forms/images/new-settlement-01-clean.png" width="860" height="580" alt="860 곱하기 580 픽셀 정산서 원본"></div></dialog>
+  <noscript>저장된 실험을 탐색하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</main>
+<footer><div><span>문서렌즈</span> 연구 버전 1.0 · 기준 v3.0.0</div><a href="../../experiments/columns/protocol.json">사전 등록한 실험 설계 ↗</a></footer>
+</body>
+</html>
