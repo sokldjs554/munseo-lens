@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "attribution": "Munseo Lens independent synthetic selective-extraction corpus",
+  "license": "CC BY 4.0",
+  "generator_sha256": "267b038f69c22c32884bd3e493526c0263c40e3196c18b57ec89663dc76df165",
+  "design_sha256": "52a9e9612d08d7f1887a793221d2f9dd077a727048e2a7b836c915266666acf9",
+  "pillow_version": "13.0.0",
+  "font_sha256": {
+    "NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+    "NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "NotoSerifCJK-Bold.ttc": "1505ee3b9c0890fae6302ee0e9c6fd74d690f4a55a6ace1d9944f3f6352d622d",
+    "NotoSerifCJK-Regular.ttc": "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d"
+  },
+  "manifest_sha256": {
+    "test.json": "906d3ad6eb293fcd18d96b4bc7f3b2ea7b18ec9879272e60767398fc43757d94",
+    "blind.json": "540b2ba7984216c9cd6a7cf043fd75311cc124ecc3a35c020e0a58ff3fe2ced6"
+  },
+  "image_sha256": {
+    "blind/exercise.png": "371b3fb7f489cc7a122ef33c3301ab1d1af5f1ce61afaf367f2ef2bc769a658b",
+    "images/sel-cold_storage-01-clean.png": "07c685ea278cfbcd880f5c008ed5f9e6e9c94c74d8cf11119fe70ff7a5b1b584",
+    "images/sel-cold_storage-01-photocopy.png": "55fe09e5a2309e942a784062e99f52d40b9e8f9580c911353223ceda71db0cdd",
+    "images/sel-cold_storage-02-clean.png": "6ad8b86190aa72c112f28be5d85a7cb658390884e7503a1f9679001861ec77ef",
+    "images/sel-cold_storage-02-photocopy.png": "da7d5a7a521c671c9e4f77c5d979033968bbfde4d5cc4072dc4f49ce579a459b",
+    "images/sel-cold_storage-03-clean.png": "8578dd35223f335d59ed8bb9e6dee504b4d03e3693cd21814bfa530ceaee4313",
+    "images/sel-cold_storage-03-photocopy.png": "3cc1f8fa1e9cf9e63b15a598173e528ba9e3c5c6022aa2fb32363db6b8d7d33e",
+    "images/sel-cold_storage-04-clean.png": "092ad1253e1d49f2c0ad435dfe5fdf64990df62bae6c4c0642332526b11a10f2",
+    "images/sel-cold_storage-04-photocopy.png": "f7dab31198e4eb8534a96877be6c22f8a7c11ea0fecc2cda52883a511160ddeb",
+    "images/sel-cold_storage-05-clean.png": "e7325dd7a1fbcdf21b5c8733d7a2eafda120f68b844ecba74be8878432afb49d",
+    "images/sel-cold_storage-05-photocopy.png": "f6c1cf1497646780b6eb7b0a7b0f05b0470ec559c8cebc2f0d13848e97836a64",
+    "images/sel-cold_storage-06-clean.png": "7a72f0479b79ff0a87aa0b6ef99b6c6ffeffb744d5ac55d8a7358530ab6b1649",
+    "images/sel-cold_storage-06-photocopy.png": "0d21e3759c9ca6610522edf7a27b483c6220920a3ad9f43a4b02240d37228282",
+    "images/sel-cold_storage-07-clean.png": "193237e7f075feb1b0ad0517d2017f0e198dc9c0f0826d136265e68aa873912e",
+    "images/sel-cold_storage-07-photocopy.png": "eb70d8a067de29500a7150d31d85d89063cf94b4c43e55cbfd6189e0f1fd5403",
+    "images/sel-cold_storage-08-clean.png": "9cce9bcd6b3b50c0977153feca04b4ce7c489177cfc6446f4526f6411798a2cf",
+    "images/sel-cold_storage-08-photocopy.png": "6c545bf1913b7d6afb569e5c768c550be003711692e677decf1f5774961dac08",
+    "images/sel-ferry_freight-01-clean.png": "fc1877cef6826e42a2525ac7c0a4ba8d6e1bbd393489f89379d040594d6c0712",
+    "images/sel-ferry_freight-01-photocopy.png": "86405ce7bb5219a2cf49504fb1c8fdf156928ea58f3794fcbc90445ec7eef0a0",
+    "images/sel-ferry_freight-02-clean.png": "0906beb3c9ce62f60cd68e3a99736f81fe928c16f2e22638a145d3f02abb43ba",
+    "images/sel-ferry_freight-02-photocopy.png": "fe40e946e4c3d55cb5fc2d8829aba1418227edb76c853edad677f975314323aa",
+    "images/sel-ferry_freight-03-clean.png": "fe4b010bcf34c69702c77f562d08ff6acd4102a5d47a6719baee0ac8a9dcb161",
+    "images/sel-ferry_freight-03-photocopy.png": "348465f71322ae836b990f161faa99a0923494d7106eb03f0fbf1498e70219e0",
+    "images/sel-ferry_freight-04-clean.png": "aef7d2506c49c3413e23c97aae1504249ddf907cbc824ad09cae6d2fc91b9049",
+    "images/sel-ferry_freight-04-photocopy.png": "ac1c3891cad199147e3ab6c188d6eeed8015331f7e0ee3f149e9aede46f70450",
+    "images/sel-ferry_freight-05-clean.png": "666361c1fee70896fc3da18d3a8785aa55f8dce60496ec2ed33ec56dd9f4eabe",
+    "images/sel-ferry_freight-05-photocopy.png": "df745e9aa1414e0738bb50d483203e9c83dbe23145643331155b22ce08bd2540",
+    "images/sel-ferry_freight-06-clean.png": "7af9f7f1073958e7131e0e7893ae5156d377bfe258d9fa29c62c78dc27780509",
+    "images/sel-ferry_freight-06-photocopy.png": "04dfbf6597965c4971967957397841df490d42606651fe955ed0464da31396b5",
+    "images/sel-ferry_freight-07-clean.png": "39afb2da429860ab9b15e0fda88f3cad9f1d7f62ba7faacc44b5849cd4dc5fe4",
+    "images/sel-ferry_freight-07-photocopy.png": "e8e874a8f742d2c4cdfb4bc30d3348df77af7035479ecf8abc28069beaa12534",
+    "images/sel-ferry_freight-08-clean.png": "763eb9d4ed836caef0d0fc241261b712b596ef8bf81efb647653780309355544",
+    "images/sel-ferry_freight-08-photocopy.png": "483cd5333f920392233b4395770c7d57dc50215421ed84b2e3c0d8bae95961e2",
+    "images/sel-laboratory_accession-01-clean.png": "0e2eae077bc308cbf3e83d952e52229e327225848af20d0a0166aa8da7cca4da",
+    "images/sel-laboratory_accession-01-photocopy.png": "4f2725d437953f11022dd53306a8324e03e0a68f25efe58cbc2aa90e7363f694",
+    "images/sel-laboratory_accession-02-clean.png": "3d51a78d8d46147e040447ee846e30f6c306c5405b43b1ee5349a081e5675779",
+    "images/sel-laboratory_accession-02-photocopy.png": "e963fd8256dba4d36189fe1ec9dfcb2161f17c8c5481fc418ac24076e8daa1ea",
+    "images/sel-laboratory_accession-03-clean.png": "d8674b2937ab6d660fefac51d97d264d16f11cea6c023ae2d3a62eb280b99fa3",
+    "images/sel-laboratory_accession-03-photocopy.png": "3ef1fa6c0bc76491f5643d83044d2a3478fbfe71bc3b28683018b7d9f14296f6",
+    "images/sel-laboratory_accession-04-clean.png": "94347492906d6f0a2c43ed2bed40830a4653ce0af42a96d1e3dcc217bb309bd6",
+    "images/sel-laboratory_accession-04-photocopy.png": "68467a815923aa32e843c089dcc6300b06a30f8c19bc62472154ac5d7480a353",
+    "images/sel-laboratory_accession-05-clean.png": "5ede8b86318b8a8fefccafcf7ac7888001a5198edafc1d74a45a566092542f3c",
+    "images/sel-laboratory_accession-05-photocopy.png": "d26b3ff459c33b054d950a066631ca19a8e1434412041f972e005553ad477215",
+    "images/sel-laboratory_accession-06-clean.png": "08a2872f77cca525cfd675c56c2a55be1a6e0e2cf2d62c5a7837d77857a73373",
+    "images/sel-laboratory_accession-06-photocopy.png": "315f168f74d62de3782940638967608474ecb70a3317f6361662e4e4cb76b1a9",
+    "images/sel-laboratory_accession-07-clean.png": "b6df6635335fdf8cd8d4930e87a308e33159c3f69ffdac5838b01b8a430aefc6",
+    "images/sel-laboratory_accession-07-photocopy.png": "3dba6c7fa70d92e4aa93c4cd7228bc7b82232f26469abb49c6c8451493d2b7c1",
+    "images/sel-laboratory_accession-08-clean.png": "1194cc7a645e4a1d072adb4aa1c1c3cb29d44ab87902fcb07d7a800687b19898",
+    "images/sel-laboratory_accession-08-photocopy.png": "469f603eaf345d9ca9b971ce78a31a7da8cb7b351a1e471e9321cd1f6614b638",
+    "images/sel-theatre_admission-01-clean.png": "562c07df42cd216e6791810fa13de0bdf8b5b61336ab2b4f18751d67eb889c7d",
+    "images/sel-theatre_admission-01-photocopy.png": "4b39c6fe7fee667b61c45f6998cb5b1fc6260da53a95466de318c8826e657261",
+    "images/sel-theatre_admission-02-clean.png": "83b291e45eea1fa9ac413392d73e96d997d9c6ebcf51f61f7fd00f63e133fed0",
+    "images/sel-theatre_admission-02-photocopy.png": "48ecaf203a514381d10637dfa99886be97978b1026a720321ee59828ad0bf3a9",
+    "images/sel-theatre_admission-03-clean.png": "b5c48b0b9306305ea4a800126cc52deddfb8fabb85aa216c86d53168cdfb1e30",
+    "images/sel-theatre_admission-03-photocopy.png": "3f2997a4ce1eedace94e3b92de67763c8c20fdf409e14c02d4798850a07afd5c",
+    "images/sel-theatre_admission-04-clean.png": "7c5351557a80fa9ca75387b10f064d1d936a46ea31aef907148d9c8d18c9f57e",
+    "images/sel-theatre_admission-04-photocopy.png": "14e6ceb14ec73b7598241dc82cb27c3b091a340a4186fab3dbb5ad39ec1d3ce8",
+    "images/sel-theatre_admission-05-clean.png": "243425675f9234f20f621ebe285d9fd752fba77bd35d647a0b8afae84ff2e41f",
+    "images/sel-theatre_admission-05-photocopy.png": "28921d3d1ebedea0f7861b7e570c3013bcf65e028dfd52df71039614af3da237",
+    "images/sel-theatre_admission-06-clean.png": "41deb7bb300c0f7e3704a399a8ab49154ca7e5edf2fe326ba758ae2ae3165f5d",
+    "images/sel-theatre_admission-06-photocopy.png": "2fe5386fd5a40b938ab51954bcda35c5fce07f35794de61c8c3485b988244cc0",
+    "images/sel-theatre_admission-07-clean.png": "da930bb00c65569a266d83b8c03a3f5a9366c33847bc402cb5bfb0bb4dc4032b",
+    "images/sel-theatre_admission-07-photocopy.png": "3c74231958e6bca165fbcba5994244959c21a0a53c7018125b953c6d2fd8bb10",
+    "images/sel-theatre_admission-08-clean.png": "c2009c3f6c770eee68130562e0e1131de5ee86e259b3b7933f7a0a75acc653a7",
+    "images/sel-theatre_admission-08-photocopy.png": "81c86cf54762bd19aefd0350a74bb3933bb31af29c51a14daf833f9c12843cb8"
+  },
+  "audit": {
+    "legacy_revision": "512ef31c768cdb50e27048acbd967d87d3c9fc4c",
+    "legacy_manifest_sha256": {
+      "data/manifest.json": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+      "demo/showcase.json": "83268ad3fbc5d05f8a14e822e102c221640190d9c584ac176a9b370bedc4b8dd",
+      "experiments/columns/corpus/test.json": "46fac1a9055f417355602f342e73d3f6669267b8fc7ad18bd2f52e690aee1f21",
+      "experiments/columns/corpus/train.json": "faf412b5caebe803582033719323c1d801984e5db738cd1781fbd6731e2165a0",
+      "experiments/columns/corpus/val.json": "4cc228c928f2ef11f90032c4d6219a93bb3ea2e0f4189b95411e75e0b54feddd",
+      "experiments/external/references.json": "424a3cbdcc018c5b81b09e6b127f146e404a4b516984ae64790f458e0d64557d",
+      "experiments/transfer/image_hashes.json": "5a21fbb6975b05a9acd059f930fe03ae0eef2daa82c9a7575d704398b18a74a1",
+      "experiments/transfer/references.json": "295f37938672a9bb33a86b154bac72bc7de6f3ea0e0692d315c21bf4f4d6f057",
+      "experiments/unseen_forms/manifest.json": "2b0eb0463a7e735464872ead47ad0ce0263cfe042c44af2cb3780d56f6725813"
+    },
+    "tracked_legacy_raster_files": 579,
+    "unique_legacy_raster_hashes": 527,
+    "public_photo_hashes": 20,
+    "public_date_amount_pairs": 17,
+    "overlap_counts": {
+      "test / data/manifest.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / experiments/unseen_forms/manifest.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / experiments/columns/corpus/train.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / experiments/columns/corpus/val.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / experiments/columns/corpus/test.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / demo/showcase.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "test / legacy image and public references": {
+        "legacy_raster_sha256": 0,
+        "public_reference_sha256": 0,
+        "public_date_amount": 0
+      },
+      "blind / data/manifest.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / experiments/unseen_forms/manifest.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / experiments/columns/corpus/train.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / experiments/columns/corpus/val.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / experiments/columns/corpus/test.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / demo/showcase.json": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / test": {
+        "page_id": 0,
+        "document_id": 0,
+        "family_or_template": 0,
+        "transaction_fields": 0,
+        "issuer_and_date": 0
+      },
+      "blind / legacy image and public references": {
+        "legacy_raster_sha256": 0,
+        "public_reference_sha256": 0,
+        "public_date_amount": 0
+      }
+    }
+  }
+}

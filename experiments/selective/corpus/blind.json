@@ -1,0 +1,131 @@
+[
+  {
+    "id": "sel-music_binding-01-clean",
+    "document": "sel-music_binding-01",
+    "family": "music_binding",
+    "columns": 1,
+    "split": "blind",
+    "quality": "clean",
+    "image": "blind/exercise.png",
+    "width": 758,
+    "height": 707,
+    "fields": {
+      "issuer": "잎새담악보공방",
+      "date": "2030-02-01",
+      "amount": "34880"
+    },
+    "null_reasons": {},
+    "regions": [
+      {
+        "text": "악보 제본 수납 확인서",
+        "box": [
+          41,
+          39,
+          333,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "발행처  잎새담악보공방",
+        "box": [
+          42,
+          104,
+          283,
+          129
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "최종 결제금액  34,880원",
+        "box": [
+          64,
+          199,
+          357,
+          230
+        ],
+        "role": "field",
+        "field": "amount"
+      },
+      {
+        "text": "발행일  2030-02-01",
+        "box": [
+          43,
+          302,
+          226,
+          324
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "납품 예정일  2030-02-11",
+        "box": [
+          43,
+          355,
+          273,
+          377
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "주문처  연두기획",
+        "box": [
+          43,
+          410,
+          194,
+          432
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "담당자  한지호",
+        "box": [
+          416,
+          410,
+          547,
+          432
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "제본 소계  35,580원",
+        "box": [
+          43,
+          514,
+          227,
+          538
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "묶음 할인  700원",
+        "box": [
+          43,
+          569,
+          197,
+          591
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "견본 보증금  6,100원",
+        "box": [
+          43,
+          626,
+          235,
+          650
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  }
+]
