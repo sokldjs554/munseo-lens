@@ -90,4 +90,6 @@ python tests/browser_columns.py --output /tmp/columns-browser-checks
 
 [PC 첫 화면](columns-checks/discovery-1440.png) · [모바일 첫 화면](columns-checks/discovery-390.png) · [오답 근거 화면](columns-checks/heldout-field-evidence.png) · [PC·모바일 실측](columns-checks/browser.json)
 
+최종 검수에서 pytest 45개와 하위 검사 414개가 통과했다. Chromium 1440×900, 390×844, 360×640으로 첫 사례→네 조건→미학습 결과를 따라갔다. 원본 상자 위치, 확대, 보류·오답, 조건 변경 뒤 늦은 응답, 실제 서버 응답과 저장값 일치, 오프라인 원시 결과 열기를 확인했다. 제공하는 Git 번들은 `git clone -b research/two-column-generalization munseo-columns-review.bundle munseo-review`로 복원할 수 있다.
+
 **수행 주체.** 사용자가 지원 직무, 두 열 양식 일반화라는 연구 주제, 첫 화면을 오답 진단으로 시작하는 방향, 비공개 검토 조건을 정했다. Codex가 데이터 생성·주석, 실험 설계, 학습·추론·채점, 구현, 문서화와 브라우저 검증을 수행했다. 실물 라벨러의 독립 검수와 실제 모바일 기기 시험은 이번 범위에 포함되지 않았다.
