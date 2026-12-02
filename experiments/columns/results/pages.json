@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "cx-laundry-01-clean",
+    "document": "cx-laundry-01",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "초록세탁소",
+      "date": "2028-07-27",
+      "amount": "43000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-01-low_res",
+    "document": "cx-laundry-01",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "초록세탁소",
+      "date": "2028-07-27",
+      "amount": "43000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-02-clean",
+    "document": "cx-laundry-02",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "자작세탁소",
+      "date": "2028-07-29",
+      "amount": "34200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-02-low_res",
+    "document": "cx-laundry-02",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "자작세탁소",
+      "date": "2028-07-29",
+      "amount": "34200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "wrong",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "wrong",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-03-clean",
+    "document": "cx-laundry-03",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "잔솔세탁소",
+      "date": "2028-07-31",
+      "amount": "45600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-03-low_res",
+    "document": "cx-laundry-03",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "잔솔세탁소",
+      "date": "2028-07-31",
+      "amount": "45600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-04-clean",
+    "document": "cx-laundry-04",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "이음세탁소",
+      "date": "2028-08-02",
+      "amount": "16200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-04-low_res",
+    "document": "cx-laundry-04",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "이음세탁소",
+      "date": "2028-08-02",
+      "amount": "16200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-05-clean",
+    "document": "cx-laundry-05",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루세탁소",
+      "date": "2028-08-04",
+      "amount": "31200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-05-low_res",
+    "document": "cx-laundry-05",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루세탁소",
+      "date": "2028-08-04",
+      "amount": "31200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-06-clean",
+    "document": "cx-laundry-06",
+    "template": "laundry",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "사월세탁소",
+      "date": "2028-08-06",
+      "amount": "27300"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-laundry-06-low_res",
+    "document": "cx-laundry-06",
+    "template": "laundry",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "사월세탁소",
+      "date": "2028-08-06",
+      "amount": "27300"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "document": "cx-rental-01",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "초록대여점",
+      "date": "2028-08-30",
+      "amount": "50000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "document": "cx-rental-01",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "초록대여점",
+      "date": "2028-08-30",
+      "amount": "50000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "document": "cx-rental-02",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "자작대여점",
+      "date": "2028-09-01",
+      "amount": "49600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "document": "cx-rental-02",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "자작대여점",
+      "date": "2028-09-01",
+      "amount": "49600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "document": "cx-rental-03",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "잔솔대여점",
+      "date": "2028-09-03",
+      "amount": "36600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "document": "cx-rental-03",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "잔솔대여점",
+      "date": "2028-09-03",
+      "amount": "36600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "document": "cx-rental-04",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "이음대여점",
+      "date": "2028-09-05",
+      "amount": "37600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "document": "cx-rental-04",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "이음대여점",
+      "date": "2028-09-05",
+      "amount": "37600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "wrong",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "wrong",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "document": "cx-rental-05",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "마루대여점",
+      "date": "2028-09-07",
+      "amount": "45400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "document": "cx-rental-05",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "마루대여점",
+      "date": "2028-09-07",
+      "amount": "45400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "document": "cx-rental-06",
+    "template": "rental",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "사월대여점",
+      "date": "2028-09-09",
+      "amount": "28100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "document": "cx-rental-06",
+    "template": "rental",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "사월대여점",
+      "date": "2028-09-09",
+      "amount": "28100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "document": "cx-printing-01",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "초록인쇄소",
+      "date": "2028-10-03",
+      "amount": "22500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "document": "cx-printing-01",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "초록인쇄소",
+      "date": "2028-10-03",
+      "amount": "22500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "document": "cx-printing-02",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "자작인쇄소",
+      "date": "2028-10-05",
+      "amount": "48800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "document": "cx-printing-02",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "자작인쇄소",
+      "date": "2028-10-05",
+      "amount": "48800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "document": "cx-printing-03",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "잔솔인쇄소",
+      "date": "2028-10-07",
+      "amount": "33400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "document": "cx-printing-03",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "잔솔인쇄소",
+      "date": "2028-10-07",
+      "amount": "33400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "document": "cx-printing-04",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "이음인쇄소",
+      "date": "2028-10-09",
+      "amount": "46100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "document": "cx-printing-04",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "이음인쇄소",
+      "date": "2028-10-09",
+      "amount": "46100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "document": "cx-printing-05",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "마루인쇄소",
+      "date": "2028-10-11",
+      "amount": "28800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "document": "cx-printing-05",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "마루인쇄소",
+      "date": "2028-10-11",
+      "amount": "28800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "document": "cx-printing-06",
+    "template": "printing",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "사월인쇄소",
+      "date": "2028-10-13",
+      "amount": "27700"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "document": "cx-printing-06",
+    "template": "printing",
+    "quality": "low_res",
+    "columns": 2,
+    "fields": {
+      "issuer": "사월인쇄소",
+      "date": "2028-10-13",
+      "amount": "27700"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  }
+]

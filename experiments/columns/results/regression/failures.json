@@ -1,0 +1,2288 @@
+[
+  {
+    "id": "test-receipt-000",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "누리서림",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-000",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "누리서림",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-000",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "누리서림",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-000",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "누리서림",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-001",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "바람문방",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-001",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "바람문방",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer"
+    ]
+  },
+  {
+    "id": "test-receipt-004",
+    "method": "baseline",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "18600",
+    "returned": "1500",
+    "source": "rule",
+    "evidence": {
+      "index": 5,
+      "text": "합계 1 500원",
+      "role": "total",
+      "box": [
+        31,
+        302,
+        190,
+        327
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-004",
+    "method": "both",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "18600",
+    "returned": "1500",
+    "source": "rule",
+    "evidence": {
+      "index": 5,
+      "text": "합계 1 500원",
+      "role": "total",
+      "box": [
+        31,
+        302,
+        190,
+        327
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-004",
+    "method": "columns",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "18600",
+    "returned": "1500",
+    "source": "rule",
+    "evidence": {
+      "index": 5,
+      "text": "합계 1 500원",
+      "role": "total",
+      "box": [
+        31,
+        302,
+        190,
+        327
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-004",
+    "method": "data",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "18600",
+    "returned": "1500",
+    "source": "rule",
+    "evidence": {
+      "index": 5,
+      "text": "합계 1 500원",
+      "role": "total",
+      "box": [
+        31,
+        302,
+        190,
+        327
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-005",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "192100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-005",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "192100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-005",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "192100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-005",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "192100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-007",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "누리문방",
+    "returned": "누리문방        0",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 누리문방        0",
+      "role": "field",
+      "box": [
+        40,
+        96,
+        198,
+        128
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-007",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "누리문방",
+    "returned": "누리문방        0",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 누리문방        0",
+      "role": "field",
+      "box": [
+        40,
+        96,
+        198,
+        128
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-007",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "누리문방",
+    "returned": "누리문방        0",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 누리문방        0",
+      "role": "field",
+      "box": [
+        40,
+        96,
+        198,
+        128
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-007",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "누리문방",
+    "returned": "누리문방        0",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 누리문방        0",
+      "role": "field",
+      "box": [
+        40,
+        96,
+        198,
+        128
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-010",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2024-12-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-010",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2024-12-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-010",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2024-12-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-010",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2024-12-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-013",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱상점",
+    "returned": "조롱상점",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 조롱상점",
+      "role": "field",
+      "box": [
+        305,
+        92,
+        448,
+        124
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-013",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱상점",
+    "returned": "조롱상점",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 조롱상점",
+      "role": "field",
+      "box": [
+        305,
+        92,
+        448,
+        124
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-013",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱상점",
+    "returned": "조롱상점",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 조롱상점",
+      "role": "field",
+      "box": [
+        305,
+        92,
+        448,
+        124
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-013",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱상점",
+    "returned": "조롱상점",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 조롱상점",
+      "role": "field",
+      "box": [
+        305,
+        92,
+        448,
+        124
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-016",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-01-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-016",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-01-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-016",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-01-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-016",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-01-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름공방",
+    "returned": "구름공방     -ᅳ~ 으",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 구름공방     -ㅡ~ 으",
+      "role": "field",
+      "box": [
+        51,
+        95,
+        417,
+        131
+      ]
+    },
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "224500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름공방",
+    "returned": "구름공방     -ᅳ~ 으",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 구름공방     -ㅡ~ 으",
+      "role": "field",
+      "box": [
+        51,
+        95,
+        417,
+        131
+      ]
+    },
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "224500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름공방",
+    "returned": "구름공방     -ᅳ~ 으",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 구름공방     -ㅡ~ 으",
+      "role": "field",
+      "box": [
+        51,
+        95,
+        417,
+        131
+      ]
+    },
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "224500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름공방",
+    "returned": "구름공방     -ᅳ~ 으",
+    "source": "rule",
+    "evidence": {
+      "index": 0,
+      "text": "발행처 구름공방     -ㅡ~ 으",
+      "role": "field",
+      "box": [
+        51,
+        95,
+        417,
+        131
+      ]
+    },
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-019",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "224500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-receipt-021",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "다솜상회",
+    "returned": "다슴상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 다슴상회",
+      "role": "field",
+      "box": [
+        39,
+        113,
+        190,
+        137
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-021",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "다솜상회",
+    "returned": "다슴상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 다슴상회",
+      "role": "field",
+      "box": [
+        39,
+        113,
+        190,
+        137
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-021",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "다솜상회",
+    "returned": "다슴상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 다슴상회",
+      "role": "field",
+      "box": [
+        39,
+        113,
+        190,
+        137
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-021",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "다솜상회",
+    "returned": "다슴상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 다슴상회",
+      "role": "field",
+      "box": [
+        39,
+        113,
+        190,
+        137
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-022",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱문방",
+    "returned": "초롱등",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 초롱등",
+      "role": "field",
+      "box": [
+        267,
+        75,
+        395,
+        98
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-022",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱문방",
+    "returned": "초롱등",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 초롱등",
+      "role": "field",
+      "box": [
+        267,
+        75,
+        395,
+        98
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-022",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱문방",
+    "returned": "초롱등",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 초롱등",
+      "role": "field",
+      "box": [
+        267,
+        75,
+        395,
+        98
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-022",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초롱문방",
+    "returned": "초롱등",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 초롱등",
+      "role": "field",
+      "box": [
+        267,
+        75,
+        395,
+        98
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-receipt-023",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울상회",
+    "returned": "여물상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 여물상회",
+      "role": "field",
+      "box": [
+        30,
+        97,
+        182,
+        120
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "role_fallback_date"
+    ]
+  },
+  {
+    "id": "test-receipt-023",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울상회",
+    "returned": "여물상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 여물상회",
+      "role": "field",
+      "box": [
+        30,
+        97,
+        182,
+        120
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "role_fallback_date"
+    ]
+  },
+  {
+    "id": "test-receipt-023",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울상회",
+    "returned": "여물상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 여물상회",
+      "role": "field",
+      "box": [
+        30,
+        97,
+        182,
+        120
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "role_fallback_date"
+    ]
+  },
+  {
+    "id": "test-receipt-023",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울상회",
+    "returned": "여물상회",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 여물상회",
+      "role": "field",
+      "box": [
+        30,
+        97,
+        182,
+        120
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "role_fallback_date"
+    ]
+  },
+  {
+    "id": "test-invoice-000",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1166000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-000",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1166000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-000",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1166000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-000",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1166000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-001",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1095500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-001",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1095500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-001",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1095500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-001",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1095500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-08-17",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "835000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-08-17",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "835000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-08-17",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "835000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2023-08-17",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-004",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "835000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-005",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "새벽서점",
+    "returned": "새벅서점",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처 새벅서점",
+      "role": "field",
+      "box": [
+        442,
+        151,
+        601,
+        175
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-invoice-005",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "새벽서점",
+    "returned": "새벅서점",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처 새벅서점",
+      "role": "field",
+      "box": [
+        442,
+        151,
+        601,
+        175
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-invoice-005",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "새벽서점",
+    "returned": "새벅서점",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처 새벅서점",
+      "role": "field",
+      "box": [
+        442,
+        151,
+        601,
+        175
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-invoice-005",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "새벽서점",
+    "returned": "새벅서점",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처 새벅서점",
+      "role": "field",
+      "box": [
+        442,
+        151,
+        601,
+        175
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "id": "test-invoice-007",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount",
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-007",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount",
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-007",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount",
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-007",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount",
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2025-10-02",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "919000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2025-10-02",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "919000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2025-10-02",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "919000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2025-10-02",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-009",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "919000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울문방",
+    "returned": "” 울문방",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처” 울문방",
+      "role": "field",
+      "box": [
+        442,
+        154,
+        600,
+        177
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1070500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울문방",
+    "returned": "” 울문방",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처” 울문방",
+      "role": "field",
+      "box": [
+        442,
+        154,
+        600,
+        177
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1070500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울문방",
+    "returned": "” 울문방",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처” 울문방",
+      "role": "field",
+      "box": [
+        442,
+        154,
+        600,
+        177
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1070500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "여울문방",
+    "returned": "” 울문방",
+    "source": "rule",
+    "evidence": {
+      "index": 2,
+      "text": "발행처” 울문방",
+      "role": "field",
+      "box": [
+        442,
+        154,
+        600,
+        177
+      ]
+    },
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-010",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1070500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "low_confidence_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-012",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1058500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-012",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1058500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-012",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1058500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-012",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1058500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-013",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "223000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-013",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "223000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-013",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "223000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-013",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "223000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-014",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1220500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-014",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1220500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-014",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1220500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-014",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1220500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "431500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "431500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "431500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루서점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-016",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "431500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-018",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1303500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-018",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1303500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-018",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1303500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-018",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1303500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "1374500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "1374500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "1374500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "구름제작소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-019",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "1374500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-022",
+    "method": "baseline",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "1094000",
+    "returned": "1000",
+    "source": "rule",
+    "evidence": {
+      "index": 7,
+      "text": "합계 1, 000원",
+      "role": "total",
+      "box": [
+        423,
+        363,
+        605,
+        388
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-022",
+    "method": "both",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "1094000",
+    "returned": "1000",
+    "source": "rule",
+    "evidence": {
+      "index": 7,
+      "text": "합계 1, 000원",
+      "role": "total",
+      "box": [
+        423,
+        363,
+        605,
+        388
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-022",
+    "method": "columns",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "1094000",
+    "returned": "1000",
+    "source": "rule",
+    "evidence": {
+      "index": 7,
+      "text": "합계 1, 000원",
+      "role": "total",
+      "box": [
+        423,
+        363,
+        605,
+        388
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-022",
+    "method": "data",
+    "field": "amount",
+    "state": "wrong",
+    "expected": "1094000",
+    "returned": "1000",
+    "source": "rule",
+    "evidence": {
+      "index": 7,
+      "text": "합계 1, 000원",
+      "role": "total",
+      "box": [
+        423,
+        363,
+        605,
+        388
+      ]
+    },
+    "warnings": [
+      "low_confidence_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름상사",
+    "returned": "구듭상사",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 구듭상사",
+      "role": "field",
+      "box": [
+        59,
+        80,
+        219,
+        104
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "831000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름상사",
+    "returned": "구듭상사",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 구듭상사",
+      "role": "field",
+      "box": [
+        59,
+        80,
+        219,
+        104
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "831000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름상사",
+    "returned": "구듭상사",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 구듭상사",
+      "role": "field",
+      "box": [
+        59,
+        80,
+        219,
+        104
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "831000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "data",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "구름상사",
+    "returned": "구듭상사",
+    "source": "rule",
+    "evidence": {
+      "index": 1,
+      "text": "발행처 구듭상사",
+      "role": "field",
+      "box": [
+        59,
+        80,
+        219,
+        104
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "test-invoice-023",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "831000",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "role_fallback_date",
+      "missing_amount"
+    ]
+  }
+]

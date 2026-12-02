@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "test-receipt-000",
+    "document": "test-receipt-000",
+    "template": "receipt-5",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "누리서림",
+      "date": "2024-03-05",
+      "amount": "312700"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-001",
+    "document": "test-receipt-001",
+    "template": "receipt-6",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람문방",
+      "date": "2025-05-14",
+      "amount": "210000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-002",
+    "document": "test-receipt-002",
+    "template": "receipt-5",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "다솜상사",
+      "date": "2023-01-08",
+      "amount": "32200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-003",
+    "document": "test-receipt-003",
+    "template": "receipt-6",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루기획",
+      "date": "2024-06-14",
+      "amount": "265700"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-004",
+    "document": "test-receipt-004",
+    "template": "receipt-5",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람문방",
+      "date": "2023-12-29",
+      "amount": "18600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-005",
+    "document": "test-receipt-005",
+    "template": "receipt-6",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름서점",
+      "date": "2025-07-26",
+      "amount": "192100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-006",
+    "document": "test-receipt-006",
+    "template": "receipt-6",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "모래서점",
+      "date": "2024-04-30",
+      "amount": "53600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-007",
+    "document": "test-receipt-007",
+    "template": "receipt-5",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "누리문방",
+      "date": "2025-04-20",
+      "amount": "100600"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-008",
+    "document": "test-receipt-008",
+    "template": "receipt-6",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "초롱제작소",
+      "date": "2024-03-02",
+      "amount": "158100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-009",
+    "document": "test-receipt-009",
+    "template": "receipt-5",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "산들제작소",
+      "date": "2025-06-02",
+      "amount": "102700"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-010",
+    "document": "test-receipt-010",
+    "template": "receipt-6",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름상점",
+      "date": "2024-12-03",
+      "amount": "245300"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-011",
+    "document": "test-receipt-011",
+    "template": "receipt-5",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울공방",
+      "date": "2024-12-12",
+      "amount": "205400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-012",
+    "document": "test-receipt-012",
+    "template": "receipt-5",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "새벽서점",
+      "date": "2023-11-12",
+      "amount": "66000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-013",
+    "document": "test-receipt-013",
+    "template": "receipt-6",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "초롱상점",
+      "date": "2024-07-14",
+      "amount": "57000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-014",
+    "document": "test-receipt-014",
+    "template": "receipt-5",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울상점",
+      "date": "2024-02-28",
+      "amount": "209000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-015",
+    "document": "test-receipt-015",
+    "template": "receipt-6",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "새벽서림",
+      "date": "2023-03-20",
+      "amount": "135100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-016",
+    "document": "test-receipt-016",
+    "template": "receipt-5",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "모래문방",
+      "date": "2023-01-11",
+      "amount": "319200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-017",
+    "document": "test-receipt-017",
+    "template": "receipt-6",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람서림",
+      "date": "2024-07-29",
+      "amount": "127100"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-018",
+    "document": "test-receipt-018",
+    "template": "receipt-6",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "누리서림",
+      "date": "2023-07-06",
+      "amount": "93200"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-019",
+    "document": "test-receipt-019",
+    "template": "receipt-5",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름공방",
+      "date": "2025-11-16",
+      "amount": "224500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-020",
+    "document": "test-receipt-020",
+    "template": "receipt-6",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "모래상점",
+      "date": "2024-04-19",
+      "amount": "213400"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-receipt-021",
+    "document": "test-receipt-021",
+    "template": "receipt-5",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "다솜상회",
+      "date": "2023-02-08",
+      "amount": "127800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-022",
+    "document": "test-receipt-022",
+    "template": "receipt-6",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "초롱문방",
+      "date": "2025-06-13",
+      "amount": "95800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-receipt-023",
+    "document": "test-receipt-023",
+    "template": "receipt-5",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울상회",
+      "date": "2024-10-23",
+      "amount": "70800"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-000",
+    "document": "test-invoice-000",
+    "template": "invoice-5",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울공방",
+      "date": "2023-02-22",
+      "amount": "1166000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-001",
+    "document": "test-invoice-001",
+    "template": "invoice-6",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름상사",
+      "date": "2024-09-30",
+      "amount": "1095500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-002",
+    "document": "test-invoice-002",
+    "template": "invoice-5",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "초롱제작소",
+      "date": "2025-08-30",
+      "amount": "470000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-003",
+    "document": "test-invoice-003",
+    "template": "invoice-6",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "모래서점",
+      "date": "2025-05-20",
+      "amount": "620000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-004",
+    "document": "test-invoice-004",
+    "template": "invoice-5",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루제작소",
+      "date": "2023-08-17",
+      "amount": "835000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-005",
+    "document": "test-invoice-005",
+    "template": "invoice-6",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "새벽서점",
+      "date": "2025-08-19",
+      "amount": "129500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-006",
+    "document": "test-invoice-006",
+    "template": "invoice-6",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "새벽상점",
+      "date": "2025-11-03",
+      "amount": "361000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-007",
+    "document": "test-invoice-007",
+    "template": "invoice-5",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름서점",
+      "date": "2025-01-17",
+      "amount": "931000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-008",
+    "document": "test-invoice-008",
+    "template": "invoice-6",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "달빛기획",
+      "date": "2024-01-04",
+      "amount": "216000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-009",
+    "document": "test-invoice-009",
+    "template": "invoice-5",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루서점",
+      "date": "2025-10-02",
+      "amount": "919000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-010",
+    "document": "test-invoice-010",
+    "template": "invoice-6",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울문방",
+      "date": "2025-08-11",
+      "amount": "1070500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-011",
+    "document": "test-invoice-011",
+    "template": "invoice-5",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "달빛상사",
+      "date": "2025-05-27",
+      "amount": "569500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-012",
+    "document": "test-invoice-012",
+    "template": "invoice-5",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람서점",
+      "date": "2023-06-15",
+      "amount": "1058500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-013",
+    "document": "test-invoice-013",
+    "template": "invoice-6",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "여울서림",
+      "date": "2025-11-13",
+      "amount": "223000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-014",
+    "document": "test-invoice-014",
+    "template": "invoice-5",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람공방",
+      "date": "2024-12-26",
+      "amount": "1220500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-015",
+    "document": "test-invoice-015",
+    "template": "invoice-6",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람기획",
+      "date": "2024-07-27",
+      "amount": "670000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-016",
+    "document": "test-invoice-016",
+    "template": "invoice-5",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "마루서점",
+      "date": "2025-10-11",
+      "amount": "431500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-017",
+    "document": "test-invoice-017",
+    "template": "invoice-6",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "산들상점",
+      "date": "2025-03-10",
+      "amount": "335500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-018",
+    "document": "test-invoice-018",
+    "template": "invoice-6",
+    "quality": "clean",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람상점",
+      "date": "2024-02-22",
+      "amount": "1303500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-019",
+    "document": "test-invoice-019",
+    "template": "invoice-5",
+    "quality": "skew",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름제작소",
+      "date": "2024-01-11",
+      "amount": "1374500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-020",
+    "document": "test-invoice-020",
+    "template": "invoice-6",
+    "quality": "small_print",
+    "columns": 1,
+    "fields": {
+      "issuer": "바람상회",
+      "date": "2023-09-02",
+      "amount": "652500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-021",
+    "document": "test-invoice-021",
+    "template": "invoice-5",
+    "quality": "blur",
+    "columns": 1,
+    "fields": {
+      "issuer": "초롱서점",
+      "date": "2024-02-14",
+      "amount": "871500"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "exact"
+        },
+        "correct": 3,
+        "all_exact": true
+      }
+    }
+  },
+  {
+    "id": "test-invoice-022",
+    "document": "test-invoice-022",
+    "template": "invoice-6",
+    "quality": "occlusion",
+    "columns": 1,
+    "fields": {
+      "issuer": "새벽제작소",
+      "date": "2025-04-10",
+      "amount": "1094000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "exact",
+          "date": "exact",
+          "amount": "wrong"
+        },
+        "correct": 2,
+        "all_exact": false
+      }
+    }
+  },
+  {
+    "id": "test-invoice-023",
+    "document": "test-invoice-023",
+    "template": "invoice-5",
+    "quality": "low_res",
+    "columns": 1,
+    "fields": {
+      "issuer": "구름상사",
+      "date": "2023-03-15",
+      "amount": "831000"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "wrong",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      }
+    }
+  }
+]

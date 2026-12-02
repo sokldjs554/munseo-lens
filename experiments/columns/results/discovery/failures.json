@@ -1,0 +1,148 @@
+[
+  {
+    "id": "new-settlement-01-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "정원지도물류",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2027-02-16",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "46315",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "정원지도물류",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "46315",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "정원지도물류",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "46315",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "정원지도물류",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2027-02-16",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "new-settlement-01-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "46315",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "ambiguous_amount"
+    ]
+  }
+]

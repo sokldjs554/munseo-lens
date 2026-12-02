@@ -1,0 +1,52 @@
+[
+  {
+    "id": "new-settlement-01-clean",
+    "document": "new-settlement-01",
+    "template": "settlement",
+    "quality": "clean",
+    "columns": 2,
+    "fields": {
+      "issuer": "정원지도물류",
+      "date": "2027-02-16",
+      "amount": "46315"
+    },
+    "methods": {
+      "baseline": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      },
+      "both": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "columns": {
+        "states": {
+          "issuer": "held",
+          "date": "exact",
+          "amount": "held"
+        },
+        "correct": 1,
+        "all_exact": false
+      },
+      "data": {
+        "states": {
+          "issuer": "held",
+          "date": "held",
+          "amount": "held"
+        },
+        "correct": 0,
+        "all_exact": false
+      }
+    }
+  }
+]

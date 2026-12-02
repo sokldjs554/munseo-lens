@@ -1,0 +1,2687 @@
+[
+  {
+    "id": "cx-laundry-02-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "wrong",
+    "expected": "2028-07-29",
+    "returned": "2028-08-01",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "찾는 날 2028-08-01",
+      "role": "item",
+      "box": [
+        53,
+        156,
+        262,
+        181
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-laundry-02-low_res",
+    "method": "columns",
+    "field": "date",
+    "state": "wrong",
+    "expected": "2028-07-29",
+    "returned": "2028-08-01",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "찾는 날 2028-08-01",
+      "role": "item",
+      "box": [
+        53,
+        156,
+        262,
+        181
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-08-30",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-08-30",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-08-30",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-08-30",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-01",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "자작대여점",
+    "returned": "노을상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "노을상사",
+      "role": "title",
+      "box": [
+        58,
+        186,
+        170,
+        215
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-01",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-01",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "자작대여점",
+    "returned": "노을상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "노을상사",
+      "role": "title",
+      "box": [
+        58,
+        185,
+        170,
+        215
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-01",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔대여점",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 5,
+      "text": "구름상사",
+      "role": "title",
+      "box": [
+        464,
+        185,
+        577,
+        214
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔대여점",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 5,
+      "text": "구름상사",
+      "role": "title",
+      "box": [
+        464,
+        185,
+        577,
+        214
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔대여점",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 5,
+      "text": "구름상사",
+      "role": "title",
+      "box": [
+        464,
+        185,
+        577,
+        215
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔대여점",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 5,
+      "text": "구름상사",
+      "role": "title",
+      "box": [
+        464,
+        185,
+        577,
+        215
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "low_confidence_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음대여점",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "소담상사",
+      "role": "title",
+      "box": [
+        51,
+        186,
+        160,
+        214
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음대여점",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "소담상사",
+      "role": "title",
+      "box": [
+        51,
+        186,
+        160,
+        214
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음대여점",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "소담상사",
+      "role": "title",
+      "box": [
+        52,
+        186,
+        160,
+        214
+      ]
+    },
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "both",
+    "field": "date",
+    "state": "wrong",
+    "expected": "2028-09-05",
+    "returned": "2028-09-08",
+    "source": "neural",
+    "evidence": {
+      "index": 9,
+      "text": "반납일 2028-09-08",
+      "role": "total",
+      "box": [
+        456,
+        382,
+        657,
+        407
+      ]
+    },
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "37600",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음대여점",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "소담상사",
+      "role": "title",
+      "box": [
+        52,
+        186,
+        160,
+        214
+      ]
+    },
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "columns",
+    "field": "date",
+    "state": "wrong",
+    "expected": "2028-09-05",
+    "returned": "2028-09-08",
+    "source": "neural",
+    "evidence": {
+      "index": 9,
+      "text": "반납일 2028-09-08",
+      "role": "total",
+      "box": [
+        456,
+        382,
+        657,
+        407
+      ]
+    },
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "37600",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루대여점",
+    "returned": "대여엄체",
+    "source": "neural",
+    "evidence": {
+      "index": 1,
+      "text": "대여 엄체",
+      "role": "field",
+      "box": [
+        52,
+        142,
+        136,
+        163
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루대여점",
+    "returned": "대여엄체",
+    "source": "neural",
+    "evidence": {
+      "index": 1,
+      "text": "대여 엄체",
+      "role": "field",
+      "box": [
+        52,
+        142,
+        136,
+        163
+      ]
+    },
+    "warnings": [
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "baseline",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월대여점",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-09-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초록인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        52,
+        210,
+        180,
+        234
+      ]
+    },
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "초록인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        52,
+        210,
+        181,
+        234
+      ]
+    },
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "초록인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-03",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "22500",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "48800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "자작인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        43,
+        208,
+        176,
+        232
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "48800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "48800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "자작인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "field",
+      "box": [
+        44,
+        208,
+        176,
+        233
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "자작인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-05",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "48800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "33400",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        48,
+        206,
+        170,
+        229
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔인쇄소",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 구름상사",
+      "role": "field",
+      "box": [
+        479,
+        45,
+        638,
+        68
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "33400",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "33400",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        48,
+        206,
+        171,
+        229
+      ]
+    },
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "both",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "잔솔인쇄소",
+    "returned": "구름상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 구름상사",
+      "role": "field",
+      "box": [
+        480,
+        44,
+        638,
+        67
+      ]
+    },
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "columns",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_date",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "잔솔인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-07",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "33400",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "46100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        51,
+        204,
+        191,
+        230
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음인쇄소",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 소담상사",
+      "role": "field",
+      "box": [
+        482,
+        43,
+        665,
+        69
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "46100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "46100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        51,
+        204,
+        192,
+        231
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "이음인쇄소",
+    "returned": "소담상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 소담상사",
+      "role": "field",
+      "box": [
+        482,
+        42,
+        665,
+        69
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "이음인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-09",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "46100",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "28800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        51,
+        210,
+        179,
+        234
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루인쇄소",
+    "returned": "다온상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 다온상사",
+      "role": "field",
+      "box": [
+        483,
+        49,
+        648,
+        73
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "28800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "28800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        51,
+        210,
+        180,
+        234
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "마루인쇄소",
+    "returned": "다몬상사",
+    "source": "neural",
+    "evidence": {
+      "index": 6,
+      "text": "의뢰처 다몬상사",
+      "role": "field",
+      "box": [
+        482,
+        49,
+        649,
+        73
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "마루인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "data",
+    "field": "date",
+    "state": "held",
+    "expected": "2028-10-11",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "28800",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_date",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "사월인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        44,
+        206,
+        166,
+        229
+      ]
+    },
+    "warnings": [
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "role_fallback_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "baseline",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "baseline",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "both",
+    "field": "issuer",
+    "state": "wrong",
+    "expected": "사월인쇄소",
+    "returned": "지모조지",
+    "source": "neural",
+    "evidence": {
+      "index": 2,
+      "text": "용지 모조지",
+      "role": "item",
+      "box": [
+        44,
+        206,
+        166,
+        229
+      ]
+    },
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "both",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "columns",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "columns",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "ambiguous_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "data",
+    "field": "issuer",
+    "state": "held",
+    "expected": "사월인쇄소",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "method": "data",
+    "field": "amount",
+    "state": "held",
+    "expected": "27700",
+    "returned": null,
+    "source": "none",
+    "evidence": null,
+    "warnings": [
+      "missing_issuer",
+      "missing_amount"
+    ]
+  }
+]

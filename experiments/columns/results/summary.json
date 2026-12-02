@@ -1,0 +1,4633 @@
+{
+  "dataset": "test",
+  "protocol_sha256": "f707f52c00072c30cc7d7a77eb52c4ccebe649626cca6b923264f665e3bbc225",
+  "predictions_sha256": "aa7db0f834478c6aea07f55f3a67ba6f515d708056efae4578e940c9fad1ec43",
+  "groups": {
+    "overall": {
+      "baseline": {
+        "n": 36,
+        "cer": 0.03944954128440367,
+        "layout_f1": 0.2080745341614907,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.06896551724137931,
+          "item": 0.28771929824561404,
+          "total": 0.43902439024390244
+        },
+        "kie_em": 0.5462962962962963,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.6388888888888888,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.3055555555555556,
+        "counts": {
+          "documents": 36,
+          "chars": 3270,
+          "edits": 129,
+          "tp": 67,
+          "fp": 193,
+          "fn": 317,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 36,
+          "field_tp": 8,
+          "field_fp": 44,
+          "field_fn": 172,
+          "item_tp": 41,
+          "item_fp": 112,
+          "item_fn": 91,
+          "total_tp": 18,
+          "total_fp": 28,
+          "total_fn": 18,
+          "issuer": 12,
+          "date": 23,
+          "amount": 24,
+          "whole_document_exact": 11
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 24
+          },
+          "date": {
+            "exact": 23,
+            "wrong": 1,
+            "held": 12
+          },
+          "amount": {
+            "exact": 24,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "data": {
+        "n": 36,
+        "cer": 0.03944954128440367,
+        "layout_f1": 0.2080745341614907,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.06896551724137931,
+          "item": 0.28771929824561404,
+          "total": 0.43902439024390244
+        },
+        "kie_em": 0.46296296296296297,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.3888888888888889,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 36,
+          "chars": 3270,
+          "edits": 129,
+          "tp": 67,
+          "fp": 193,
+          "fn": 317,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 36,
+          "field_tp": 8,
+          "field_fp": 44,
+          "field_fn": 172,
+          "item_tp": 41,
+          "item_fp": 112,
+          "item_fn": 91,
+          "total_tp": 18,
+          "total_fp": 28,
+          "total_fn": 18,
+          "issuer": 12,
+          "date": 14,
+          "amount": 24,
+          "whole_document_exact": 12
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 24
+          },
+          "date": {
+            "exact": 14,
+            "wrong": 0,
+            "held": 22
+          },
+          "amount": {
+            "exact": 24,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "columns": {
+        "n": 36,
+        "cer": 0.011926605504587157,
+        "layout_f1": 0.5721716514954487,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4693140794223827,
+          "item": 0.9505703422053232,
+          "total": 0.3821656050955414
+        },
+        "kie_em": 0.75,
+        "field_em": {
+          "issuer": 0.4444444444444444,
+          "date": 0.8888888888888888,
+          "amount": 0.9166666666666666
+        },
+        "all_fields_em": 0.3611111111111111,
+        "counts": {
+          "documents": 36,
+          "chars": 3270,
+          "edits": 39,
+          "tp": 220,
+          "fp": 165,
+          "fn": 164,
+          "title_tp": 0,
+          "title_fp": 36,
+          "title_fn": 36,
+          "field_tp": 65,
+          "field_fp": 32,
+          "field_fn": 115,
+          "item_tp": 125,
+          "item_fp": 6,
+          "item_fn": 7,
+          "total_tp": 30,
+          "total_fp": 91,
+          "total_fn": 6,
+          "issuer": 16,
+          "date": 32,
+          "amount": 33,
+          "whole_document_exact": 13
+        },
+        "states": {
+          "issuer": {
+            "exact": 16,
+            "wrong": 11,
+            "held": 9
+          },
+          "date": {
+            "exact": 32,
+            "wrong": 2,
+            "held": 2
+          },
+          "amount": {
+            "exact": 33,
+            "wrong": 0,
+            "held": 3
+          }
+        }
+      },
+      "both": {
+        "n": 36,
+        "cer": 0.011926605504587157,
+        "layout_f1": 0.5721716514954487,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4693140794223827,
+          "item": 0.9505703422053232,
+          "total": 0.3821656050955414
+        },
+        "kie_em": 0.7314814814814815,
+        "field_em": {
+          "issuer": 0.3611111111111111,
+          "date": 0.9166666666666666,
+          "amount": 0.9166666666666666
+        },
+        "all_fields_em": 0.3611111111111111,
+        "counts": {
+          "documents": 36,
+          "chars": 3270,
+          "edits": 39,
+          "tp": 220,
+          "fp": 165,
+          "fn": 164,
+          "title_tp": 0,
+          "title_fp": 36,
+          "title_fn": 36,
+          "field_tp": 65,
+          "field_fp": 32,
+          "field_fn": 115,
+          "item_tp": 125,
+          "item_fp": 6,
+          "item_fn": 7,
+          "total_tp": 30,
+          "total_fp": 91,
+          "total_fn": 6,
+          "issuer": 13,
+          "date": 33,
+          "amount": 33,
+          "whole_document_exact": 13
+        },
+        "states": {
+          "issuer": {
+            "exact": 13,
+            "wrong": 19,
+            "held": 4
+          },
+          "date": {
+            "exact": 33,
+            "wrong": 1,
+            "held": 2
+          },
+          "amount": {
+            "exact": 33,
+            "wrong": 0,
+            "held": 3
+          }
+        }
+      }
+    },
+    "columns/1": {
+      "baseline": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 0.9722222222222222,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.9166666666666666,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.9166666666666666,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 11,
+          "amount": 12,
+          "whole_document_exact": 11
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 12
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 0.9722222222222222,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.9166666666666666,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.9166666666666666,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 11,
+          "amount": 12,
+          "whole_document_exact": 11
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "both": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 12
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "family/laundry": {
+      "baseline": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 0.9722222222222222,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.9166666666666666,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.9166666666666666,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 11,
+          "amount": 12,
+          "whole_document_exact": 11
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 12
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 0.9722222222222222,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.9166666666666666,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.9166666666666666,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 11,
+          "amount": 12,
+          "whole_document_exact": 11
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "both": {
+        "n": 12,
+        "cer": 0.01049618320610687,
+        "layout_f1": 0.4608294930875576,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.21333333333333335,
+          "item": 0.9230769230769231,
+          "total": 0.27906976744186046
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1048,
+          "edits": 11,
+          "tp": 50,
+          "fp": 59,
+          "fn": 58,
+          "title_tp": 0,
+          "title_fp": 9,
+          "title_fn": 12,
+          "field_tp": 8,
+          "field_fp": 19,
+          "field_fn": 40,
+          "item_tp": 36,
+          "item_fp": 6,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 25,
+          "total_fn": 6,
+          "issuer": 12,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 12
+        },
+        "states": {
+          "issuer": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "quality/clean": {
+      "baseline": {
+        "n": 18,
+        "cer": 0.02507645259938838,
+        "layout_f1": 0.2276923076923077,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.08547008547008547,
+          "item": 0.3194444444444444,
+          "total": 0.4186046511627907
+        },
+        "kie_em": 0.5555555555555556,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.6666666666666666,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 41,
+          "tp": 37,
+          "fp": 96,
+          "fn": 155,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 18,
+          "field_tp": 5,
+          "field_fp": 22,
+          "field_fn": 85,
+          "item_tp": 23,
+          "item_fp": 55,
+          "item_fn": 43,
+          "total_tp": 9,
+          "total_fp": 16,
+          "total_fn": 9,
+          "issuer": 6,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 6
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "data": {
+        "n": 18,
+        "cer": 0.02507645259938838,
+        "layout_f1": 0.2276923076923077,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.08547008547008547,
+          "item": 0.3194444444444444,
+          "total": 0.4186046511627907
+        },
+        "kie_em": 0.46296296296296297,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.3888888888888889,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 41,
+          "tp": 37,
+          "fp": 96,
+          "fn": 155,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 18,
+          "field_tp": 5,
+          "field_fp": 22,
+          "field_fn": 85,
+          "item_tp": 23,
+          "item_fp": 55,
+          "item_fn": 43,
+          "total_tp": 9,
+          "total_fp": 16,
+          "total_fn": 9,
+          "issuer": 6,
+          "date": 7,
+          "amount": 12,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 11
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "columns": {
+        "n": 18,
+        "cer": 0.007951070336391437,
+        "layout_f1": 0.587012987012987,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4748201438848921,
+          "item": 0.9701492537313433,
+          "total": 0.4
+        },
+        "kie_em": 0.7962962962962963,
+        "field_em": {
+          "issuer": 0.4444444444444444,
+          "date": 1.0,
+          "amount": 0.9444444444444444
+        },
+        "all_fields_em": 0.3888888888888889,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 13,
+          "tp": 113,
+          "fp": 80,
+          "fn": 79,
+          "title_tp": 0,
+          "title_fp": 19,
+          "title_fn": 18,
+          "field_tp": 33,
+          "field_fp": 16,
+          "field_fn": 57,
+          "item_tp": 65,
+          "item_fp": 3,
+          "item_fn": 1,
+          "total_tp": 15,
+          "total_fp": 42,
+          "total_fn": 3,
+          "issuer": 8,
+          "date": 18,
+          "amount": 17,
+          "whole_document_exact": 7
+        },
+        "states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 5,
+            "held": 5
+          },
+          "date": {
+            "exact": 18,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 17,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      },
+      "both": {
+        "n": 18,
+        "cer": 0.007951070336391437,
+        "layout_f1": 0.587012987012987,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4748201438848921,
+          "item": 0.9701492537313433,
+          "total": 0.4
+        },
+        "kie_em": 0.7777777777777778,
+        "field_em": {
+          "issuer": 0.3888888888888889,
+          "date": 1.0,
+          "amount": 0.9444444444444444
+        },
+        "all_fields_em": 0.3888888888888889,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 13,
+          "tp": 113,
+          "fp": 80,
+          "fn": 79,
+          "title_tp": 0,
+          "title_fp": 19,
+          "title_fn": 18,
+          "field_tp": 33,
+          "field_fp": 16,
+          "field_fn": 57,
+          "item_tp": 65,
+          "item_fp": 3,
+          "item_fn": 1,
+          "total_tp": 15,
+          "total_fp": 42,
+          "total_fn": 3,
+          "issuer": 7,
+          "date": 18,
+          "amount": 17,
+          "whole_document_exact": 7
+        },
+        "states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 9,
+            "held": 2
+          },
+          "date": {
+            "exact": 18,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 17,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      }
+    },
+    "family_quality/laundry/clean": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.007633587786259542,
+        "layout_f1": 0.47706422018348627,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.2564102564102564,
+          "item": 0.9230769230769231,
+          "total": 0.2727272727272727
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 4,
+          "tp": 26,
+          "fp": 29,
+          "fn": 28,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 6,
+          "field_tp": 5,
+          "field_fp": 10,
+          "field_fn": 19,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 13,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.007633587786259542,
+        "layout_f1": 0.47706422018348627,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.2564102564102564,
+          "item": 0.9230769230769231,
+          "total": 0.2727272727272727
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 4,
+          "tp": 26,
+          "fp": 29,
+          "fn": 28,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 6,
+          "field_tp": 5,
+          "field_fp": 10,
+          "field_fn": 19,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 13,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.007633587786259542,
+        "layout_f1": 0.47706422018348627,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.2564102564102564,
+          "item": 0.9230769230769231,
+          "total": 0.2727272727272727
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 4,
+          "tp": 26,
+          "fp": 29,
+          "fn": 28,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 6,
+          "field_tp": 5,
+          "field_fp": 10,
+          "field_fn": 19,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 13,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.007633587786259542,
+        "layout_f1": 0.47706422018348627,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.2564102564102564,
+          "item": 0.9230769230769231,
+          "total": 0.2727272727272727
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 4,
+          "tp": 26,
+          "fp": 29,
+          "fn": 28,
+          "title_tp": 0,
+          "title_fp": 3,
+          "title_fn": 6,
+          "field_tp": 5,
+          "field_fp": 10,
+          "field_fn": 19,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 13,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "quality/low_res": {
+      "baseline": {
+        "n": 18,
+        "cer": 0.05382262996941896,
+        "layout_f1": 0.18808777429467086,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.05217391304347826,
+          "item": 0.2553191489361702,
+          "total": 0.46153846153846156
+        },
+        "kie_em": 0.5370370370370371,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.6111111111111112,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.2777777777777778,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 88,
+          "tp": 30,
+          "fp": 97,
+          "fn": 162,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 18,
+          "field_tp": 3,
+          "field_fp": 22,
+          "field_fn": 87,
+          "item_tp": 18,
+          "item_fp": 57,
+          "item_fn": 48,
+          "total_tp": 9,
+          "total_fp": 12,
+          "total_fn": 9,
+          "issuer": 6,
+          "date": 11,
+          "amount": 12,
+          "whole_document_exact": 5
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 6
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "data": {
+        "n": 18,
+        "cer": 0.05382262996941896,
+        "layout_f1": 0.18808777429467086,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.05217391304347826,
+          "item": 0.2553191489361702,
+          "total": 0.46153846153846156
+        },
+        "kie_em": 0.46296296296296297,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.3888888888888889,
+          "amount": 0.6666666666666666
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 88,
+          "tp": 30,
+          "fp": 97,
+          "fn": 162,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 18,
+          "field_tp": 3,
+          "field_fp": 22,
+          "field_fn": 87,
+          "item_tp": 18,
+          "item_fp": 57,
+          "item_fn": 48,
+          "total_tp": 9,
+          "total_fp": 12,
+          "total_fn": 9,
+          "issuer": 6,
+          "date": 7,
+          "amount": 12,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 11
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "columns": {
+        "n": 18,
+        "cer": 0.015902140672782873,
+        "layout_f1": 0.5572916666666666,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.463768115942029,
+          "item": 0.9302325581395349,
+          "total": 0.36585365853658536
+        },
+        "kie_em": 0.7037037037037037,
+        "field_em": {
+          "issuer": 0.4444444444444444,
+          "date": 0.7777777777777778,
+          "amount": 0.8888888888888888
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 26,
+          "tp": 107,
+          "fp": 85,
+          "fn": 85,
+          "title_tp": 0,
+          "title_fp": 17,
+          "title_fn": 18,
+          "field_tp": 32,
+          "field_fp": 16,
+          "field_fn": 58,
+          "item_tp": 60,
+          "item_fp": 3,
+          "item_fn": 6,
+          "total_tp": 15,
+          "total_fp": 49,
+          "total_fn": 3,
+          "issuer": 8,
+          "date": 14,
+          "amount": 16,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 6,
+            "held": 4
+          },
+          "date": {
+            "exact": 14,
+            "wrong": 2,
+            "held": 2
+          },
+          "amount": {
+            "exact": 16,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "both": {
+        "n": 18,
+        "cer": 0.015902140672782873,
+        "layout_f1": 0.5572916666666666,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.463768115942029,
+          "item": 0.9302325581395349,
+          "total": 0.36585365853658536
+        },
+        "kie_em": 0.6851851851851852,
+        "field_em": {
+          "issuer": 0.3333333333333333,
+          "date": 0.8333333333333334,
+          "amount": 0.8888888888888888
+        },
+        "all_fields_em": 0.3333333333333333,
+        "counts": {
+          "documents": 18,
+          "chars": 1635,
+          "edits": 26,
+          "tp": 107,
+          "fp": 85,
+          "fn": 85,
+          "title_tp": 0,
+          "title_fp": 17,
+          "title_fn": 18,
+          "field_tp": 32,
+          "field_fp": 16,
+          "field_fn": 58,
+          "item_tp": 60,
+          "item_fp": 3,
+          "item_fn": 6,
+          "total_tp": 15,
+          "total_fp": 49,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 15,
+          "amount": 16,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 10,
+            "held": 2
+          },
+          "date": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 2
+          },
+          "amount": {
+            "exact": 16,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      }
+    },
+    "family_quality/laundry/low_res": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.013358778625954198,
+        "layout_f1": 0.4444444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.16666666666666666,
+          "item": 0.9230769230769231,
+          "total": 0.2857142857142857
+        },
+        "kie_em": 0.9444444444444444,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.8333333333333334,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.8333333333333334,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 7,
+          "tp": 24,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 6,
+          "field_tp": 3,
+          "field_fp": 9,
+          "field_fn": 21,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 12,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 5,
+          "amount": 6,
+          "whole_document_exact": 5
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.013358778625954198,
+        "layout_f1": 0.4444444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.16666666666666666,
+          "item": 0.9230769230769231,
+          "total": 0.2857142857142857
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 7,
+          "tp": 24,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 6,
+          "field_tp": 3,
+          "field_fp": 9,
+          "field_fn": 21,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 12,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.013358778625954198,
+        "layout_f1": 0.4444444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.16666666666666666,
+          "item": 0.9230769230769231,
+          "total": 0.2857142857142857
+        },
+        "kie_em": 0.9444444444444444,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 0.8333333333333334,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.8333333333333334,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 7,
+          "tp": 24,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 6,
+          "field_tp": 3,
+          "field_fp": 9,
+          "field_fn": 21,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 12,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 5,
+          "amount": 6,
+          "whole_document_exact": 5
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.013358778625954198,
+        "layout_f1": 0.4444444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.16666666666666666,
+          "item": 0.9230769230769231,
+          "total": 0.2857142857142857
+        },
+        "kie_em": 1.0,
+        "field_em": {
+          "issuer": 1.0,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 1.0,
+        "counts": {
+          "documents": 6,
+          "chars": 524,
+          "edits": 7,
+          "tp": 24,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 6,
+          "title_fn": 6,
+          "field_tp": 3,
+          "field_fp": 9,
+          "field_fn": 21,
+          "item_tp": 18,
+          "item_fp": 3,
+          "item_fn": 0,
+          "total_tp": 3,
+          "total_fp": 12,
+          "total_fn": 3,
+          "issuer": 6,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 6
+        },
+        "states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "columns/2": {
+      "baseline": {
+        "n": 24,
+        "cer": 0.05310531053105311,
+        "layout_f1": 0.07962529274004684,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.04830917874396135,
+          "total": 0.6153846153846154
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.5,
+          "amount": 0.5
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 24,
+          "chars": 2222,
+          "edits": 118,
+          "tp": 17,
+          "fp": 134,
+          "fn": 259,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 24,
+          "field_tp": 0,
+          "field_fp": 25,
+          "field_fn": 132,
+          "item_tp": 5,
+          "item_fp": 106,
+          "item_fn": 91,
+          "total_tp": 12,
+          "total_fp": 3,
+          "total_fn": 12,
+          "issuer": 0,
+          "date": 12,
+          "amount": 12,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 24
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 12
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "data": {
+        "n": 24,
+        "cer": 0.05310531053105311,
+        "layout_f1": 0.07962529274004684,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.04830917874396135,
+          "total": 0.6153846153846154
+        },
+        "kie_em": 0.19444444444444445,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.08333333333333333,
+          "amount": 0.5
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 24,
+          "chars": 2222,
+          "edits": 118,
+          "tp": 17,
+          "fp": 134,
+          "fn": 259,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 24,
+          "field_tp": 0,
+          "field_fp": 25,
+          "field_fn": 132,
+          "item_tp": 5,
+          "item_fp": 106,
+          "item_fn": 91,
+          "total_tp": 12,
+          "total_fp": 3,
+          "total_fn": 12,
+          "issuer": 0,
+          "date": 2,
+          "amount": 12,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 24
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 22
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "columns": {
+        "n": 24,
+        "cer": 0.012601260126012601,
+        "layout_f1": 0.6159420289855072,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.5643564356435643,
+          "item": 0.9621621621621622,
+          "total": 0.42105263157894735
+        },
+        "kie_em": 0.6388888888888888,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 0.875,
+          "amount": 0.875
+        },
+        "all_fields_em": 0.08333333333333333,
+        "counts": {
+          "documents": 24,
+          "chars": 2222,
+          "edits": 28,
+          "tp": 170,
+          "fp": 106,
+          "fn": 106,
+          "title_tp": 0,
+          "title_fp": 27,
+          "title_fn": 24,
+          "field_tp": 57,
+          "field_fp": 13,
+          "field_fn": 75,
+          "item_tp": 89,
+          "item_fp": 0,
+          "item_fn": 7,
+          "total_tp": 24,
+          "total_fp": 66,
+          "total_fn": 0,
+          "issuer": 4,
+          "date": 21,
+          "amount": 21,
+          "whole_document_exact": 2
+        },
+        "states": {
+          "issuer": {
+            "exact": 4,
+            "wrong": 11,
+            "held": 9
+          },
+          "date": {
+            "exact": 21,
+            "wrong": 1,
+            "held": 2
+          },
+          "amount": {
+            "exact": 21,
+            "wrong": 0,
+            "held": 3
+          }
+        }
+      },
+      "both": {
+        "n": 24,
+        "cer": 0.012601260126012601,
+        "layout_f1": 0.6159420289855072,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.5643564356435643,
+          "item": 0.9621621621621622,
+          "total": 0.42105263157894735
+        },
+        "kie_em": 0.5972222222222222,
+        "field_em": {
+          "issuer": 0.041666666666666664,
+          "date": 0.875,
+          "amount": 0.875
+        },
+        "all_fields_em": 0.041666666666666664,
+        "counts": {
+          "documents": 24,
+          "chars": 2222,
+          "edits": 28,
+          "tp": 170,
+          "fp": 106,
+          "fn": 106,
+          "title_tp": 0,
+          "title_fp": 27,
+          "title_fn": 24,
+          "field_tp": 57,
+          "field_fp": 13,
+          "field_fn": 75,
+          "item_tp": 89,
+          "item_fp": 0,
+          "item_fn": 7,
+          "total_tp": 24,
+          "total_fp": 66,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 21,
+          "amount": 21,
+          "whole_document_exact": 1
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 19,
+            "held": 4
+          },
+          "date": {
+            "exact": 21,
+            "wrong": 1,
+            "held": 2
+          },
+          "amount": {
+            "exact": 21,
+            "wrong": 0,
+            "held": 3
+          }
+        }
+      }
+    },
+    "family/rental": {
+      "baseline": {
+        "n": 12,
+        "cer": 0.010280373831775701,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1070,
+          "edits": 11,
+          "tp": 12,
+          "fp": 60,
+          "fn": 120,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 12,
+          "field_tp": 0,
+          "field_fp": 12,
+          "field_fn": 72,
+          "item_tp": 0,
+          "item_fp": 48,
+          "item_fn": 36,
+          "total_tp": 12,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 12,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 12,
+        "cer": 0.010280373831775701,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1070,
+          "edits": 11,
+          "tp": 12,
+          "fp": 60,
+          "fn": 120,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 12,
+          "field_tp": 0,
+          "field_fp": 12,
+          "field_fn": 72,
+          "item_tp": 0,
+          "item_fp": 48,
+          "item_fn": 36,
+          "total_tp": 12,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 12,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "amount": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 12,
+        "cer": 0.018691588785046728,
+        "layout_f1": 0.5303030303030303,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.42990654205607476,
+          "item": 0.9859154929577465,
+          "total": 0.5
+        },
+        "kie_em": 0.6666666666666666,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 0.9166666666666666,
+          "amount": 0.9166666666666666
+        },
+        "all_fields_em": 0.16666666666666666,
+        "counts": {
+          "documents": 12,
+          "chars": 1070,
+          "edits": 20,
+          "tp": 70,
+          "fp": 62,
+          "fn": 62,
+          "title_tp": 0,
+          "title_fp": 26,
+          "title_fn": 12,
+          "field_tp": 23,
+          "field_fp": 12,
+          "field_fn": 49,
+          "item_tp": 35,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 12,
+          "total_fp": 24,
+          "total_fn": 0,
+          "issuer": 2,
+          "date": 11,
+          "amount": 11,
+          "whole_document_exact": 2
+        },
+        "states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 5,
+            "held": 5
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      },
+      "both": {
+        "n": 12,
+        "cer": 0.018691588785046728,
+        "layout_f1": 0.5303030303030303,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.42990654205607476,
+          "item": 0.9859154929577465,
+          "total": 0.5
+        },
+        "kie_em": 0.6388888888888888,
+        "field_em": {
+          "issuer": 0.08333333333333333,
+          "date": 0.9166666666666666,
+          "amount": 0.9166666666666666
+        },
+        "all_fields_em": 0.08333333333333333,
+        "counts": {
+          "documents": 12,
+          "chars": 1070,
+          "edits": 20,
+          "tp": 70,
+          "fp": 62,
+          "fn": 62,
+          "title_tp": 0,
+          "title_fp": 26,
+          "title_fn": 12,
+          "field_tp": 23,
+          "field_fp": 12,
+          "field_fn": 49,
+          "item_tp": 35,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 12,
+          "total_fp": 24,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 11,
+          "amount": 11,
+          "whole_document_exact": 1
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 7,
+            "held": 4
+          },
+          "date": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      }
+    },
+    "family_quality/rental/clean": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.005607476635514018,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 3,
+          "tp": 6,
+          "fp": 30,
+          "fn": 60,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 36,
+          "item_tp": 0,
+          "item_fp": 24,
+          "item_fn": 18,
+          "total_tp": 6,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 6,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.005607476635514018,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 3,
+          "tp": 6,
+          "fp": 30,
+          "fn": 60,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 36,
+          "item_tp": 0,
+          "item_fp": 24,
+          "item_fn": 18,
+          "total_tp": 6,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 6,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.014953271028037384,
+        "layout_f1": 0.5151515151515151,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.38461538461538464,
+          "item": 1.0,
+          "total": 0.5217391304347826
+        },
+        "kie_em": 0.7222222222222222,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.16666666666666666,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 8,
+          "tp": 34,
+          "fp": 32,
+          "fn": 32,
+          "title_tp": 0,
+          "title_fp": 15,
+          "title_fn": 6,
+          "field_tp": 10,
+          "field_fp": 6,
+          "field_fn": 26,
+          "item_tp": 18,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 11,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 1
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 2,
+            "held": 3
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.014953271028037384,
+        "layout_f1": 0.5151515151515151,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.38461538461538464,
+          "item": 1.0,
+          "total": 0.5217391304347826
+        },
+        "kie_em": 0.7222222222222222,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 1.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.16666666666666666,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 8,
+          "tp": 34,
+          "fp": 32,
+          "fn": 32,
+          "title_tp": 0,
+          "title_fp": 15,
+          "title_fn": 6,
+          "field_tp": 10,
+          "field_fp": 6,
+          "field_fn": 26,
+          "item_tp": 18,
+          "item_fp": 0,
+          "item_fn": 0,
+          "total_tp": 6,
+          "total_fp": 11,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 6,
+          "amount": 6,
+          "whole_document_exact": 1
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 2
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "family_quality/rental/low_res": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.014953271028037384,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 8,
+          "tp": 6,
+          "fp": 30,
+          "fn": 60,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 36,
+          "item_tp": 0,
+          "item_fp": 24,
+          "item_fn": 18,
+          "total_tp": 6,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 6,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.014953271028037384,
+        "layout_f1": 0.11764705882352941,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 1.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.0,
+          "amount": 1.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 8,
+          "tp": 6,
+          "fp": 30,
+          "fn": 60,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 36,
+          "item_tp": 0,
+          "item_fp": 24,
+          "item_fn": 18,
+          "total_tp": 6,
+          "total_fp": 0,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 0,
+          "amount": 6,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.022429906542056073,
+        "layout_f1": 0.5454545454545454,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4727272727272727,
+          "item": 0.9714285714285714,
+          "total": 0.48
+        },
+        "kie_em": 0.6111111111111112,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 0.8333333333333334,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.16666666666666666,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 12,
+          "tp": 36,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 11,
+          "title_fn": 6,
+          "field_tp": 13,
+          "field_fp": 6,
+          "field_fn": 23,
+          "item_tp": 17,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 6,
+          "total_fp": 13,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 5,
+          "amount": 5,
+          "whole_document_exact": 1
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 2
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.022429906542056073,
+        "layout_f1": 0.5454545454545454,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.4727272727272727,
+          "item": 0.9714285714285714,
+          "total": 0.48
+        },
+        "kie_em": 0.5555555555555556,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.8333333333333334,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 535,
+          "edits": 12,
+          "tp": 36,
+          "fp": 30,
+          "fn": 30,
+          "title_tp": 0,
+          "title_fp": 11,
+          "title_fn": 6,
+          "field_tp": 13,
+          "field_fp": 6,
+          "field_fn": 23,
+          "item_tp": 17,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 6,
+          "total_fp": 13,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 5,
+          "amount": 5,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 4,
+            "held": 2
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 1,
+            "held": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      }
+    },
+    "family/printing": {
+      "baseline": {
+        "n": 12,
+        "cer": 0.09288194444444445,
+        "layout_f1": 0.04484304932735426,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.08130081300813008,
+          "total": 0.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 1.0,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1152,
+          "edits": 107,
+          "tp": 5,
+          "fp": 74,
+          "fn": 139,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 12,
+          "field_tp": 0,
+          "field_fp": 13,
+          "field_fn": 60,
+          "item_tp": 5,
+          "item_fp": 58,
+          "item_fn": 55,
+          "total_tp": 0,
+          "total_fp": 3,
+          "total_fn": 12,
+          "issuer": 0,
+          "date": 12,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "data": {
+        "n": 12,
+        "cer": 0.09288194444444445,
+        "layout_f1": 0.04484304932735426,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.08130081300813008,
+          "total": 0.0
+        },
+        "kie_em": 0.05555555555555555,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.16666666666666666,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1152,
+          "edits": 107,
+          "tp": 5,
+          "fp": 74,
+          "fn": 139,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 12,
+          "field_tp": 0,
+          "field_fp": 13,
+          "field_fn": 60,
+          "item_tp": 5,
+          "item_fp": 58,
+          "item_fn": 55,
+          "total_tp": 0,
+          "total_fp": 3,
+          "total_fn": 12,
+          "issuer": 0,
+          "date": 2,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 10
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "columns": {
+        "n": 12,
+        "cer": 0.006944444444444444,
+        "layout_f1": 0.6944444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.7157894736842105,
+          "item": 0.9473684210526315,
+          "total": 0.36363636363636365
+        },
+        "kie_em": 0.6111111111111112,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 0.8333333333333334,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1152,
+          "edits": 8,
+          "tp": 100,
+          "fp": 44,
+          "fn": 44,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 12,
+          "field_tp": 34,
+          "field_fp": 1,
+          "field_fn": 26,
+          "item_tp": 54,
+          "item_fp": 0,
+          "item_fn": 6,
+          "total_tp": 12,
+          "total_fp": 42,
+          "total_fn": 0,
+          "issuer": 2,
+          "date": 10,
+          "amount": 10,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 6,
+            "held": 4
+          },
+          "date": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          },
+          "amount": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "both": {
+        "n": 12,
+        "cer": 0.006944444444444444,
+        "layout_f1": 0.6944444444444444,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.7157894736842105,
+          "item": 0.9473684210526315,
+          "total": 0.36363636363636365
+        },
+        "kie_em": 0.5555555555555556,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.8333333333333334,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 12,
+          "chars": 1152,
+          "edits": 8,
+          "tp": 100,
+          "fp": 44,
+          "fn": 44,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 12,
+          "field_tp": 34,
+          "field_fp": 1,
+          "field_fn": 26,
+          "item_tp": 54,
+          "item_fp": 0,
+          "item_fn": 6,
+          "total_tp": 12,
+          "total_fp": 42,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 10,
+          "amount": 10,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 12,
+            "held": 0
+          },
+          "date": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          },
+          "amount": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      }
+    },
+    "family_quality/printing/clean": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.059027777777777776,
+        "layout_f1": 0.08771929824561403,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.15873015873015872,
+          "total": 0.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 1.0,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 34,
+          "tp": 5,
+          "fp": 37,
+          "fn": 67,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 30,
+          "item_tp": 5,
+          "item_fp": 28,
+          "item_fn": 25,
+          "total_tp": 0,
+          "total_fp": 3,
+          "total_fn": 6,
+          "issuer": 0,
+          "date": 6,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.059027777777777776,
+        "layout_f1": 0.08771929824561403,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.15873015873015872,
+          "total": 0.0
+        },
+        "kie_em": 0.05555555555555555,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.16666666666666666,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 34,
+          "tp": 5,
+          "fp": 37,
+          "fn": 67,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 6,
+          "field_fn": 30,
+          "item_tp": 5,
+          "item_fp": 28,
+          "item_fn": 25,
+          "total_tp": 0,
+          "total_fp": 3,
+          "total_fn": 6,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 5
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.001736111111111111,
+        "layout_f1": 0.7361111111111112,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.75,
+          "item": 0.9830508474576272,
+          "total": 0.4
+        },
+        "kie_em": 0.6666666666666666,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 1.0,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 1,
+          "tp": 53,
+          "fp": 19,
+          "fn": 19,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 6,
+          "field_tp": 18,
+          "field_fp": 0,
+          "field_fn": 12,
+          "item_tp": 29,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 6,
+          "total_fp": 18,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 6,
+          "amount": 5,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 2
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.001736111111111111,
+        "layout_f1": 0.7361111111111112,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.75,
+          "item": 0.9830508474576272,
+          "total": 0.4
+        },
+        "kie_em": 0.6111111111111112,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 1.0,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 1,
+          "tp": 53,
+          "fp": 19,
+          "fn": 19,
+          "title_tp": 0,
+          "title_fp": 1,
+          "title_fn": 6,
+          "field_tp": 18,
+          "field_fp": 0,
+          "field_fn": 12,
+          "item_tp": 29,
+          "item_fp": 0,
+          "item_fn": 1,
+          "total_tp": 6,
+          "total_fp": 18,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 6,
+          "amount": 5,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 6,
+            "held": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      }
+    },
+    "family_quality/printing/low_res": {
+      "baseline": {
+        "n": 6,
+        "cer": 0.1267361111111111,
+        "layout_f1": 0.0,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 0.0
+        },
+        "kie_em": 0.3333333333333333,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 1.0,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 73,
+          "tp": 0,
+          "fp": 37,
+          "fn": 72,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 7,
+          "field_fn": 30,
+          "item_tp": 0,
+          "item_fp": 30,
+          "item_fn": 30,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 6,
+          "issuer": 0,
+          "date": 6,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "data": {
+        "n": 6,
+        "cer": 0.1267361111111111,
+        "layout_f1": 0.0,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.0,
+          "item": 0.0,
+          "total": 0.0
+        },
+        "kie_em": 0.05555555555555555,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.16666666666666666,
+          "amount": 0.0
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 73,
+          "tp": 0,
+          "fp": 37,
+          "fn": 72,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 0,
+          "field_fp": 7,
+          "field_fn": 30,
+          "item_tp": 0,
+          "item_fp": 30,
+          "item_fn": 30,
+          "total_tp": 0,
+          "total_fp": 0,
+          "total_fn": 6,
+          "issuer": 0,
+          "date": 1,
+          "amount": 0,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 5
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6
+          }
+        }
+      },
+      "columns": {
+        "n": 6,
+        "cer": 0.012152777777777778,
+        "layout_f1": 0.6527777777777778,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.6808510638297872,
+          "item": 0.9090909090909091,
+          "total": 0.3333333333333333
+        },
+        "kie_em": 0.5555555555555556,
+        "field_em": {
+          "issuer": 0.16666666666666666,
+          "date": 0.6666666666666666,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 7,
+          "tp": 47,
+          "fp": 25,
+          "fn": 25,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 16,
+          "field_fp": 1,
+          "field_fn": 14,
+          "item_tp": 25,
+          "item_fp": 0,
+          "item_fn": 5,
+          "total_tp": 6,
+          "total_fp": 24,
+          "total_fn": 0,
+          "issuer": 1,
+          "date": 4,
+          "amount": 5,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 2
+          },
+          "date": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 2
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      },
+      "both": {
+        "n": 6,
+        "cer": 0.012152777777777778,
+        "layout_f1": 0.6527777777777778,
+        "layout_by_role": {
+          "title": 0.0,
+          "field": 0.6808510638297872,
+          "item": 0.9090909090909091,
+          "total": 0.3333333333333333
+        },
+        "kie_em": 0.5,
+        "field_em": {
+          "issuer": 0.0,
+          "date": 0.6666666666666666,
+          "amount": 0.8333333333333334
+        },
+        "all_fields_em": 0.0,
+        "counts": {
+          "documents": 6,
+          "chars": 576,
+          "edits": 7,
+          "tp": 47,
+          "fp": 25,
+          "fn": 25,
+          "title_tp": 0,
+          "title_fp": 0,
+          "title_fn": 6,
+          "field_tp": 16,
+          "field_fp": 1,
+          "field_fn": 14,
+          "item_tp": 25,
+          "item_fp": 0,
+          "item_fn": 5,
+          "total_tp": 6,
+          "total_fp": 24,
+          "total_fn": 0,
+          "issuer": 0,
+          "date": 4,
+          "amount": 5,
+          "whole_document_exact": 0
+        },
+        "states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 6,
+            "held": 0
+          },
+          "date": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 2
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1
+          }
+        }
+      }
+    }
+  },
+  "transitions": {
+    "baseline_to_data": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 24
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 13,
+          "wrong": 0,
+          "held": 10
+        },
+        "wrong": {
+          "exact": 1,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 12
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 24,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 12
+        }
+      }
+    },
+    "baseline_to_columns": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 4,
+          "wrong": 11,
+          "held": 9
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 21,
+          "wrong": 0,
+          "held": 2
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 1,
+          "held": 0
+        },
+        "held": {
+          "exact": 11,
+          "wrong": 1,
+          "held": 0
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 23,
+          "wrong": 0,
+          "held": 1
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 10,
+          "wrong": 0,
+          "held": 2
+        }
+      }
+    },
+    "baseline_to_both": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 1,
+          "wrong": 19,
+          "held": 4
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 21,
+          "wrong": 0,
+          "held": 2
+        },
+        "wrong": {
+          "exact": 1,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 11,
+          "wrong": 1,
+          "held": 0
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 23,
+          "wrong": 0,
+          "held": 1
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 10,
+          "wrong": 0,
+          "held": 2
+        }
+      }
+    },
+    "data_to_columns": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 4,
+          "wrong": 11,
+          "held": 9
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 13,
+          "wrong": 1,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 19,
+          "wrong": 1,
+          "held": 2
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 23,
+          "wrong": 0,
+          "held": 1
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 10,
+          "wrong": 0,
+          "held": 2
+        }
+      }
+    },
+    "data_to_both": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 1,
+          "wrong": 19,
+          "held": 4
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 14,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 19,
+          "wrong": 1,
+          "held": 2
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 23,
+          "wrong": 0,
+          "held": 1
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 10,
+          "wrong": 0,
+          "held": 2
+        }
+      }
+    },
+    "columns_to_both": {
+      "issuer": {
+        "exact": {
+          "exact": 12,
+          "wrong": 4,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 11,
+          "held": 0
+        },
+        "held": {
+          "exact": 1,
+          "wrong": 4,
+          "held": 4
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 32,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 1,
+          "wrong": 1,
+          "held": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 2
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 33,
+          "wrong": 0,
+          "held": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 3
+        }
+      }
+    }
+  },
+  "paired": {
+    "data_minus_baseline": {
+      "delta": -0.08333333333333333,
+      "ci95": [
+        -0.1111111111111111,
+        -0.037037037037037035
+      ],
+      "transactions": {
+        "improved": 1,
+        "tied": 12,
+        "declined": 5
+      }
+    },
+    "columns_minus_baseline": {
+      "delta": 0.2037037037037037,
+      "ci95": [
+        0.14814814814814814,
+        0.25925925925925924
+      ],
+      "transactions": {
+        "improved": 11,
+        "tied": 7,
+        "declined": 0
+      }
+    },
+    "columns_minus_data": {
+      "delta": 0.28703703703703703,
+      "ci95": [
+        0.21296296296296297,
+        0.35185185185185186
+      ],
+      "transactions": {
+        "improved": 11,
+        "tied": 6,
+        "declined": 1
+      }
+    },
+    "both_minus_baseline": {
+      "delta": 0.18518518518518517,
+      "ci95": [
+        0.12962962962962962,
+        0.24074074074074073
+      ],
+      "transactions": {
+        "improved": 11,
+        "tied": 7,
+        "declined": 0
+      }
+    },
+    "both_minus_data": {
+      "delta": 0.26851851851851855,
+      "ci95": [
+        0.2037037037037037,
+        0.3333333333333333
+      ],
+      "transactions": {
+        "improved": 11,
+        "tied": 7,
+        "declined": 0
+      }
+    },
+    "both_minus_columns": {
+      "delta": -0.018518518518518517,
+      "ci95": [
+        -0.07407407407407407,
+        0.027777777777777776
+      ],
+      "transactions": {
+        "improved": 2,
+        "tied": 14,
+        "declined": 2
+      }
+    },
+    "data_main": {
+      "delta": -0.05092592592592592,
+      "ci95": [
+        -0.08796296296296297,
+        -0.013888888888888888
+      ],
+      "transactions": {
+        "improved": 2,
+        "tied": 10,
+        "declined": 6
+      }
+    },
+    "columns_main": {
+      "delta": 0.2361111111111111,
+      "ci95": [
+        0.18055555555555555,
+        0.2824074074074074
+      ],
+      "transactions": {
+        "improved": 11,
+        "tied": 7,
+        "declined": 0
+      }
+    },
+    "interaction": {
+      "delta": 0.06481481481481481,
+      "ci95": [
+        0.0,
+        0.12037037037037036
+      ],
+      "transactions": {
+        "improved": 5,
+        "tied": 12,
+        "declined": 1
+      }
+    }
+  },
+  "paired_by_columns": {
+    "1": {
+      "data_minus_baseline": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 5,
+          "declined": 0
+        }
+      },
+      "columns_minus_baseline": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 6,
+          "declined": 0
+        }
+      },
+      "columns_minus_data": {
+        "delta": -0.027777777777777776,
+        "ci95": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 5,
+          "declined": 1
+        }
+      },
+      "both_minus_baseline": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 5,
+          "declined": 0
+        }
+      },
+      "both_minus_data": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 6,
+          "declined": 0
+        }
+      },
+      "both_minus_columns": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 5,
+          "declined": 0
+        }
+      },
+      "data_main": {
+        "delta": 0.027777777777777776,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 5,
+          "declined": 0
+        }
+      },
+      "columns_main": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 6,
+          "declined": 0
+        }
+      },
+      "interaction": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 6,
+          "declined": 0
+        }
+      }
+    },
+    "2": {
+      "data_minus_baseline": {
+        "delta": -0.1388888888888889,
+        "ci95": [
+          -0.16666666666666666,
+          -0.08333333333333333
+        ],
+        "transactions": {
+          "improved": 0,
+          "tied": 7,
+          "declined": 5
+        }
+      },
+      "columns_minus_baseline": {
+        "delta": 0.3055555555555556,
+        "ci95": [
+          0.2222222222222222,
+          0.3888888888888889
+        ],
+        "transactions": {
+          "improved": 11,
+          "tied": 1,
+          "declined": 0
+        }
+      },
+      "columns_minus_data": {
+        "delta": 0.4444444444444444,
+        "ci95": [
+          0.3333333333333333,
+          0.5416666666666666
+        ],
+        "transactions": {
+          "improved": 11,
+          "tied": 1,
+          "declined": 0
+        }
+      },
+      "both_minus_baseline": {
+        "delta": 0.2638888888888889,
+        "ci95": [
+          0.18055555555555555,
+          0.3333333333333333
+        ],
+        "transactions": {
+          "improved": 10,
+          "tied": 2,
+          "declined": 0
+        }
+      },
+      "both_minus_data": {
+        "delta": 0.4027777777777778,
+        "ci95": [
+          0.3055555555555556,
+          0.5
+        ],
+        "transactions": {
+          "improved": 11,
+          "tied": 1,
+          "declined": 0
+        }
+      },
+      "both_minus_columns": {
+        "delta": -0.041666666666666664,
+        "ci95": [
+          -0.125,
+          0.027777777777777776
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 9,
+          "declined": 2
+        }
+      },
+      "data_main": {
+        "delta": -0.09027777777777778,
+        "ci95": [
+          -0.1388888888888889,
+          -0.041666666666666664
+        ],
+        "transactions": {
+          "improved": 1,
+          "tied": 5,
+          "declined": 6
+        }
+      },
+      "columns_main": {
+        "delta": 0.3541666666666667,
+        "ci95": [
+          0.2708333333333333,
+          0.4305555555555556
+        ],
+        "transactions": {
+          "improved": 11,
+          "tied": 1,
+          "declined": 0
+        }
+      },
+      "interaction": {
+        "delta": 0.09722222222222222,
+        "ci95": [
+          0.0,
+          0.18055555555555555
+        ],
+        "transactions": {
+          "improved": 5,
+          "tied": 6,
+          "declined": 1
+        }
+      }
+    }
+  },
+  "transitions_by_columns": {
+    "1": {
+      "baseline_to_data": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "baseline_to_columns": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "baseline_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data_to_columns": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "data_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      },
+      "columns_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          }
+        }
+      }
+    },
+    "2": {
+      "baseline_to_data": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 24
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 10
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12
+          }
+        }
+      },
+      "baseline_to_columns": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 4,
+            "wrong": 11,
+            "held": 9
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "baseline_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 1,
+            "wrong": 19,
+            "held": 4
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 11,
+            "wrong": 1,
+            "held": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "data_to_columns": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 4,
+            "wrong": 11,
+            "held": 9
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 19,
+            "wrong": 1,
+            "held": 2
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "data_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 1,
+            "wrong": 19,
+            "held": 4
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 19,
+            "wrong": 1,
+            "held": 2
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 2
+          }
+        }
+      },
+      "columns_to_both": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 4,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 11,
+            "held": 0
+          },
+          "held": {
+            "exact": 1,
+            "wrong": 4,
+            "held": 4
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 21,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 21,
+            "wrong": 0,
+            "held": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 3
+          }
+        }
+      }
+    }
+  }
+}
