@@ -1,0 +1,22 @@
+{
+  "design_version": 1,
+  "legacy_revision": "512ef31c768cdb50e27048acbd967d87d3c9fc4c",
+  "purpose": "Challenge selective field extraction on original Korean synthetic transactions. Construct corpus without consulting extractor code, running OCR or viewing predictions.",
+  "evaluation_families": {
+    "theatre_admission": "One-column admission settlement slip with a detachable accounting section.",
+    "laboratory_accession": "Narrow specimen intake rail and wide laboratory billing panel.",
+    "cold_storage": "Charge ledger on the left and a warehouse release docket on the right.",
+    "ferry_freight": "Parallel boat freight handover and carrier copies below a shared masthead."
+  },
+  "sample_design": "Eight distinct transactions per evaluation family. Render clean and degraded photocopy conditions of every transaction. Fixed consecutive transaction indices, no exclusion, substitution or OCR-driven editing. Blind exercise uses one additional transaction, layout and image outside evaluation.",
+  "transaction_seed": 469811,
+  "null_design": "Within each evaluation family, the third transaction lacks a payable amount pending additional charges. The seventh presents two alternative charges without a selected option. All other evaluation transactions show an explicit final payment. Never derive missing gold from other amounts. Every document contains a named issuer, an issue date, another organization, a second date, a subtotal, a discount and a separate monetary distractor.",
+  "definitions": {
+    "issuer": "Business issuing the settlement slip, normalized as its printed name without the role label.",
+    "date": "Date the transaction document was issued, normalized to YYYY-MM-DD.",
+    "amount": "Explicit, unambiguous final payable amount for this transaction in integer KRW as an ASCII digit string. Null if no single supported numeric payment exists."
+  },
+  "quality_recipe": "Identical page geometry. Photocopies undergo deterministic downsampling, blur, contrast loss and JPEG compression, then lossless PNG storage. Boxes stay in original page coordinates. No physical-camera or real-world transfer claim.",
+  "audit": "Compare test and blind partitions, the legacy base manifest, unseen form manifest and all three existing column corpus splits for repeated layout identities, document IDs, issuer/date/amount transaction signatures and image hashes. Compare hashes against all tracked legacy rasters plus public and historical hash references. Hash generator, manifests, fonts, design and every sealed image. Exclude blind exercise from aggregate scoring.",
+  "maintenance": "Seal design before rendering. Treat corpus and annotations as immutable after inference. Any future changes require a new study."
+}
