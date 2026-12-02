@@ -1,0 +1,4910 @@
+[
+  {
+    "id": "cx-laundry-01-clean",
+    "document": "cx-laundry-01",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-01-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          53,
+          29,
+          264,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028/07/27",
+        "box": [
+          44,
+          99,
+          251,
+          128
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-07-30",
+        "box": [
+          44,
+          148,
+          256,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   38,600원",
+        "box": [
+          51,
+          242,
+          268,
+          271
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   5,200원",
+        "box": [
+          51,
+          293,
+          254,
+          322
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          51,
+          344,
+          180,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 43,000원",
+        "box": [
+          48,
+          435,
+          293,
+          470
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 초록세탁소",
+        "box": [
+          44,
+          548,
+          237,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 616924",
+        "box": [
+          44,
+          618,
+          172,
+          639
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "초록세탁소",
+      "date": "2028-07-27",
+      "amount": "43000"
+    }
+  },
+  {
+    "id": "cx-laundry-01-low_res",
+    "document": "cx-laundry-01",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-01-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          53,
+          29,
+          264,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028/07/27",
+        "box": [
+          44,
+          99,
+          251,
+          128
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-07-30",
+        "box": [
+          44,
+          148,
+          256,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   38,600원",
+        "box": [
+          51,
+          242,
+          268,
+          271
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   5,200원",
+        "box": [
+          51,
+          293,
+          254,
+          322
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          51,
+          344,
+          180,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 43,000원",
+        "box": [
+          48,
+          435,
+          293,
+          470
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 초록세탁소",
+        "box": [
+          44,
+          548,
+          237,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 616924",
+        "box": [
+          44,
+          618,
+          172,
+          639
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "초록세탁소",
+      "date": "2028-07-27",
+      "amount": "43000"
+    }
+  },
+  {
+    "id": "cx-laundry-02-clean",
+    "document": "cx-laundry-02",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-02-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          59,
+          36,
+          281,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.07.29",
+        "box": [
+          50,
+          106,
+          259,
+          134
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-01",
+        "box": [
+          50,
+          155,
+          265,
+          183
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   23,100원",
+        "box": [
+          57,
+          249,
+          282,
+          278
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   11,400원",
+        "box": [
+          57,
+          300,
+          280,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          57,
+          351,
+          192,
+          378
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 34,200원",
+        "box": [
+          54,
+          442,
+          307,
+          476
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 자작세탁소",
+        "box": [
+          50,
+          555,
+          253,
+          583
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 758124",
+        "box": [
+          50,
+          625,
+          180,
+          647
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "자작세탁소",
+      "date": "2028-07-29",
+      "amount": "34200"
+    }
+  },
+  {
+    "id": "cx-laundry-02-low_res",
+    "document": "cx-laundry-02",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-02-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          59,
+          36,
+          281,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.07.29",
+        "box": [
+          50,
+          106,
+          259,
+          134
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-01",
+        "box": [
+          50,
+          155,
+          265,
+          183
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   23,100원",
+        "box": [
+          57,
+          249,
+          282,
+          278
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   11,400원",
+        "box": [
+          57,
+          300,
+          280,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          57,
+          351,
+          192,
+          378
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 34,200원",
+        "box": [
+          54,
+          442,
+          307,
+          476
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 자작세탁소",
+        "box": [
+          50,
+          555,
+          253,
+          583
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 758124",
+        "box": [
+          50,
+          625,
+          180,
+          647
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "자작세탁소",
+      "date": "2028-07-29",
+      "amount": "34200"
+    }
+  },
+  {
+    "id": "cx-laundry-03-clean",
+    "document": "cx-laundry-03",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-03-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          56,
+          28,
+          267,
+          65
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.07.31",
+        "box": [
+          47,
+          98,
+          249,
+          125
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-03",
+        "box": [
+          47,
+          147,
+          259,
+          174
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   43,100원",
+        "box": [
+          54,
+          241,
+          271,
+          270
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   3,000원",
+        "box": [
+          54,
+          292,
+          257,
+          321
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          54,
+          343,
+          183,
+          369
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 45,600원",
+        "box": [
+          51,
+          434,
+          296,
+          469
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 잔솔세탁소",
+        "box": [
+          47,
+          547,
+          240,
+          574
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 381887",
+        "box": [
+          47,
+          617,
+          175,
+          638
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔세탁소",
+      "date": "2028-07-31",
+      "amount": "45600"
+    }
+  },
+  {
+    "id": "cx-laundry-03-low_res",
+    "document": "cx-laundry-03",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-03-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          56,
+          28,
+          267,
+          65
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.07.31",
+        "box": [
+          47,
+          98,
+          249,
+          125
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-03",
+        "box": [
+          47,
+          147,
+          259,
+          174
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   43,100원",
+        "box": [
+          54,
+          241,
+          271,
+          270
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   3,000원",
+        "box": [
+          54,
+          292,
+          257,
+          321
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          54,
+          343,
+          183,
+          369
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 45,600원",
+        "box": [
+          51,
+          434,
+          296,
+          469
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 잔솔세탁소",
+        "box": [
+          47,
+          547,
+          240,
+          574
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 381887",
+        "box": [
+          47,
+          617,
+          175,
+          638
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔세탁소",
+      "date": "2028-07-31",
+      "amount": "45600"
+    }
+  },
+  {
+    "id": "cx-laundry-04-clean",
+    "document": "cx-laundry-04",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-04-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          59,
+          36,
+          281,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028-08-02",
+        "box": [
+          50,
+          106,
+          260,
+          134
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-05",
+        "box": [
+          50,
+          155,
+          267,
+          183
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   13,200원",
+        "box": [
+          57,
+          249,
+          282,
+          278
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   3,800원",
+        "box": [
+          57,
+          300,
+          271,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          57,
+          351,
+          192,
+          378
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 16,200원",
+        "box": [
+          54,
+          442,
+          304,
+          476
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 이음세탁소",
+        "box": [
+          50,
+          555,
+          253,
+          583
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 852219",
+        "box": [
+          50,
+          625,
+          180,
+          647
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "이음세탁소",
+      "date": "2028-08-02",
+      "amount": "16200"
+    }
+  },
+  {
+    "id": "cx-laundry-04-low_res",
+    "document": "cx-laundry-04",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-04-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          59,
+          36,
+          281,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028-08-02",
+        "box": [
+          50,
+          106,
+          260,
+          134
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-05",
+        "box": [
+          50,
+          155,
+          267,
+          183
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   13,200원",
+        "box": [
+          57,
+          249,
+          282,
+          278
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   3,800원",
+        "box": [
+          57,
+          300,
+          271,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          57,
+          351,
+          192,
+          378
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 16,200원",
+        "box": [
+          54,
+          442,
+          304,
+          476
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 이음세탁소",
+        "box": [
+          50,
+          555,
+          253,
+          583
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 852219",
+        "box": [
+          50,
+          625,
+          180,
+          647
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "이음세탁소",
+      "date": "2028-08-02",
+      "amount": "16200"
+    }
+  },
+  {
+    "id": "cx-laundry-05-clean",
+    "document": "cx-laundry-05",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-05-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          54,
+          29,
+          265,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028-08-04",
+        "box": [
+          45,
+          99,
+          250,
+          126
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-07",
+        "box": [
+          45,
+          148,
+          257,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   20,500원",
+        "box": [
+          52,
+          242,
+          269,
+          271
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   11,000원",
+        "box": [
+          52,
+          293,
+          269,
+          322
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          52,
+          344,
+          181,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 31,200원",
+        "box": [
+          49,
+          435,
+          294,
+          470
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 마루세탁소",
+        "box": [
+          45,
+          548,
+          238,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 682660",
+        "box": [
+          45,
+          618,
+          173,
+          639
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "마루세탁소",
+      "date": "2028-08-04",
+      "amount": "31200"
+    }
+  },
+  {
+    "id": "cx-laundry-05-low_res",
+    "document": "cx-laundry-05",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-05-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          54,
+          29,
+          265,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028-08-04",
+        "box": [
+          45,
+          99,
+          250,
+          126
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-07",
+        "box": [
+          45,
+          148,
+          257,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   20,500원",
+        "box": [
+          52,
+          242,
+          269,
+          271
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   11,000원",
+        "box": [
+          52,
+          293,
+          269,
+          322
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          52,
+          344,
+          181,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 31,200원",
+        "box": [
+          49,
+          435,
+          294,
+          470
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 마루세탁소",
+        "box": [
+          45,
+          548,
+          238,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 682660",
+        "box": [
+          45,
+          618,
+          173,
+          639
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "마루세탁소",
+      "date": "2028-08-04",
+      "amount": "31200"
+    }
+  },
+  {
+    "id": "cx-laundry-06-clean",
+    "document": "cx-laundry-06",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-laundry-06-clean.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          60,
+          29,
+          276,
+          67
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.08.06",
+        "box": [
+          51,
+          99,
+          251,
+          126
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-09",
+        "box": [
+          51,
+          148,
+          260,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   21,900원",
+        "box": [
+          58,
+          242,
+          275,
+          269
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   5,900원",
+        "box": [
+          58,
+          293,
+          263,
+          320
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          58,
+          344,
+          188,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 27,300원",
+        "box": [
+          55,
+          435,
+          300,
+          469
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 사월세탁소",
+        "box": [
+          51,
+          548,
+          246,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 172731",
+        "box": [
+          51,
+          618,
+          173,
+          640
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "사월세탁소",
+      "date": "2028-08-06",
+      "amount": "27300"
+    }
+  },
+  {
+    "id": "cx-laundry-06-low_res",
+    "document": "cx-laundry-06",
+    "template": "laundry",
+    "family": "laundry",
+    "columns": 1,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-laundry-06-low_res.png",
+    "width": 500,
+    "height": 700,
+    "regions": [
+      {
+        "text": "세탁물 접수증",
+        "box": [
+          60,
+          29,
+          276,
+          67
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수일 2028.08.06",
+        "box": [
+          51,
+          99,
+          251,
+          126
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "찾는 날 2028-08-09",
+        "box": [
+          51,
+          148,
+          260,
+          175
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "코트 세탁   21,900원",
+        "box": [
+          58,
+          242,
+          275,
+          269
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "셔츠 세탁   5,900원",
+        "box": [
+          58,
+          293,
+          263,
+          320
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          58,
+          344,
+          188,
+          370
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "결제금액 27,300원",
+        "box": [
+          55,
+          435,
+          300,
+          469
+        ],
+        "role": "total",
+        "field": "amount"
+      },
+      {
+        "text": "발행처 사월세탁소",
+        "box": [
+          51,
+          548,
+          246,
+          575
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "보관표 172731",
+        "box": [
+          51,
+          618,
+          173,
+          640
+        ],
+        "role": "field",
+        "field": null
+      }
+    ],
+    "fields": {
+      "issuer": "사월세탁소",
+      "date": "2028-08-06",
+      "amount": "27300"
+    }
+  },
+  {
+    "id": "cx-rental-01-clean",
+    "document": "cx-rental-01",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-01-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          40,
+          37,
+          294,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/08/30",
+        "box": [
+          548,
+          48,
+          739,
+          74
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          54,
+          145,
+          139,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          467,
+          145,
+          552,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록대여점",
+        "box": [
+          54,
+          188,
+          194,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "사월상사",
+        "box": [
+          467,
+          188,
+          579,
+          219
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   43,900원",
+        "box": [
+          58,
+          303,
+          275,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   6,100원",
+        "box": [
+          458,
+          303,
+          684,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          58,
+          384,
+          160,
+          410
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-02",
+        "box": [
+          458,
+          384,
+          663,
+          410
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 50,000원",
+        "box": [
+          246,
+          490,
+          536,
+          526
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록대여점",
+      "date": "2028-08-30",
+      "amount": "50000"
+    }
+  },
+  {
+    "id": "cx-rental-01-low_res",
+    "document": "cx-rental-01",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-01-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          40,
+          37,
+          294,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/08/30",
+        "box": [
+          548,
+          48,
+          739,
+          74
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          54,
+          145,
+          139,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          467,
+          145,
+          552,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록대여점",
+        "box": [
+          54,
+          188,
+          194,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "사월상사",
+        "box": [
+          467,
+          188,
+          579,
+          219
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   43,900원",
+        "box": [
+          58,
+          303,
+          275,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   6,100원",
+        "box": [
+          458,
+          303,
+          684,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          58,
+          384,
+          160,
+          410
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-02",
+        "box": [
+          458,
+          384,
+          663,
+          410
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 50,000원",
+        "box": [
+          246,
+          490,
+          536,
+          526
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록대여점",
+      "date": "2028-08-30",
+      "amount": "50000"
+    }
+  },
+  {
+    "id": "cx-rental-02-clean",
+    "document": "cx-rental-02",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-02-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          41,
+          34,
+          302,
+          73
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028.09.01",
+        "box": [
+          549,
+          45,
+          742,
+          71
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          468,
+          142,
+          557,
+          166
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          55,
+          142,
+          144,
+          166
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작대여점",
+        "box": [
+          468,
+          185,
+          613,
+          217
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "노을상사",
+        "box": [
+          55,
+          185,
+          171,
+          217
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   41,800원",
+        "box": [
+          59,
+          300,
+          285,
+          330
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   8,300원",
+        "box": [
+          459,
+          300,
+          694,
+          330
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          59,
+          381,
+          194,
+          408
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-04",
+        "box": [
+          459,
+          381,
+          672,
+          408
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 49,600원",
+        "box": [
+          247,
+          487,
+          547,
+          524
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작대여점",
+      "date": "2028-09-01",
+      "amount": "49600"
+    }
+  },
+  {
+    "id": "cx-rental-02-low_res",
+    "document": "cx-rental-02",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-02-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          41,
+          34,
+          302,
+          73
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028.09.01",
+        "box": [
+          549,
+          45,
+          742,
+          71
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          468,
+          142,
+          557,
+          166
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          55,
+          142,
+          144,
+          166
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작대여점",
+        "box": [
+          468,
+          185,
+          613,
+          217
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "노을상사",
+        "box": [
+          55,
+          185,
+          171,
+          217
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   41,800원",
+        "box": [
+          59,
+          300,
+          285,
+          330
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   8,300원",
+        "box": [
+          459,
+          300,
+          694,
+          330
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          59,
+          381,
+          194,
+          408
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-04",
+        "box": [
+          459,
+          381,
+          672,
+          408
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 49,600원",
+        "box": [
+          247,
+          487,
+          547,
+          524
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작대여점",
+      "date": "2028-09-01",
+      "amount": "49600"
+    }
+  },
+  {
+    "id": "cx-rental-03-clean",
+    "document": "cx-rental-03",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-03-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          33,
+          296,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/03",
+        "box": [
+          543,
+          44,
+          742,
+          72
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          49,
+          141,
+          138,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          462,
+          141,
+          551,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔대여점",
+        "box": [
+          49,
+          184,
+          194,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "구름상사",
+        "box": [
+          462,
+          184,
+          578,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   26,100원",
+        "box": [
+          53,
+          299,
+          279,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   10,500원",
+        "box": [
+          453,
+          299,
+          703,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          53,
+          380,
+          159,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-06",
+        "box": [
+          453,
+          380,
+          666,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 36,600원",
+        "box": [
+          241,
+          486,
+          541,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔대여점",
+      "date": "2028-09-03",
+      "amount": "36600"
+    }
+  },
+  {
+    "id": "cx-rental-03-low_res",
+    "document": "cx-rental-03",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-03-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          33,
+          296,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/03",
+        "box": [
+          543,
+          44,
+          742,
+          72
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          49,
+          141,
+          138,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          462,
+          141,
+          551,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔대여점",
+        "box": [
+          49,
+          184,
+          194,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "구름상사",
+        "box": [
+          462,
+          184,
+          578,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   26,100원",
+        "box": [
+          53,
+          299,
+          279,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   10,500원",
+        "box": [
+          453,
+          299,
+          703,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          53,
+          380,
+          159,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-06",
+        "box": [
+          453,
+          380,
+          666,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 36,600원",
+        "box": [
+          241,
+          486,
+          541,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔대여점",
+      "date": "2028-09-03",
+      "amount": "36600"
+    }
+  },
+  {
+    "id": "cx-rental-04-clean",
+    "document": "cx-rental-04",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-04-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          34,
+          289,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/05",
+        "box": [
+          543,
+          45,
+          734,
+          71
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          462,
+          142,
+          547,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          49,
+          142,
+          134,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음대여점",
+        "box": [
+          462,
+          185,
+          602,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "소담상사",
+        "box": [
+          49,
+          185,
+          161,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   33,600원",
+        "box": [
+          53,
+          300,
+          270,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   4,800원",
+        "box": [
+          453,
+          300,
+          679,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          53,
+          381,
+          182,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-08",
+        "box": [
+          453,
+          381,
+          658,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 37,600원",
+        "box": [
+          241,
+          487,
+          531,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음대여점",
+      "date": "2028-09-05",
+      "amount": "37600"
+    }
+  },
+  {
+    "id": "cx-rental-04-low_res",
+    "document": "cx-rental-04",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-04-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          34,
+          289,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/05",
+        "box": [
+          543,
+          45,
+          734,
+          71
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          462,
+          142,
+          547,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          49,
+          142,
+          134,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음대여점",
+        "box": [
+          462,
+          185,
+          602,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "소담상사",
+        "box": [
+          49,
+          185,
+          161,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   33,600원",
+        "box": [
+          53,
+          300,
+          270,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   4,800원",
+        "box": [
+          453,
+          300,
+          679,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          53,
+          381,
+          182,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-08",
+        "box": [
+          453,
+          381,
+          658,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 37,600원",
+        "box": [
+          241,
+          487,
+          531,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음대여점",
+      "date": "2028-09-05",
+      "amount": "37600"
+    }
+  },
+  {
+    "id": "cx-rental-05-clean",
+    "document": "cx-rental-05",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-05-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          33,
+          296,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028-09-07",
+        "box": [
+          543,
+          44,
+          740,
+          70
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          49,
+          141,
+          138,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          462,
+          141,
+          551,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루대여점",
+        "box": [
+          49,
+          184,
+          194,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "다온상사",
+        "box": [
+          462,
+          184,
+          578,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   40,100원",
+        "box": [
+          53,
+          299,
+          279,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   5,300원",
+        "box": [
+          453,
+          299,
+          688,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          53,
+          380,
+          159,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-10",
+        "box": [
+          453,
+          380,
+          666,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 45,400원",
+        "box": [
+          241,
+          486,
+          541,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루대여점",
+      "date": "2028-09-07",
+      "amount": "45400"
+    }
+  },
+  {
+    "id": "cx-rental-05-low_res",
+    "document": "cx-rental-05",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-05-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          35,
+          33,
+          296,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028-09-07",
+        "box": [
+          543,
+          44,
+          740,
+          70
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          49,
+          141,
+          138,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          462,
+          141,
+          551,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루대여점",
+        "box": [
+          49,
+          184,
+          194,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "다온상사",
+        "box": [
+          462,
+          184,
+          578,
+          216
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   40,100원",
+        "box": [
+          53,
+          299,
+          279,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   5,300원",
+        "box": [
+          453,
+          299,
+          688,
+          329
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          53,
+          380,
+          159,
+          407
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-10",
+        "box": [
+          453,
+          380,
+          666,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 45,400원",
+        "box": [
+          241,
+          486,
+          541,
+          523
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루대여점",
+      "date": "2028-09-07",
+      "amount": "45400"
+    }
+  },
+  {
+    "id": "cx-rental-06-clean",
+    "document": "cx-rental-06",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-rental-06-clean.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          33,
+          37,
+          287,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/09",
+        "box": [
+          541,
+          48,
+          732,
+          74
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          460,
+          145,
+          545,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          47,
+          145,
+          132,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월대여점",
+        "box": [
+          460,
+          188,
+          600,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "윤슬상사",
+        "box": [
+          47,
+          188,
+          159,
+          219
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   19,700원",
+        "box": [
+          51,
+          303,
+          268,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   8,700원",
+        "box": [
+          451,
+          303,
+          677,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          51,
+          384,
+          180,
+          410
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-12",
+        "box": [
+          451,
+          384,
+          656,
+          410
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 28,100원",
+        "box": [
+          239,
+          490,
+          529,
+          526
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월대여점",
+      "date": "2028-09-09",
+      "amount": "28100"
+    }
+  },
+  {
+    "id": "cx-rental-06-low_res",
+    "document": "cx-rental-06",
+    "template": "rental",
+    "family": "rental",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-rental-06-low_res.png",
+    "width": 875,
+    "height": 584,
+    "regions": [
+      {
+        "text": "장비 대여 계약서",
+        "box": [
+          33,
+          37,
+          287,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "계약일 2028/09/09",
+        "box": [
+          541,
+          48,
+          732,
+          74
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "대여 업체",
+        "box": [
+          460,
+          145,
+          545,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이용 업체",
+        "box": [
+          47,
+          145,
+          132,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월대여점",
+        "box": [
+          460,
+          188,
+          600,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "윤슬상사",
+        "box": [
+          47,
+          188,
+          159,
+          219
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "조명 대여   19,700원",
+        "box": [
+          51,
+          303,
+          268,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "스탠드 대여   8,700원",
+        "box": [
+          451,
+          303,
+          677,
+          332
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          51,
+          384,
+          180,
+          410
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "반납일 2028-09-12",
+        "box": [
+          451,
+          384,
+          656,
+          410
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "대여료 합계 28,100원",
+        "box": [
+          239,
+          490,
+          529,
+          526
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월대여점",
+      "date": "2028-09-09",
+      "amount": "28100"
+    }
+  },
+  {
+    "id": "cx-printing-01-clean",
+    "document": "cx-printing-01",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-01-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          45,
+          33,
+          266,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 사월상사",
+        "box": [
+          481,
+          47,
+          651,
+          74
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          50,
+          143,
+          143,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          50,
+          208,
+          184,
+          235
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          50,
+          266,
+          214,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 481714",
+        "box": [
+          50,
+          346,
+          204,
+          369
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028/10/03",
+        "box": [
+          50,
+          430,
+          257,
+          459
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 초록인쇄소",
+        "box": [
+          447,
+          143,
+          640,
+          170
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   14,300원",
+        "box": [
+          447,
+          209,
+          664,
+          238
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   8,500원",
+        "box": [
+          447,
+          268,
+          650,
+          297
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          447,
+          327,
+          576,
+          353
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 22,500원",
+        "box": [
+          447,
+          432,
+          657,
+          466
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록인쇄소",
+      "date": "2028-10-03",
+      "amount": "22500"
+    }
+  },
+  {
+    "id": "cx-printing-01-low_res",
+    "document": "cx-printing-01",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-01-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          45,
+          33,
+          266,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 사월상사",
+        "box": [
+          481,
+          47,
+          651,
+          74
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          50,
+          143,
+          143,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          50,
+          208,
+          184,
+          235
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          50,
+          266,
+          214,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 481714",
+        "box": [
+          50,
+          346,
+          204,
+          369
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028/10/03",
+        "box": [
+          50,
+          430,
+          257,
+          459
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 초록인쇄소",
+        "box": [
+          447,
+          143,
+          640,
+          170
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   14,300원",
+        "box": [
+          447,
+          209,
+          664,
+          238
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   8,500원",
+        "box": [
+          447,
+          268,
+          650,
+          297
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          447,
+          327,
+          576,
+          353
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 22,500원",
+        "box": [
+          447,
+          432,
+          657,
+          466
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록인쇄소",
+      "date": "2028-10-03",
+      "amount": "22500"
+    }
+  },
+  {
+    "id": "cx-printing-02-clean",
+    "document": "cx-printing-02",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-02-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          36,
+          31,
+          263,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 노을상사",
+        "box": [
+          472,
+          45,
+          649,
+          73
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          41,
+          141,
+          138,
+          167
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          41,
+          206,
+          180,
+          234
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          41,
+          264,
+          211,
+          291
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 654379",
+        "box": [
+          41,
+          344,
+          202,
+          368
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.05",
+        "box": [
+          41,
+          428,
+          251,
+          455
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 자작인쇄소",
+        "box": [
+          438,
+          141,
+          639,
+          169
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   39,200원",
+        "box": [
+          438,
+          207,
+          664,
+          237
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   9,600원",
+        "box": [
+          438,
+          266,
+          649,
+          296
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          438,
+          325,
+          544,
+          352
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 48,800원",
+        "box": [
+          438,
+          430,
+          655,
+          465
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작인쇄소",
+      "date": "2028-10-05",
+      "amount": "48800"
+    }
+  },
+  {
+    "id": "cx-printing-02-low_res",
+    "document": "cx-printing-02",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-02-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          36,
+          31,
+          263,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 노을상사",
+        "box": [
+          472,
+          45,
+          649,
+          73
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          41,
+          141,
+          138,
+          167
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          41,
+          206,
+          180,
+          234
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          41,
+          264,
+          211,
+          291
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 654379",
+        "box": [
+          41,
+          344,
+          202,
+          368
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.05",
+        "box": [
+          41,
+          428,
+          251,
+          455
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 자작인쇄소",
+        "box": [
+          438,
+          141,
+          639,
+          169
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   39,200원",
+        "box": [
+          438,
+          207,
+          664,
+          237
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   9,600원",
+        "box": [
+          438,
+          266,
+          649,
+          296
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          438,
+          325,
+          544,
+          352
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 48,800원",
+        "box": [
+          438,
+          430,
+          655,
+          465
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작인쇄소",
+      "date": "2028-10-05",
+      "amount": "48800"
+    }
+  },
+  {
+    "id": "cx-printing-03-clean",
+    "document": "cx-printing-03",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-03-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          41,
+          29,
+          256,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 구름상사",
+        "box": [
+          477,
+          43,
+          640,
+          69
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          46,
+          139,
+          135,
+          163
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          46,
+          204,
+          175,
+          230
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          46,
+          262,
+          203,
+          288
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 503041",
+        "box": [
+          46,
+          342,
+          193,
+          364
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028/10/07",
+        "box": [
+          46,
+          426,
+          245,
+          454
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 잔솔인쇄소",
+        "box": [
+          443,
+          139,
+          628,
+          165
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   23,100원",
+        "box": [
+          443,
+          205,
+          651,
+          233
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   10,600원",
+        "box": [
+          443,
+          264,
+          651,
+          292
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          443,
+          323,
+          567,
+          348
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 33,400원",
+        "box": [
+          443,
+          428,
+          646,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔인쇄소",
+      "date": "2028-10-07",
+      "amount": "33400"
+    }
+  },
+  {
+    "id": "cx-printing-03-low_res",
+    "document": "cx-printing-03",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-03-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          41,
+          29,
+          256,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 구름상사",
+        "box": [
+          477,
+          43,
+          640,
+          69
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          46,
+          139,
+          135,
+          163
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          46,
+          204,
+          175,
+          230
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          46,
+          262,
+          203,
+          288
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 503041",
+        "box": [
+          46,
+          342,
+          193,
+          364
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028/10/07",
+        "box": [
+          46,
+          426,
+          245,
+          454
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 잔솔인쇄소",
+        "box": [
+          443,
+          139,
+          628,
+          165
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   23,100원",
+        "box": [
+          443,
+          205,
+          651,
+          233
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   10,600원",
+        "box": [
+          443,
+          264,
+          651,
+          292
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          443,
+          323,
+          567,
+          348
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 33,400원",
+        "box": [
+          443,
+          428,
+          646,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔인쇄소",
+      "date": "2028-10-07",
+      "amount": "33400"
+    }
+  },
+  {
+    "id": "cx-printing-04-clean",
+    "document": "cx-printing-04",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-04-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          44,
+          28,
+          284,
+          68
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 소담상사",
+        "box": [
+          480,
+          42,
+          666,
+          71
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          49,
+          138,
+          152,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          49,
+          203,
+          197,
+          232
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          49,
+          261,
+          230,
+          290
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 458693",
+        "box": [
+          49,
+          341,
+          215,
+          366
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.09",
+        "box": [
+          49,
+          425,
+          264,
+          453
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 이음인쇄소",
+        "box": [
+          446,
+          138,
+          657,
+          167
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   35,800원",
+        "box": [
+          446,
+          204,
+          683,
+          234
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   11,100원",
+        "box": [
+          446,
+          263,
+          676,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          446,
+          322,
+          587,
+          350
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 46,100원",
+        "box": [
+          446,
+          427,
+          667,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음인쇄소",
+      "date": "2028-10-09",
+      "amount": "46100"
+    }
+  },
+  {
+    "id": "cx-printing-04-low_res",
+    "document": "cx-printing-04",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-04-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          44,
+          28,
+          284,
+          68
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 소담상사",
+        "box": [
+          480,
+          42,
+          666,
+          71
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          49,
+          138,
+          152,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          49,
+          203,
+          197,
+          232
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          49,
+          261,
+          230,
+          290
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 458693",
+        "box": [
+          49,
+          341,
+          215,
+          366
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.09",
+        "box": [
+          49,
+          425,
+          264,
+          453
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 이음인쇄소",
+        "box": [
+          446,
+          138,
+          657,
+          167
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   35,800원",
+        "box": [
+          446,
+          204,
+          683,
+          234
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   11,100원",
+        "box": [
+          446,
+          263,
+          676,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          446,
+          322,
+          587,
+          350
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 46,100원",
+        "box": [
+          446,
+          427,
+          667,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음인쇄소",
+      "date": "2028-10-09",
+      "amount": "46100"
+    }
+  },
+  {
+    "id": "cx-printing-05-clean",
+    "document": "cx-printing-05",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-05-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          44,
+          33,
+          265,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 다온상사",
+        "box": [
+          480,
+          47,
+          650,
+          74
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          49,
+          143,
+          142,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          49,
+          208,
+          183,
+          235
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          49,
+          266,
+          213,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 316886",
+        "box": [
+          49,
+          346,
+          203,
+          369
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.11",
+        "box": [
+          49,
+          430,
+          251,
+          457
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 마루인쇄소",
+        "box": [
+          446,
+          143,
+          639,
+          170
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   23,600원",
+        "box": [
+          446,
+          209,
+          663,
+          238
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   5,700원",
+        "box": [
+          446,
+          268,
+          649,
+          297
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          446,
+          327,
+          575,
+          353
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 28,800원",
+        "box": [
+          446,
+          432,
+          656,
+          466
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루인쇄소",
+      "date": "2028-10-11",
+      "amount": "28800"
+    }
+  },
+  {
+    "id": "cx-printing-05-low_res",
+    "document": "cx-printing-05",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-05-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          44,
+          33,
+          265,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 다온상사",
+        "box": [
+          480,
+          47,
+          650,
+          74
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          49,
+          143,
+          142,
+          168
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          49,
+          208,
+          183,
+          235
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          49,
+          266,
+          213,
+          293
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 316886",
+        "box": [
+          49,
+          346,
+          203,
+          369
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028.10.11",
+        "box": [
+          49,
+          430,
+          251,
+          457
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 마루인쇄소",
+        "box": [
+          446,
+          143,
+          639,
+          170
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   23,600원",
+        "box": [
+          446,
+          209,
+          663,
+          238
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   5,700원",
+        "box": [
+          446,
+          268,
+          649,
+          297
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          446,
+          327,
+          575,
+          353
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 28,800원",
+        "box": [
+          446,
+          432,
+          656,
+          466
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루인쇄소",
+      "date": "2028-10-11",
+      "amount": "28800"
+    }
+  },
+  {
+    "id": "cx-printing-06-clean",
+    "document": "cx-printing-06",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "clean",
+    "image": "images/cx-printing-06-clean.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          37,
+          29,
+          252,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 윤슬상사",
+        "box": [
+          473,
+          43,
+          636,
+          69
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          42,
+          139,
+          131,
+          163
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          42,
+          204,
+          171,
+          230
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          42,
+          262,
+          199,
+          288
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 174282",
+        "box": [
+          42,
+          342,
+          189,
+          364
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028-10-13",
+        "box": [
+          42,
+          426,
+          239,
+          452
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 사월인쇄소",
+        "box": [
+          439,
+          139,
+          624,
+          165
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   22,200원",
+        "box": [
+          439,
+          205,
+          647,
+          233
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   6,300원",
+        "box": [
+          439,
+          264,
+          634,
+          292
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          439,
+          323,
+          563,
+          348
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 27,700원",
+        "box": [
+          439,
+          428,
+          642,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월인쇄소",
+      "date": "2028-10-13",
+      "amount": "27700"
+    }
+  },
+  {
+    "id": "cx-printing-06-low_res",
+    "document": "cx-printing-06",
+    "template": "printing",
+    "family": "printing",
+    "columns": 2,
+    "split": "test",
+    "quality": "low_res",
+    "image": "images/cx-printing-06-low_res.png",
+    "width": 865,
+    "height": 585,
+    "regions": [
+      {
+        "text": "인쇄 작업 전표",
+        "box": [
+          37,
+          29,
+          252,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "의뢰처 윤슬상사",
+        "box": [
+          473,
+          43,
+          636,
+          69
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "인쇄 사양",
+        "box": [
+          42,
+          139,
+          131,
+          163
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "용지   모조지",
+        "box": [
+          42,
+          204,
+          171,
+          230
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "제본   무선 제본",
+        "box": [
+          42,
+          262,
+          199,
+          288
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "작업번호 174282",
+        "box": [
+          42,
+          342,
+          189,
+          364
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "발행일 2028-10-13",
+        "box": [
+          42,
+          426,
+          239,
+          452
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "공급자 사월인쇄소",
+        "box": [
+          439,
+          139,
+          624,
+          165
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "표지 인쇄   22,200원",
+        "box": [
+          439,
+          205,
+          647,
+          233
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "본문 인쇄   6,300원",
+        "box": [
+          439,
+          264,
+          634,
+          292
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          439,
+          323,
+          563,
+          348
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "지급액 27,700원",
+        "box": [
+          439,
+          428,
+          642,
+          461
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월인쇄소",
+      "date": "2028-10-13",
+      "amount": "27700"
+    }
+  }
+]

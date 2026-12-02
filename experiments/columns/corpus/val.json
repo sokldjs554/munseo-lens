@@ -1,0 +1,3098 @@
+[
+  {
+    "id": "cx-repair-01-clean",
+    "document": "cx-repair-01",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-01-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          47,
+          33,
+          287,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 199285",
+        "box": [
+          45,
+          120,
+          199,
+          143
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          45,
+          173,
+          130,
+          196
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록전기",
+        "box": [
+          69,
+          212,
+          185,
+          244
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.20",
+        "box": [
+          45,
+          288,
+          247,
+          315
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   36,700원",
+        "box": [
+          52,
+          387,
+          269,
+          416
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   12,500원",
+        "box": [
+          52,
+          437,
+          269,
+          466
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          52,
+          487,
+          181,
+          513
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 48,700원",
+        "box": [
+          68,
+          606,
+          270,
+          643
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록전기",
+      "date": "2028-05-20",
+      "amount": "48700"
+    }
+  },
+  {
+    "id": "cx-repair-01-low_res",
+    "document": "cx-repair-01",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-01-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          47,
+          33,
+          287,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 199285",
+        "box": [
+          45,
+          120,
+          199,
+          143
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          45,
+          173,
+          130,
+          196
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록전기",
+        "box": [
+          69,
+          212,
+          185,
+          244
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.20",
+        "box": [
+          45,
+          288,
+          247,
+          315
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   36,700원",
+        "box": [
+          52,
+          387,
+          269,
+          416
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   12,500원",
+        "box": [
+          52,
+          437,
+          269,
+          466
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          52,
+          487,
+          181,
+          513
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 48,700원",
+        "box": [
+          68,
+          606,
+          270,
+          643
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록전기",
+      "date": "2028-05-20",
+      "amount": "48700"
+    }
+  },
+  {
+    "id": "cx-repair-02-clean",
+    "document": "cx-repair-02",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-02-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          43,
+          36,
+          283,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 366569",
+        "box": [
+          41,
+          123,
+          195,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          41,
+          176,
+          126,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작전기",
+        "box": [
+          65,
+          215,
+          181,
+          247
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.22",
+        "box": [
+          41,
+          291,
+          243,
+          318
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   28,100원",
+        "box": [
+          48,
+          390,
+          265,
+          419
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   6,500원",
+        "box": [
+          48,
+          440,
+          251,
+          469
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          48,
+          490,
+          177,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 34,300원",
+        "box": [
+          64,
+          609,
+          266,
+          646
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작전기",
+      "date": "2028-05-22",
+      "amount": "34300"
+    }
+  },
+  {
+    "id": "cx-repair-02-low_res",
+    "document": "cx-repair-02",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-02-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          43,
+          36,
+          283,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 366569",
+        "box": [
+          41,
+          123,
+          195,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          41,
+          176,
+          126,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작전기",
+        "box": [
+          65,
+          215,
+          181,
+          247
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.22",
+        "box": [
+          41,
+          291,
+          243,
+          318
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   28,100원",
+        "box": [
+          48,
+          390,
+          265,
+          419
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   6,500원",
+        "box": [
+          48,
+          440,
+          251,
+          469
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   300원",
+        "box": [
+          48,
+          490,
+          177,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 34,300원",
+        "box": [
+          64,
+          609,
+          266,
+          646
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작전기",
+      "date": "2028-05-22",
+      "amount": "34300"
+    }
+  },
+  {
+    "id": "cx-repair-03-clean",
+    "document": "cx-repair-03",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-03-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          46,
+          29,
+          299,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 120267",
+        "box": [
+          44,
+          116,
+          201,
+          140
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          44,
+          169,
+          134,
+          193
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔전기",
+        "box": [
+          68,
+          208,
+          190,
+          242
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028-05-24",
+        "box": [
+          44,
+          284,
+          254,
+          312
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   39,100원",
+        "box": [
+          51,
+          383,
+          277,
+          412
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   9,500원",
+        "box": [
+          51,
+          433,
+          265,
+          462
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          51,
+          483,
+          186,
+          510
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 48,100원",
+        "box": [
+          67,
+          602,
+          271,
+          638
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔전기",
+      "date": "2028-05-24",
+      "amount": "48100"
+    }
+  },
+  {
+    "id": "cx-repair-03-low_res",
+    "document": "cx-repair-03",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-03-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          46,
+          29,
+          299,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 120267",
+        "box": [
+          44,
+          116,
+          201,
+          140
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          44,
+          169,
+          134,
+          193
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔전기",
+        "box": [
+          68,
+          208,
+          190,
+          242
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028-05-24",
+        "box": [
+          44,
+          284,
+          254,
+          312
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   39,100원",
+        "box": [
+          51,
+          383,
+          277,
+          412
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   9,500원",
+        "box": [
+          51,
+          433,
+          265,
+          462
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          51,
+          483,
+          186,
+          510
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 48,100원",
+        "box": [
+          67,
+          602,
+          271,
+          638
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔전기",
+      "date": "2028-05-24",
+      "amount": "48100"
+    }
+  },
+  {
+    "id": "cx-repair-04-clean",
+    "document": "cx-repair-04",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-04-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          43,
+          35,
+          290,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 216315",
+        "box": [
+          41,
+          122,
+          202,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          41,
+          175,
+          130,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음전기",
+        "box": [
+          65,
+          214,
+          185,
+          247
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.26",
+        "box": [
+          41,
+          290,
+          251,
+          317
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   25,300원",
+        "box": [
+          48,
+          389,
+          274,
+          419
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   1,800원",
+        "box": [
+          48,
+          439,
+          259,
+          469
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          48,
+          489,
+          154,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 27,100원",
+        "box": [
+          64,
+          608,
+          273,
+          646
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음전기",
+      "date": "2028-05-26",
+      "amount": "27100"
+    }
+  },
+  {
+    "id": "cx-repair-04-low_res",
+    "document": "cx-repair-04",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-04-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          43,
+          35,
+          290,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 216315",
+        "box": [
+          41,
+          122,
+          202,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          41,
+          175,
+          130,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음전기",
+        "box": [
+          65,
+          214,
+          185,
+          247
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.26",
+        "box": [
+          41,
+          290,
+          251,
+          317
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   25,300원",
+        "box": [
+          48,
+          389,
+          274,
+          419
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   1,800원",
+        "box": [
+          48,
+          439,
+          259,
+          469
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          48,
+          489,
+          154,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 27,100원",
+        "box": [
+          64,
+          608,
+          273,
+          646
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음전기",
+      "date": "2028-05-26",
+      "amount": "27100"
+    }
+  },
+  {
+    "id": "cx-repair-05-clean",
+    "document": "cx-repair-05",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-05-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          47,
+          28,
+          307,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 162629",
+        "box": [
+          45,
+          115,
+          209,
+          140
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          45,
+          168,
+          139,
+          193
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루전기",
+        "box": [
+          69,
+          207,
+          195,
+          242
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.28",
+        "box": [
+          45,
+          283,
+          262,
+          312
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   40,600원",
+        "box": [
+          52,
+          382,
+          288,
+          412
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   5,000원",
+        "box": [
+          52,
+          432,
+          274,
+          462
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          52,
+          482,
+          193,
+          510
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 45,100원",
+        "box": [
+          68,
+          601,
+          279,
+          638
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루전기",
+      "date": "2028-05-28",
+      "amount": "45100"
+    }
+  },
+  {
+    "id": "cx-repair-05-low_res",
+    "document": "cx-repair-05",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-05-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          47,
+          28,
+          307,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 162629",
+        "box": [
+          45,
+          115,
+          209,
+          140
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          45,
+          168,
+          139,
+          193
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루전기",
+        "box": [
+          69,
+          207,
+          195,
+          242
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028.05.28",
+        "box": [
+          45,
+          283,
+          262,
+          312
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   40,600원",
+        "box": [
+          52,
+          382,
+          288,
+          412
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   5,000원",
+        "box": [
+          52,
+          432,
+          274,
+          462
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          52,
+          482,
+          193,
+          510
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 45,100원",
+        "box": [
+          68,
+          601,
+          279,
+          638
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루전기",
+      "date": "2028-05-28",
+      "amount": "45100"
+    }
+  },
+  {
+    "id": "cx-repair-06-clean",
+    "document": "cx-repair-06",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-repair-06-clean.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          46,
+          35,
+          299,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 373756",
+        "box": [
+          44,
+          122,
+          202,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          44,
+          175,
+          134,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월전기",
+        "box": [
+          68,
+          214,
+          190,
+          248
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028/05/30",
+        "box": [
+          44,
+          290,
+          254,
+          319
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   12,000원",
+        "box": [
+          51,
+          389,
+          276,
+          418
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   5,600원",
+        "box": [
+          51,
+          439,
+          265,
+          468
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          51,
+          489,
+          186,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 17,100원",
+        "box": [
+          67,
+          608,
+          267,
+          644
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월전기",
+      "date": "2028-05-30",
+      "amount": "17100"
+    }
+  },
+  {
+    "id": "cx-repair-06-low_res",
+    "document": "cx-repair-06",
+    "template": "repair",
+    "family": "repair",
+    "columns": 1,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-repair-06-low_res.png",
+    "width": 535,
+    "height": 720,
+    "regions": [
+      {
+        "text": "출장 수리 확인서",
+        "box": [
+          46,
+          35,
+          299,
+          72
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수번호 373756",
+        "box": [
+          44,
+          122,
+          202,
+          146
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "담당 업체",
+        "box": [
+          44,
+          175,
+          134,
+          199
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월전기",
+        "box": [
+          68,
+          214,
+          190,
+          248
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "작업일 2028/05/30",
+        "box": [
+          44,
+          290,
+          254,
+          319
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "전선 교체   12,000원",
+        "box": [
+          51,
+          389,
+          276,
+          418
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "출장 공임   5,600원",
+        "box": [
+          51,
+          439,
+          265,
+          468
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   500원",
+        "box": [
+          51,
+          489,
+          186,
+          516
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "합계 17,100원",
+        "box": [
+          67,
+          608,
+          267,
+          644
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월전기",
+      "date": "2028-05-30",
+      "amount": "17100"
+    }
+  },
+  {
+    "id": "cx-studio-01-clean",
+    "document": "cx-studio-01",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-01-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          37,
+          36,
+          297,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          47,
+          147,
+          107,
+          170
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록사진관",
+        "box": [
+          47,
+          189,
+          189,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-06-23",
+        "box": [
+          47,
+          279,
+          257,
+          306
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          47,
+          384,
+          152,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-26",
+        "box": [
+          47,
+          423,
+          178,
+          443
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   38,000원",
+        "box": [
+          445,
+          154,
+          665,
+          183
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   6,000원",
+        "box": [
+          445,
+          219,
+          659,
+          248
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          445,
+          284,
+          553,
+          311
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          445,
+          402,
+          551,
+          430
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "44,000원",
+        "box": [
+          474,
+          455,
+          621,
+          494
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록사진관",
+      "date": "2028-06-23",
+      "amount": "44000"
+    }
+  },
+  {
+    "id": "cx-studio-01-low_res",
+    "document": "cx-studio-01",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-01-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          37,
+          36,
+          297,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          47,
+          147,
+          107,
+          170
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "초록사진관",
+        "box": [
+          47,
+          189,
+          189,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-06-23",
+        "box": [
+          47,
+          279,
+          257,
+          306
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          47,
+          384,
+          152,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-26",
+        "box": [
+          47,
+          423,
+          178,
+          443
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   38,000원",
+        "box": [
+          445,
+          154,
+          665,
+          183
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   6,000원",
+        "box": [
+          445,
+          219,
+          659,
+          248
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          445,
+          284,
+          553,
+          311
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          445,
+          402,
+          551,
+          430
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "44,000원",
+        "box": [
+          474,
+          455,
+          621,
+          494
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "초록사진관",
+      "date": "2028-06-23",
+      "amount": "44000"
+    }
+  },
+  {
+    "id": "cx-studio-02-clean",
+    "document": "cx-studio-02",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-02-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          47,
+          33,
+          301,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          57,
+          144,
+          117,
+          167
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작사진관",
+        "box": [
+          57,
+          186,
+          197,
+          217
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-06-25",
+        "box": [
+          57,
+          276,
+          270,
+          303
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          57,
+          381,
+          161,
+          404
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-28",
+        "box": [
+          57,
+          420,
+          193,
+          441
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   42,900원",
+        "box": [
+          455,
+          151,
+          674,
+          181
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   11,900원",
+        "box": [
+          455,
+          216,
+          681,
+          246
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          455,
+          281,
+          561,
+          308
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          455,
+          399,
+          560,
+          427
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "54,800원",
+        "box": [
+          484,
+          452,
+          633,
+          493
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작사진관",
+      "date": "2028-06-25",
+      "amount": "54800"
+    }
+  },
+  {
+    "id": "cx-studio-02-low_res",
+    "document": "cx-studio-02",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-02-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          47,
+          33,
+          301,
+          71
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          57,
+          144,
+          117,
+          167
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "자작사진관",
+        "box": [
+          57,
+          186,
+          197,
+          217
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-06-25",
+        "box": [
+          57,
+          276,
+          270,
+          303
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          57,
+          381,
+          161,
+          404
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-28",
+        "box": [
+          57,
+          420,
+          193,
+          441
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   42,900원",
+        "box": [
+          455,
+          151,
+          674,
+          181
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   11,900원",
+        "box": [
+          455,
+          216,
+          681,
+          246
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          455,
+          281,
+          561,
+          308
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          455,
+          399,
+          560,
+          427
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "54,800원",
+        "box": [
+          484,
+          452,
+          633,
+          493
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "자작사진관",
+      "date": "2028-06-25",
+      "amount": "54800"
+    }
+  },
+  {
+    "id": "cx-studio-03-clean",
+    "document": "cx-studio-03",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-03-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          38,
+          37,
+          285,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          48,
+          148,
+          105,
+          170
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔사진관",
+        "box": [
+          48,
+          190,
+          183,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028/06/27",
+        "box": [
+          48,
+          280,
+          255,
+          309
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          48,
+          385,
+          148,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-30",
+        "box": [
+          48,
+          424,
+          178,
+          445
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   24,500원",
+        "box": [
+          446,
+          155,
+          656,
+          184
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   5,500원",
+        "box": [
+          446,
+          220,
+          649,
+          249
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          446,
+          285,
+          548,
+          311
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          446,
+          403,
+          547,
+          430
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "30,000원",
+        "box": [
+          475,
+          456,
+          620,
+          495
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔사진관",
+      "date": "2028-06-27",
+      "amount": "30000"
+    }
+  },
+  {
+    "id": "cx-studio-03-low_res",
+    "document": "cx-studio-03",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-03-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          38,
+          37,
+          285,
+          74
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          48,
+          148,
+          105,
+          170
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "잔솔사진관",
+        "box": [
+          48,
+          190,
+          183,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028/06/27",
+        "box": [
+          48,
+          280,
+          255,
+          309
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          48,
+          385,
+          148,
+          407
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-06-30",
+        "box": [
+          48,
+          424,
+          178,
+          445
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   24,500원",
+        "box": [
+          446,
+          155,
+          656,
+          184
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   5,500원",
+        "box": [
+          446,
+          220,
+          649,
+          249
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          446,
+          285,
+          548,
+          311
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          446,
+          403,
+          547,
+          430
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "30,000원",
+        "box": [
+          475,
+          456,
+          620,
+          495
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "잔솔사진관",
+      "date": "2028-06-27",
+      "amount": "30000"
+    }
+  },
+  {
+    "id": "cx-studio-04-clean",
+    "document": "cx-studio-04",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-04-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          45,
+          37,
+          299,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          55,
+          148,
+          115,
+          171
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음사진관",
+        "box": [
+          55,
+          190,
+          195,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028/06/29",
+        "box": [
+          55,
+          280,
+          270,
+          310
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          55,
+          385,
+          159,
+          408
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-02",
+        "box": [
+          55,
+          424,
+          191,
+          445
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   14,800원",
+        "box": [
+          453,
+          155,
+          672,
+          185
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   9,800원",
+        "box": [
+          453,
+          220,
+          664,
+          250
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          453,
+          285,
+          559,
+          312
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          453,
+          403,
+          558,
+          431
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "24,600원",
+        "box": [
+          482,
+          456,
+          631,
+          497
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음사진관",
+      "date": "2028-06-29",
+      "amount": "24600"
+    }
+  },
+  {
+    "id": "cx-studio-04-low_res",
+    "document": "cx-studio-04",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-04-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          45,
+          37,
+          299,
+          75
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          55,
+          148,
+          115,
+          171
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "이음사진관",
+        "box": [
+          55,
+          190,
+          195,
+          221
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028/06/29",
+        "box": [
+          55,
+          280,
+          270,
+          310
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          55,
+          385,
+          159,
+          408
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-02",
+        "box": [
+          55,
+          424,
+          191,
+          445
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   14,800원",
+        "box": [
+          453,
+          155,
+          672,
+          185
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   9,800원",
+        "box": [
+          453,
+          220,
+          664,
+          250
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          453,
+          285,
+          559,
+          312
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          453,
+          403,
+          558,
+          431
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "24,600원",
+        "box": [
+          482,
+          456,
+          631,
+          497
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "이음사진관",
+      "date": "2028-06-29",
+      "amount": "24600"
+    }
+  },
+  {
+    "id": "cx-studio-05-clean",
+    "document": "cx-studio-05",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-05-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          43,
+          36,
+          290,
+          73
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          53,
+          147,
+          110,
+          169
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루사진관",
+        "box": [
+          53,
+          189,
+          188,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-07-01",
+        "box": [
+          53,
+          279,
+          258,
+          306
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          53,
+          384,
+          153,
+          406
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-04",
+        "box": [
+          53,
+          423,
+          183,
+          444
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   17,800원",
+        "box": [
+          451,
+          154,
+          661,
+          183
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   9,400원",
+        "box": [
+          451,
+          219,
+          654,
+          248
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          451,
+          284,
+          580,
+          310
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          451,
+          402,
+          552,
+          429
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "26,400원",
+        "box": [
+          480,
+          455,
+          625,
+          494
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루사진관",
+      "date": "2028-07-01",
+      "amount": "26400"
+    }
+  },
+  {
+    "id": "cx-studio-05-low_res",
+    "document": "cx-studio-05",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-05-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          43,
+          36,
+          290,
+          73
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          53,
+          147,
+          110,
+          169
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "마루사진관",
+        "box": [
+          53,
+          189,
+          188,
+          219
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028-07-01",
+        "box": [
+          53,
+          279,
+          258,
+          306
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          53,
+          384,
+          153,
+          406
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-04",
+        "box": [
+          53,
+          423,
+          183,
+          444
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   17,800원",
+        "box": [
+          451,
+          154,
+          661,
+          183
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   9,400원",
+        "box": [
+          451,
+          219,
+          654,
+          248
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   800원",
+        "box": [
+          451,
+          284,
+          580,
+          310
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          451,
+          402,
+          552,
+          429
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "26,400원",
+        "box": [
+          480,
+          455,
+          625,
+          494
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "마루사진관",
+      "date": "2028-07-01",
+      "amount": "26400"
+    }
+  },
+  {
+    "id": "cx-studio-06-clean",
+    "document": "cx-studio-06",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "clean",
+    "image": "images/cx-studio-06-clean.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          39,
+          32,
+          286,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          49,
+          143,
+          106,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월사진관",
+        "box": [
+          49,
+          185,
+          184,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028.07.03",
+        "box": [
+          49,
+          275,
+          251,
+          302
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          49,
+          380,
+          149,
+          402
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-06",
+        "box": [
+          49,
+          419,
+          179,
+          440
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   32,200원",
+        "box": [
+          447,
+          150,
+          657,
+          179
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   3,300원",
+        "box": [
+          447,
+          215,
+          650,
+          244
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          447,
+          280,
+          549,
+          306
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          447,
+          398,
+          548,
+          425
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "35,500원",
+        "box": [
+          476,
+          451,
+          621,
+          490
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월사진관",
+      "date": "2028-07-03",
+      "amount": "35500"
+    }
+  },
+  {
+    "id": "cx-studio-06-low_res",
+    "document": "cx-studio-06",
+    "template": "studio",
+    "family": "studio",
+    "columns": 2,
+    "split": "val",
+    "quality": "low_res",
+    "image": "images/cx-studio-06-low_res.png",
+    "width": 850,
+    "height": 590,
+    "regions": [
+      {
+        "text": "사진 제작 내역서",
+        "box": [
+          39,
+          32,
+          286,
+          69
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "제작처",
+        "box": [
+          49,
+          143,
+          106,
+          165
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "사월사진관",
+        "box": [
+          49,
+          185,
+          184,
+          216
+        ],
+        "role": "field",
+        "field": "issuer"
+      },
+      {
+        "text": "발행일 2028.07.03",
+        "box": [
+          49,
+          275,
+          251,
+          302
+        ],
+        "role": "field",
+        "field": "date"
+      },
+      {
+        "text": "수령 예정일",
+        "box": [
+          49,
+          380,
+          149,
+          402
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "2028-07-06",
+        "box": [
+          49,
+          419,
+          179,
+          440
+        ],
+        "role": "field",
+        "field": null
+      },
+      {
+        "text": "증명사진   32,200원",
+        "box": [
+          447,
+          150,
+          657,
+          179
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "추가 인화   3,300원",
+        "box": [
+          447,
+          215,
+          650,
+          244
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "할인   0원",
+        "box": [
+          447,
+          280,
+          549,
+          306
+        ],
+        "role": "item",
+        "field": null
+      },
+      {
+        "text": "청구 합계",
+        "box": [
+          447,
+          398,
+          548,
+          425
+        ],
+        "role": "total",
+        "field": null
+      },
+      {
+        "text": "35,500원",
+        "box": [
+          476,
+          451,
+          621,
+          490
+        ],
+        "role": "total",
+        "field": "amount"
+      }
+    ],
+    "fields": {
+      "issuer": "사월사진관",
+      "date": "2028-07-03",
+      "amount": "35500"
+    }
+  }
+]
