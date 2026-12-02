@@ -1,6 +1,6 @@
 # 두 열 정산서를 읽는 순서가 필드 추출에 미친 영향
 
-**검토 버전 · 2026-12-02 · research/two-column-generalization.** 처음 보는 두 열 양식에서 가장 많은 필드를 맞힌 조건은 기존 모델에 열 단위 판독만 적용한 경우였다. 기준의 24/72개에서 46/72개로 늘었지만, 새로 오답을 채운 칸이 12개였다. 이 보고서의 연구 단위는 실제 고객사 문서가 아닌 직접 생성한 한국어 거래 양식이다. [미리보기 화면](../demo/columns/index.html) · [사전 규약](../experiments/columns/protocol.json) · [전체 원시 출력](../experiments/columns/runs/test.json)
+**연구 버전 1.0 · 2026-12-02 · 로컬 태그 columns-study-v1.0 · research/two-column-generalization.** 처음 보는 두 열 양식에서 가장 많은 필드를 맞힌 조건은 기존 모델에 열 단위 판독만 적용한 경우였다. 기준의 24/72개에서 46/72개로 늘었지만, 새로 오답을 채운 칸이 12개였다. 이 보고서의 연구 단위는 실제 고객사 문서가 아닌 직접 생성한 한국어 거래 양식이다. [미리보기 화면](../demo/columns/index.html) · [사전 규약](../experiments/columns/protocol.json) · [전체 원시 출력](../experiments/columns/runs/test.json)
 
 ## 46,315원이 찍혀 있는데 결과는 왜 빈칸인가
 
@@ -73,7 +73,7 @@ python -m pytest -q
 python -m experiments.columns.preview --port 3000
 ```
 
-마지막 명령을 실행한 컴퓨터에서 http://127.0.0.1:3000/demo/columns/ 를 연다. 세 화면은 저장된 실험을 재생하고 ‘이 문서 다시 추론’은 고정 예제의 원본을 Python 서버에서 실제 분석한다. 임의 문서 업로드는 기존 공개 데모의 기능이다. 단일 HTML은 서버 없이 열 수 있는 저장 결과 검수본이다.
+마지막 명령을 실행한 컴퓨터에서 http://127.0.0.1:3000/demo/columns/ 를 연다. 세 화면은 저장된 실험을 재생하고 ‘이 문서 다시 추론’은 고정 예제의 원본을 Python 서버에서 실제 분석한다. 임의 문서 업로드는 기존 공개 데모의 기능이다. 단일 HTML에는 원본·결과·글꼴·스크립트가 내장돼 있다. 관리형 Chromium에서 로컬 파일 직접 탐색은 정책상 제한돼, 한 HTML 응답만 제공하고 이후 네트워크를 끊은 상태로 탐색·원시 결과를 검사했다. 로컬 파일 표시를 제한하는 브라우저에서는 HTML을 둔 폴더에서 `python -m http.server 3001 --bind 127.0.0.1` 후 해당 파일을 열어 같은 저장 결과를 볼 수 있다.
 
 ```sh
 # 원래 자료와 새 학습 자료로부터 두 후보 모델을 다시 맞춘다.
