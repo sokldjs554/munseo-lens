@@ -306,9 +306,7 @@ def run(output, repeats):
     os.environ["MUNSEO_TESSDATA"] = str(ROOT / "assets/tessdata")
     os.environ["OMP_THREAD_LIMIT"] = "1"
     os.environ["OMP_NUM_THREADS"] = "1"
-    import torch
     from experiments.selective.policy import Reader
-    torch.set_num_threads(1)
     readers = {arm: Reader(arm) for arm in ARMS}
     output.parent.mkdir(parents=True, exist_ok=True)
     stage = Path(tempfile.mkdtemp(prefix="selective-", dir=output.parent))
@@ -325,7 +323,7 @@ def run(output, repeats):
                     "timing_scope": "sequential, preloaded readers, fresh PNG open/decode, full OCR and prediction, no shared OCR",
                     "runtime": {"python": platform.python_version(), "platform": platform.platform(),
                                 "tesseract": subprocess.check_output(["tesseract", "--version"], text=True).splitlines()[0],
-                                "packages": {p: version(p) for p in ("torch", "onnxruntime", "pillow", "numpy")},
+                                "packages": {p: version(p) for p in ("onnxruntime", "pillow", "numpy")},
                                 "threads": {k: os.environ.get(k) for k in ("OMP_NUM_THREADS", "OMP_THREAD_LIMIT", "OPENBLAS_NUM_THREADS")}}}
         save(stage / "run.json", metadata)
         stage.rename(output)
