@@ -1,0 +1,7710 @@
+{
+  "all_views": {
+    "baseline": {
+      "transactions": 32,
+      "fully_answerable_transactions": 24,
+      "all_views_fully_answered_correct": 0,
+      "all_views_all_decisions_correct": 1
+    },
+    "always": {
+      "transactions": 32,
+      "fully_answerable_transactions": 24,
+      "all_views_fully_answered_correct": 0,
+      "all_views_all_decisions_correct": 1
+    },
+    "selective": {
+      "transactions": 32,
+      "fully_answerable_transactions": 24,
+      "all_views_fully_answered_correct": 3,
+      "all_views_all_decisions_correct": 4
+    }
+  },
+  "groups": {
+    "overall": {
+      "baseline": {
+        "wrong": 16,
+        "wrong_on_absent": 3,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 48,
+        "all_decisions_correct": 6,
+        "pages": 64,
+        "transactions": 32,
+        "slots": 192,
+        "exact": 67,
+        "filled": 83,
+        "held": 109,
+        "appropriate_null": 13,
+        "withheld_answerable": 96,
+        "coverage": 0.4322916666666667,
+        "wrong_per_filled": 0.1927710843373494,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 10,
+            "held": 39,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 37,
+            "wrong": 1,
+            "held": 26,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 15,
+            "wrong": 5,
+            "held": 31,
+            "appropriate_null": 13
+          }
+        },
+        "median_ms": 250.367826,
+        "timed_runs": 128,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 64
+        }
+      },
+      "always": {
+        "wrong": 28,
+        "wrong_on_absent": 5,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 48,
+        "all_decisions_correct": 6,
+        "pages": 64,
+        "transactions": 32,
+        "slots": 192,
+        "exact": 78,
+        "filled": 106,
+        "held": 86,
+        "appropriate_null": 11,
+        "withheld_answerable": 75,
+        "coverage": 0.5520833333333334,
+        "wrong_per_filled": 0.2641509433962264,
+        "field_states": {
+          "issuer": {
+            "exact": 16,
+            "wrong": 19,
+            "held": 29,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 45,
+            "wrong": 1,
+            "held": 18,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 17,
+            "wrong": 8,
+            "held": 28,
+            "appropriate_null": 11
+          }
+        },
+        "median_ms": 412.731307,
+        "timed_runs": 128,
+        "reread_pages": 44,
+        "reread_fraction": 0.6875,
+        "gate_reasons": {
+          "no_column_geometry": 20,
+          "always_detected_blocks": 44
+        }
+      },
+      "selective": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 9,
+        "fully_answerable_pages": 48,
+        "all_decisions_correct": 14,
+        "pages": 64,
+        "transactions": 32,
+        "slots": 192,
+        "exact": 79,
+        "filled": 82,
+        "held": 110,
+        "appropriate_null": 16,
+        "withheld_answerable": 94,
+        "coverage": 0.4270833333333333,
+        "wrong_per_filled": 0.036585365853658534,
+        "field_states": {
+          "issuer": {
+            "exact": 21,
+            "wrong": 3,
+            "held": 40,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 42,
+            "wrong": 0,
+            "held": 22,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 16,
+            "wrong": 0,
+            "held": 32,
+            "appropriate_null": 16
+          }
+        },
+        "median_ms": 409.6302265,
+        "timed_runs": 128,
+        "reread_pages": 44,
+        "reread_fraction": 0.6875,
+        "gate_reasons": {
+          "no_column_geometry": 20,
+          "unresolved_fields_with_columns": 44
+        }
+      }
+    },
+    "family/theatre_admission": {
+      "baseline": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 6,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 33,
+        "filled": 35,
+        "held": 13,
+        "appropriate_null": 4,
+        "withheld_answerable": 9,
+        "coverage": 0.7291666666666666,
+        "wrong_per_filled": 0.05714285714285714,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 14,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 237.7391945,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 16
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 6,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 33,
+        "filled": 35,
+        "held": 13,
+        "appropriate_null": 4,
+        "withheld_answerable": 9,
+        "coverage": 0.7291666666666666,
+        "wrong_per_filled": 0.05714285714285714,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 14,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 238.60949449999998,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 16
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 9,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 12,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 39,
+        "filled": 40,
+        "held": 8,
+        "appropriate_null": 4,
+        "withheld_answerable": 4,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.025,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 13,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 237.490553,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 16
+        }
+      }
+    },
+    "quality/clean": {
+      "baseline": {
+        "wrong": 8,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 3,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 38,
+        "filled": 46,
+        "held": 50,
+        "appropriate_null": 7,
+        "withheld_answerable": 43,
+        "coverage": 0.4791666666666667,
+        "wrong_per_filled": 0.17391304347826086,
+        "field_states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 5,
+            "held": 19,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 24,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 3,
+            "held": 16,
+            "appropriate_null": 7
+          }
+        },
+        "median_ms": 245.1134265,
+        "timed_runs": 64,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 32
+        }
+      },
+      "always": {
+        "wrong": 18,
+        "wrong_on_absent": 2,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 3,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 47,
+        "filled": 65,
+        "held": 31,
+        "appropriate_null": 6,
+        "withheld_answerable": 25,
+        "coverage": 0.6770833333333334,
+        "wrong_per_filled": 0.27692307692307694,
+        "field_states": {
+          "issuer": {
+            "exact": 9,
+            "wrong": 13,
+            "held": 10,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 32,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 5,
+            "held": 15,
+            "appropriate_null": 6
+          }
+        },
+        "median_ms": 443.9279395,
+        "timed_runs": 64,
+        "reread_pages": 24,
+        "reread_fraction": 0.75,
+        "gate_reasons": {
+          "no_column_geometry": 8,
+          "always_detected_blocks": 24
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 6,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 10,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 53,
+        "filled": 53,
+        "held": 43,
+        "appropriate_null": 8,
+        "withheld_answerable": 35,
+        "coverage": 0.5520833333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 14,
+            "wrong": 0,
+            "held": 18,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 32,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 17,
+            "appropriate_null": 8
+          }
+        },
+        "median_ms": 442.265042,
+        "timed_runs": 64,
+        "reread_pages": 24,
+        "reread_fraction": 0.75,
+        "gate_reasons": {
+          "no_column_geometry": 8,
+          "unresolved_fields_with_columns": 24
+        }
+      }
+    },
+    "family_quality/theatre_admission/clean": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 3,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 17,
+        "filled": 17,
+        "held": 7,
+        "appropriate_null": 2,
+        "withheld_answerable": 5,
+        "coverage": 0.7083333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 226.7231635,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 3,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 17,
+        "filled": 17,
+        "held": 7,
+        "appropriate_null": 2,
+        "withheld_answerable": 5,
+        "coverage": 0.7083333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 230.1893225,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 8
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 6,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 8,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 22,
+        "filled": 22,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.9166666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 235.7919665,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 8
+        }
+      }
+    },
+    "selective_reread/false": {
+      "baseline": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 16,
+        "all_decisions_correct": 6,
+        "pages": 20,
+        "transactions": 12,
+        "slots": 60,
+        "exact": 34,
+        "filled": 36,
+        "held": 24,
+        "appropriate_null": 4,
+        "withheld_answerable": 20,
+        "coverage": 0.6,
+        "wrong_per_filled": 0.05555555555555555,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 241.60054350000001,
+        "timed_runs": 40,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 20
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 16,
+        "all_decisions_correct": 6,
+        "pages": 20,
+        "transactions": 12,
+        "slots": 60,
+        "exact": 34,
+        "filled": 36,
+        "held": 24,
+        "appropriate_null": 4,
+        "withheld_answerable": 20,
+        "coverage": 0.6,
+        "wrong_per_filled": 0.05555555555555555,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 244.25332650000001,
+        "timed_runs": 40,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 20
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 9,
+        "fully_answerable_pages": 16,
+        "all_decisions_correct": 12,
+        "pages": 20,
+        "transactions": 12,
+        "slots": 60,
+        "exact": 40,
+        "filled": 41,
+        "held": 19,
+        "appropriate_null": 4,
+        "withheld_answerable": 15,
+        "coverage": 0.6833333333333333,
+        "wrong_per_filled": 0.024390243902439025,
+        "field_states": {
+          "issuer": {
+            "exact": 15,
+            "wrong": 1,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 14,
+            "wrong": 0,
+            "held": 6,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 239.4694875,
+        "timed_runs": 40,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 20
+        }
+      }
+    },
+    "quality/photocopy": {
+      "baseline": {
+        "wrong": 8,
+        "wrong_on_absent": 2,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 3,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 29,
+        "filled": 37,
+        "held": 59,
+        "appropriate_null": 6,
+        "withheld_answerable": 53,
+        "coverage": 0.3854166666666667,
+        "wrong_per_filled": 0.21621621621621623,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 5,
+            "held": 20,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 13,
+            "wrong": 1,
+            "held": 18,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 9,
+            "wrong": 2,
+            "held": 15,
+            "appropriate_null": 6
+          }
+        },
+        "median_ms": 256.005836,
+        "timed_runs": 64,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 32
+        }
+      },
+      "always": {
+        "wrong": 10,
+        "wrong_on_absent": 3,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 3,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 31,
+        "filled": 41,
+        "held": 55,
+        "appropriate_null": 5,
+        "withheld_answerable": 50,
+        "coverage": 0.4270833333333333,
+        "wrong_per_filled": 0.24390243902439024,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 6,
+            "held": 19,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 13,
+            "wrong": 1,
+            "held": 18,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 3,
+            "held": 13,
+            "appropriate_null": 5
+          }
+        },
+        "median_ms": 361.09974250000005,
+        "timed_runs": 64,
+        "reread_pages": 20,
+        "reread_fraction": 0.625,
+        "gate_reasons": {
+          "no_column_geometry": 12,
+          "always_detected_blocks": 20
+        }
+      },
+      "selective": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 24,
+        "all_decisions_correct": 4,
+        "pages": 32,
+        "transactions": 32,
+        "slots": 96,
+        "exact": 26,
+        "filled": 29,
+        "held": 67,
+        "appropriate_null": 8,
+        "withheld_answerable": 59,
+        "coverage": 0.3020833333333333,
+        "wrong_per_filled": 0.10344827586206896,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 3,
+            "held": 22,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 22,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 9,
+            "wrong": 0,
+            "held": 15,
+            "appropriate_null": 8
+          }
+        },
+        "median_ms": 366.4974825,
+        "timed_runs": 64,
+        "reread_pages": 20,
+        "reread_fraction": 0.625,
+        "gate_reasons": {
+          "no_column_geometry": 12,
+          "unresolved_fields_with_columns": 20
+        }
+      }
+    },
+    "family_quality/theatre_admission/photocopy": {
+      "baseline": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 3,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 16,
+        "filled": 18,
+        "held": 6,
+        "appropriate_null": 2,
+        "withheld_answerable": 4,
+        "coverage": 0.75,
+        "wrong_per_filled": 0.1111111111111111,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 240.790717,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 3,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 16,
+        "filled": 18,
+        "held": 6,
+        "appropriate_null": 2,
+        "withheld_answerable": 4,
+        "coverage": 0.75,
+        "wrong_per_filled": 0.1111111111111111,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 6,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 245.296468,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 8
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 3,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 4,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 17,
+        "filled": 18,
+        "held": 6,
+        "appropriate_null": 2,
+        "withheld_answerable": 4,
+        "coverage": 0.75,
+        "wrong_per_filled": 0.05555555555555555,
+        "field_states": {
+          "issuer": {
+            "exact": 7,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 239.847941,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 8
+        }
+      }
+    },
+    "family/laboratory_accession": {
+      "baseline": {
+        "wrong": 12,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 11,
+        "filled": 23,
+        "held": 25,
+        "appropriate_null": 3,
+        "withheld_answerable": 22,
+        "coverage": 0.4791666666666667,
+        "wrong_per_filled": 0.5217391304347826,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 9,
+            "held": 7,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 3,
+            "held": 7,
+            "appropriate_null": 3
+          }
+        },
+        "median_ms": 253.897857,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 16
+        }
+      },
+      "always": {
+        "wrong": 17,
+        "wrong_on_absent": 2,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 11,
+        "filled": 28,
+        "held": 20,
+        "appropriate_null": 2,
+        "withheld_answerable": 18,
+        "coverage": 0.5833333333333334,
+        "wrong_per_filled": 0.6071428571428571,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 13,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 4,
+            "held": 7,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 429.1908545,
+        "timed_runs": 32,
+        "reread_pages": 16,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 16
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 8,
+        "filled": 8,
+        "held": 40,
+        "appropriate_null": 4,
+        "withheld_answerable": 36,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 420.4806675,
+        "timed_runs": 32,
+        "reread_pages": 16,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 16
+        }
+      }
+    },
+    "family_quality/laboratory_accession/clean": {
+      "baseline": {
+        "wrong": 7,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 8,
+        "filled": 15,
+        "held": 9,
+        "appropriate_null": 2,
+        "withheld_answerable": 7,
+        "coverage": 0.625,
+        "wrong_per_filled": 0.4666666666666667,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 5,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 4,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 248.5860675,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 11,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 8,
+        "filled": 19,
+        "held": 5,
+        "appropriate_null": 1,
+        "withheld_answerable": 4,
+        "coverage": 0.7916666666666666,
+        "wrong_per_filled": 0.5789473684210527,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 8,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 3,
+            "held": 4,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 440.786529,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 8
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 8,
+        "filled": 8,
+        "held": 16,
+        "appropriate_null": 2,
+        "withheld_answerable": 14,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 427.303625,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 8
+        }
+      }
+    },
+    "selective_reread/true": {
+      "baseline": {
+        "wrong": 14,
+        "wrong_on_absent": 3,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 32,
+        "all_decisions_correct": 0,
+        "pages": 44,
+        "transactions": 24,
+        "slots": 132,
+        "exact": 33,
+        "filled": 47,
+        "held": 85,
+        "appropriate_null": 9,
+        "withheld_answerable": 76,
+        "coverage": 0.3560606060606061,
+        "wrong_per_filled": 0.2978723404255319,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 9,
+            "held": 35,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 22,
+            "wrong": 0,
+            "held": 22,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 11,
+            "wrong": 5,
+            "held": 19,
+            "appropriate_null": 9
+          }
+        },
+        "median_ms": 251.90525250000002,
+        "timed_runs": 88,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 44
+        }
+      },
+      "always": {
+        "wrong": 26,
+        "wrong_on_absent": 5,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 32,
+        "all_decisions_correct": 0,
+        "pages": 44,
+        "transactions": 24,
+        "slots": 132,
+        "exact": 44,
+        "filled": 70,
+        "held": 62,
+        "appropriate_null": 7,
+        "withheld_answerable": 55,
+        "coverage": 0.5303030303030303,
+        "wrong_per_filled": 0.37142857142857144,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 18,
+            "held": 25,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 30,
+            "wrong": 0,
+            "held": 14,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 13,
+            "wrong": 8,
+            "held": 16,
+            "appropriate_null": 7
+          }
+        },
+        "median_ms": 434.4973885,
+        "timed_runs": 88,
+        "reread_pages": 44,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 44
+        }
+      },
+      "selective": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 32,
+        "all_decisions_correct": 2,
+        "pages": 44,
+        "transactions": 24,
+        "slots": 132,
+        "exact": 39,
+        "filled": 41,
+        "held": 91,
+        "appropriate_null": 12,
+        "withheld_answerable": 79,
+        "coverage": 0.3106060606060606,
+        "wrong_per_filled": 0.04878048780487805,
+        "field_states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 2,
+            "held": 36,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 28,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 27,
+            "appropriate_null": 12
+          }
+        },
+        "median_ms": 434.7370965,
+        "timed_runs": 88,
+        "reread_pages": 44,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 44
+        }
+      }
+    },
+    "family_quality/laboratory_accession/photocopy": {
+      "baseline": {
+        "wrong": 5,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 3,
+        "filled": 8,
+        "held": 16,
+        "appropriate_null": 1,
+        "withheld_answerable": 15,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.625,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 4,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 1,
+            "held": 3,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 257.94345050000004,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 6,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 3,
+        "filled": 9,
+        "held": 15,
+        "appropriate_null": 1,
+        "withheld_answerable": 14,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.6666666666666666,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 5,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 3,
+            "wrong": 1,
+            "held": 3,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 400.51146800000004,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 8
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 0,
+        "filled": 0,
+        "held": 24,
+        "appropriate_null": 2,
+        "withheld_answerable": 22,
+        "coverage": 0.0,
+        "wrong_per_filled": null,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 401.644541,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 8
+        }
+      }
+    },
+    "family/cold_storage": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 17,
+        "filled": 18,
+        "held": 30,
+        "appropriate_null": 3,
+        "withheld_answerable": 27,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.05555555555555555,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 1,
+            "held": 10,
+            "appropriate_null": 3
+          }
+        },
+        "median_ms": 247.7169005,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 16
+        }
+      },
+      "always": {
+        "wrong": 5,
+        "wrong_on_absent": 2,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 21,
+        "filled": 26,
+        "held": 22,
+        "appropriate_null": 2,
+        "withheld_answerable": 20,
+        "coverage": 0.5416666666666666,
+        "wrong_per_filled": 0.19230769230769232,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 12,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 2,
+            "held": 7,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 435.8796665,
+        "timed_runs": 32,
+        "reread_pages": 15,
+        "reread_fraction": 0.9375,
+        "gate_reasons": {
+          "always_detected_blocks": 15,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 18,
+        "filled": 18,
+        "held": 30,
+        "appropriate_null": 4,
+        "withheld_answerable": 26,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 13,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 7,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 437.558904,
+        "timed_runs": 32,
+        "reread_pages": 15,
+        "reread_fraction": 0.9375,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 15,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "family_quality/cold_storage/clean": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 8,
+        "filled": 9,
+        "held": 15,
+        "appropriate_null": 1,
+        "withheld_answerable": 14,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.1111111111111111,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 6,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 248.31753700000002,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 4,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 10,
+        "filled": 14,
+        "held": 10,
+        "appropriate_null": 1,
+        "withheld_answerable": 9,
+        "coverage": 0.5833333333333334,
+        "wrong_per_filled": 0.2857142857142857,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 3,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 5,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 475.129234,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 8
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 9,
+        "filled": 9,
+        "held": 15,
+        "appropriate_null": 2,
+        "withheld_answerable": 13,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 461.589614,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 8
+        }
+      }
+    },
+    "family_quality/cold_storage/photocopy": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 9,
+        "filled": 9,
+        "held": 15,
+        "appropriate_null": 2,
+        "withheld_answerable": 13,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 247.7169005,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 11,
+        "filled": 12,
+        "held": 12,
+        "appropriate_null": 1,
+        "withheld_answerable": 11,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.08333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 1,
+            "held": 2,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 422.886504,
+        "timed_runs": 16,
+        "reread_pages": 7,
+        "reread_fraction": 0.875,
+        "gate_reasons": {
+          "always_detected_blocks": 7,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 9,
+        "filled": 9,
+        "held": 15,
+        "appropriate_null": 2,
+        "withheld_answerable": 13,
+        "coverage": 0.375,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 420.312869,
+        "timed_runs": 16,
+        "reread_pages": 7,
+        "reread_fraction": 0.875,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 7,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "family/ferry_freight": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 6,
+        "filled": 7,
+        "held": 41,
+        "appropriate_null": 3,
+        "withheld_answerable": 38,
+        "coverage": 0.14583333333333334,
+        "wrong_per_filled": 0.14285714285714285,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 6,
+            "wrong": 1,
+            "held": 6,
+            "appropriate_null": 3
+          }
+        },
+        "median_ms": 268.255845,
+        "timed_runs": 32,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 16
+        }
+      },
+      "always": {
+        "wrong": 4,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 0,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 13,
+        "filled": 17,
+        "held": 31,
+        "appropriate_null": 3,
+        "withheld_answerable": 28,
+        "coverage": 0.3541666666666667,
+        "wrong_per_filled": 0.23529411764705882,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 14,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 2,
+            "held": 6,
+            "appropriate_null": 3
+          }
+        },
+        "median_ms": 428.35024699999997,
+        "timed_runs": 32,
+        "reread_pages": 13,
+        "reread_fraction": 0.8125,
+        "gate_reasons": {
+          "always_detected_blocks": 13,
+          "no_column_geometry": 3
+        }
+      },
+      "selective": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 12,
+        "all_decisions_correct": 2,
+        "pages": 16,
+        "transactions": 8,
+        "slots": 48,
+        "exact": 14,
+        "filled": 16,
+        "held": 32,
+        "appropriate_null": 4,
+        "withheld_answerable": 28,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.125,
+        "field_states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 2,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 4
+          }
+        },
+        "median_ms": 433.601361,
+        "timed_runs": 32,
+        "reread_pages": 13,
+        "reread_fraction": 0.8125,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 13,
+          "no_column_geometry": 3
+        }
+      }
+    },
+    "family_quality/ferry_freight/clean": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 5,
+        "filled": 5,
+        "held": 19,
+        "appropriate_null": 2,
+        "withheld_answerable": 17,
+        "coverage": 0.20833333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 245.411337,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 12,
+        "filled": 15,
+        "held": 9,
+        "appropriate_null": 2,
+        "withheld_answerable": 7,
+        "coverage": 0.625,
+        "wrong_per_filled": 0.2,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 6,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 4,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 496.1224215,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 8
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 2,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 14,
+        "filled": 14,
+        "held": 10,
+        "appropriate_null": 2,
+        "withheld_answerable": 8,
+        "coverage": 0.5833333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 6,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 479.230229,
+        "timed_runs": 16,
+        "reread_pages": 8,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 8
+        }
+      }
+    },
+    "family_quality/ferry_freight/photocopy": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 1,
+        "filled": 2,
+        "held": 22,
+        "appropriate_null": 1,
+        "withheld_answerable": 21,
+        "coverage": 0.08333333333333333,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 5,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 269.8584125,
+        "timed_runs": 16,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 8
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 1,
+        "filled": 2,
+        "held": 22,
+        "appropriate_null": 1,
+        "withheld_answerable": 21,
+        "coverage": 0.08333333333333333,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 5,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 347.5532185,
+        "timed_runs": 16,
+        "reread_pages": 5,
+        "reread_fraction": 0.625,
+        "gate_reasons": {
+          "always_detected_blocks": 5,
+          "no_column_geometry": 3
+        }
+      },
+      "selective": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 6,
+        "all_decisions_correct": 0,
+        "pages": 8,
+        "transactions": 8,
+        "slots": 24,
+        "exact": 0,
+        "filled": 2,
+        "held": 22,
+        "appropriate_null": 2,
+        "withheld_answerable": 20,
+        "coverage": 0.08333333333333333,
+        "wrong_per_filled": 1.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 6,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 6,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 354.6143255,
+        "timed_runs": 16,
+        "reread_pages": 5,
+        "reread_fraction": 0.625,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 5,
+          "no_column_geometry": 3
+        }
+      }
+    }
+  },
+  "transitions": {
+    "baseline_to_always": {
+      "issuer": {
+        "exact": {
+          "exact": 15,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 10,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 1,
+          "wrong": 9,
+          "held": 29,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 37,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 1,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 8,
+          "wrong": 0,
+          "held": 18,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 14,
+          "wrong": 0,
+          "held": 1,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 5,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 3,
+          "wrong": 1,
+          "held": 27,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 2,
+          "held": 0,
+          "appropriate_null": 11
+        }
+      },
+      "all_fields": {
+        "exact": {
+          "exact": 66,
+          "wrong": 0,
+          "held": 1,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 16,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 12,
+          "wrong": 10,
+          "held": 74,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 2,
+          "held": 0,
+          "appropriate_null": 11
+        }
+      }
+    },
+    "baseline_to_selective": {
+      "issuer": {
+        "exact": {
+          "exact": 15,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 1,
+          "held": 9,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 6,
+          "wrong": 2,
+          "held": 31,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 34,
+          "wrong": 0,
+          "held": 3,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 1,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 8,
+          "wrong": 0,
+          "held": 18,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 6,
+          "wrong": 0,
+          "held": 9,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 2,
+          "appropriate_null": 3
+        },
+        "held": {
+          "exact": 10,
+          "wrong": 0,
+          "held": 21,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 13
+        }
+      },
+      "all_fields": {
+        "exact": {
+          "exact": 55,
+          "wrong": 0,
+          "held": 12,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 1,
+          "held": 12,
+          "appropriate_null": 3
+        },
+        "held": {
+          "exact": 24,
+          "wrong": 2,
+          "held": 70,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 13
+        }
+      }
+    },
+    "always_to_selective": {
+      "issuer": {
+        "exact": {
+          "exact": 15,
+          "wrong": 0,
+          "held": 1,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 1,
+          "wrong": 1,
+          "held": 17,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 5,
+          "wrong": 2,
+          "held": 22,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "date": {
+        "exact": {
+          "exact": 42,
+          "wrong": 0,
+          "held": 3,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 1,
+          "appropriate_null": 0
+        },
+        "held": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 18,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 0
+        }
+      },
+      "amount": {
+        "exact": {
+          "exact": 9,
+          "wrong": 0,
+          "held": 8,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 3,
+          "appropriate_null": 5
+        },
+        "held": {
+          "exact": 7,
+          "wrong": 0,
+          "held": 21,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 11
+        }
+      },
+      "all_fields": {
+        "exact": {
+          "exact": 66,
+          "wrong": 0,
+          "held": 12,
+          "appropriate_null": 0
+        },
+        "wrong": {
+          "exact": 1,
+          "wrong": 1,
+          "held": 21,
+          "appropriate_null": 5
+        },
+        "held": {
+          "exact": 12,
+          "wrong": 2,
+          "held": 61,
+          "appropriate_null": 0
+        },
+        "appropriate_null": {
+          "exact": 0,
+          "wrong": 0,
+          "held": 0,
+          "appropriate_null": 11
+        }
+      }
+    }
+  },
+  "transitions_by_selective_reread": {
+    "selective_reread/false": {
+      "baseline_to_always": {
+        "issuer": {
+          "exact": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 34,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 20,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        }
+      },
+      "baseline_to_selective": {
+        "issuer": {
+          "exact": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 14,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 33,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 13,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        }
+      },
+      "always_to_selective": {
+        "issuer": {
+          "exact": {
+            "exact": 15,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 14,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 5,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 33,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 7,
+            "wrong": 0,
+            "held": 13,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        }
+      }
+    },
+    "selective_reread/true": {
+      "baseline_to_always": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 9,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 1,
+            "wrong": 9,
+            "held": 25,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 22,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 14,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 10,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 5,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 3,
+            "wrong": 1,
+            "held": 15,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 7
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 32,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 14,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 12,
+            "wrong": 10,
+            "held": 54,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 7
+          }
+        }
+      },
+      "baseline_to_selective": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 9,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 6,
+            "wrong": 2,
+            "held": 27,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 20,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 8,
+            "wrong": 0,
+            "held": 14,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 9,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 3
+          },
+          "held": {
+            "exact": 3,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 9
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 22,
+            "wrong": 0,
+            "held": 11,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 11,
+            "appropriate_null": 3
+          },
+          "held": {
+            "exact": 17,
+            "wrong": 2,
+            "held": 57,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 9
+          }
+        }
+      },
+      "always_to_selective": {
+        "issuer": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 17,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 5,
+            "wrong": 2,
+            "held": 18,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "date": {
+          "exact": {
+            "exact": 28,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 14,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "amount": {
+          "exact": {
+            "exact": 5,
+            "wrong": 0,
+            "held": 8,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 5
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 16,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 7
+          }
+        },
+        "all_fields": {
+          "exact": {
+            "exact": 33,
+            "wrong": 0,
+            "held": 11,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 20,
+            "appropriate_null": 5
+          },
+          "held": {
+            "exact": 5,
+            "wrong": 2,
+            "held": 48,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 7
+          }
+        }
+      }
+    }
+  },
+  "transactions": {
+    "sel-theatre_admission-01": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.25,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 235.093092,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.25,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 237.884651,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 6,
+        "held": 0,
+        "appropriate_null": 0,
+        "withheld_answerable": 0,
+        "coverage": 1.0,
+        "wrong_per_filled": 0.16666666666666666,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 236.10995200000002,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-02": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 228.40603399999998,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 240.8017125,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 236.1239655,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-03": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 234.5139135,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 234.8824155,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 235.09428400000002,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-04": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 257.2484085,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 237.979757,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 6,
+        "filled": 6,
+        "held": 0,
+        "appropriate_null": 0,
+        "withheld_answerable": 0,
+        "coverage": 1.0,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 236.067371,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-05": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 235.568051,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 241.674476,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 6,
+        "filled": 6,
+        "held": 0,
+        "appropriate_null": 0,
+        "withheld_answerable": 0,
+        "coverage": 1.0,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 234.403313,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-06": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 228.977648,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 228.286804,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 230.9070345,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-07": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.25,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 265.547124,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 2,
+        "withheld_answerable": 0,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.25,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 266.1445895,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 2,
+        "withheld_answerable": 1,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 249.91523949999998,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-theatre_admission-08": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 237.08241600000002,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 1,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 5,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 236.89063399999998,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 2,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 2,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 6,
+        "filled": 6,
+        "held": 0,
+        "appropriate_null": 0,
+        "withheld_answerable": 0,
+        "coverage": 1.0,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 258.13484600000004,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "no_column_geometry": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-01": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 289.27981950000003,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 429.02803700000004,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 416.1198225,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-02": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 241.247646,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 405.3825435,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 390.24837249999996,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-03": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 2,
+        "withheld_answerable": 3,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 256.2501635,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 1,
+        "withheld_answerable": 2,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.6666666666666666,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 435.2096285,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 2,
+        "withheld_answerable": 3,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 447.194969,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-04": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 241.531623,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 421.99241800000004,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 417.42726700000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-05": {
+      "baseline": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 255.76255700000002,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 431.134999,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 414.25914550000005,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-06": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 255.7679395,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 441.37235450000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 431.70048699999995,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-07": {
+      "baseline": {
+        "wrong": 3,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 1,
+        "withheld_answerable": 1,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 292.0202265,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 3,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 1,
+        "withheld_answerable": 1,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 471.62423049999995,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 2,
+        "withheld_answerable": 3,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 479.2976975,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-laboratory_accession-08": {
+      "baseline": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 249.68236050000002,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 3,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.75,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 398.042448,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 406.464072,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-01": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 243.799275,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 5,
+        "held": 1,
+        "appropriate_null": 0,
+        "withheld_answerable": 1,
+        "coverage": 0.8333333333333334,
+        "wrong_per_filled": 0.2,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 430.48696600000005,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 4,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 446.53673749999996,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-02": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 233.4189005,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 441.2495045,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 421.176086,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-03": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 2,
+        "withheld_answerable": 2,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 249.456371,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 2,
+        "withheld_answerable": 2,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 476.6932235,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 2,
+        "withheld_answerable": 3,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 446.727901,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-04": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 235.1750755,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 348.018171,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "always_detected_blocks": 1,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 331.835373,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 1,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "sel-cold_storage-05": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 238.29627449999998,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 439.25079700000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 430.45182450000004,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-06": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 243.372422,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.25,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 436.24341849999996,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 443.32854999999995,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-07": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 1,
+        "withheld_answerable": 2,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 272.29038349999996,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 2,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 4,
+        "held": 2,
+        "appropriate_null": 0,
+        "withheld_answerable": 2,
+        "coverage": 0.6666666666666666,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 2,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 518.979067,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 2,
+        "withheld_answerable": 2,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 521.4822704999999,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-cold_storage-08": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 269.8181705,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 428.08563300000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 3,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 433.60859700000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-ferry_freight-01": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 282.82273,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 449.776615,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 464.6017815,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-ferry_freight-02": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 251.918813,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 353.43516950000003,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "always_detected_blocks": 1,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 371.4413975,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 1,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "sel-ferry_freight-03": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 0,
+        "filled": 0,
+        "held": 6,
+        "appropriate_null": 2,
+        "withheld_answerable": 4,
+        "coverage": 0.0,
+        "wrong_per_filled": null,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 266.5836115,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 2,
+        "withheld_answerable": 3,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 419.867753,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 2,
+        "withheld_answerable": 2,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 433.98389050000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-ferry_freight-04": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 0,
+        "filled": 0,
+        "held": 6,
+        "appropriate_null": 0,
+        "withheld_answerable": 6,
+        "coverage": 0.0,
+        "wrong_per_filled": null,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 258.5843135,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 2,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.6666666666666666,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 386.022586,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "always_detected_blocks": 1,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 369.155134,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 1,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "sel-ferry_freight-05": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 255.618606,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 427.42600600000003,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 411.63346,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-ferry_freight-06": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 253.232961,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 3,
+        "held": 3,
+        "appropriate_null": 0,
+        "withheld_answerable": 3,
+        "coverage": 0.5,
+        "wrong_per_filled": 0.3333333333333333,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 371.6700115,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "always_detected_blocks": 1,
+          "no_column_geometry": 1
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 375.3280125,
+        "timed_runs": 4,
+        "reread_pages": 1,
+        "reread_fraction": 0.5,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 1,
+          "no_column_geometry": 1
+        }
+      }
+    },
+    "sel-ferry_freight-07": {
+      "baseline": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 0,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 1,
+        "withheld_answerable": 4,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 1.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 283.742925,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 1,
+        "wrong_on_absent": 1,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 1,
+        "withheld_answerable": 3,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 0,
+            "appropriate_null": 1
+          }
+        },
+        "median_ms": 468.4276625,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 0,
+        "all_decisions_correct": 1,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 2,
+        "withheld_answerable": 2,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 2
+          }
+        },
+        "median_ms": 465.404504,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    },
+    "sel-ferry_freight-08": {
+      "baseline": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 1,
+        "held": 5,
+        "appropriate_null": 0,
+        "withheld_answerable": 5,
+        "coverage": 0.16666666666666666,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 271.9410065,
+        "timed_runs": 4,
+        "reread_pages": 0,
+        "reread_fraction": 0.0,
+        "gate_reasons": {
+          "baseline_full_page": 2
+        }
+      },
+      "always": {
+        "wrong": 0,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 2,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.0,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 423.614141,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "always_detected_blocks": 2
+        }
+      },
+      "selective": {
+        "wrong": 1,
+        "wrong_on_absent": 0,
+        "fully_answered_correct": 0,
+        "fully_answerable_pages": 2,
+        "all_decisions_correct": 0,
+        "pages": 2,
+        "transactions": 1,
+        "slots": 6,
+        "exact": 1,
+        "filled": 2,
+        "held": 4,
+        "appropriate_null": 0,
+        "withheld_answerable": 4,
+        "coverage": 0.3333333333333333,
+        "wrong_per_filled": 0.5,
+        "field_states": {
+          "issuer": {
+            "exact": 0,
+            "wrong": 1,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "date": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "amount": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          }
+        },
+        "median_ms": 427.986466,
+        "timed_runs": 4,
+        "reread_pages": 2,
+        "reread_fraction": 1.0,
+        "gate_reasons": {
+          "unresolved_fields_with_columns": 2
+        }
+      }
+    }
+  },
+  "paired": {
+    "baseline_to_always": {
+      "wrong_per_page": {
+        "delta": 0.1875,
+        "ci95": [
+          0.09375,
+          0.28125
+        ],
+        "valid_draws": 10000
+      },
+      "fully_answered_correct_rate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "all_decisions_correct_rate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "exact_per_slot": {
+        "delta": 0.057291666666666664,
+        "ci95": [
+          0.041666666666666664,
+          0.07291666666666667
+        ],
+        "valid_draws": 10000
+      },
+      "held_per_slot": {
+        "delta": -0.11979166666666667,
+        "ci95": [
+          -0.15625,
+          -0.08333333333333333
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "baseline_to_selective": {
+      "wrong_per_page": {
+        "delta": -0.203125,
+        "ci95": [
+          -0.328125,
+          -0.078125
+        ],
+        "valid_draws": 10000
+      },
+      "fully_answered_correct_rate": {
+        "delta": 0.125,
+        "ci95": [
+          0.05555555555555555,
+          0.2
+        ],
+        "valid_draws": 10000
+      },
+      "all_decisions_correct_rate": {
+        "delta": 0.125,
+        "ci95": [
+          0.0625,
+          0.18789062499999432
+        ],
+        "valid_draws": 10000
+      },
+      "exact_per_slot": {
+        "delta": 0.0625,
+        "ci95": [
+          0.020833333333333332,
+          0.109375
+        ],
+        "valid_draws": 10000
+      },
+      "held_per_slot": {
+        "delta": 0.005208333333333333,
+        "ci95": [
+          -0.046875,
+          0.057291666666666664
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "always_to_selective": {
+      "wrong_per_page": {
+        "delta": -0.390625,
+        "ci95": [
+          -0.515625,
+          -0.265625
+        ],
+        "valid_draws": 10000
+      },
+      "fully_answered_correct_rate": {
+        "delta": 0.125,
+        "ci95": [
+          0.05555555555555555,
+          0.2
+        ],
+        "valid_draws": 10000
+      },
+      "all_decisions_correct_rate": {
+        "delta": 0.125,
+        "ci95": [
+          0.0625,
+          0.18789062499999432
+        ],
+        "valid_draws": 10000
+      },
+      "exact_per_slot": {
+        "delta": 0.005208333333333333,
+        "ci95": [
+          -0.03125,
+          0.046875
+        ],
+        "valid_draws": 10000
+      },
+      "held_per_slot": {
+        "delta": 0.125,
+        "ci95": [
+          0.078125,
+          0.171875
+        ],
+        "valid_draws": 10000
+      }
+    }
+  },
+  "bootstrap": {
+    "sampling_unit": "transaction within family, preserving paired views",
+    "draws": 10000,
+    "seed": 73121,
+    "interval": "percentile, 95%, new arm minus old arm"
+  }
+}
