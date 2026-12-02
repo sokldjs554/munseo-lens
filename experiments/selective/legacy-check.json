@@ -1,0 +1,54 @@
+{
+  "archive_revision": "512ef31",
+  "scope": "Fresh per-arm page OCR and inference. Compare every published output key and value after removing the additional audit envelope.",
+  "policy_sha256": "3ade60fc1fd39af8335a32845e1fbf21db8fb4fa990c41946c5963005e5327c8",
+  "runtime": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.21.0",
+    "tesseract": "tesseract 5.5.0",
+    "inference_device": "CPU",
+    "tesseract_omp_thread_limit": 1,
+    "onnx_intra_inter_threads": 1
+  },
+  "sets": {
+    "discovery": {
+      "archive_sha256": "407f72d480bf9c6593c2edaebf4ca592b752dd3c5638f524e0999da8dc4687d0",
+      "pages": 1,
+      "exact_pages": {
+        "baseline": 1,
+        "always": 1
+      },
+      "mismatched_output_keys_by_page": {
+        "baseline": {},
+        "always": {}
+      }
+    },
+    "test": {
+      "archive_sha256": "aa7db0f834478c6aea07f55f3a67ba6f515d708056efae4578e940c9fad1ec43",
+      "pages": 36,
+      "exact_pages": {
+        "baseline": 36,
+        "always": 36
+      },
+      "mismatched_output_keys_by_page": {
+        "baseline": {},
+        "always": {}
+      }
+    },
+    "regression": {
+      "archive_sha256": "ab93ea0319a64d9c2f6d012bb5fc22ec766473b45178d78107ea9ca8c665aaf2",
+      "pages": 48,
+      "exact_pages": {
+        "baseline": 48,
+        "always": 48
+      },
+      "mismatched_output_keys_by_page": {
+        "baseline": {},
+        "always": {}
+      }
+    }
+  }
+}
