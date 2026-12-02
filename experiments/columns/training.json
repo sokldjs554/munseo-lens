@@ -1,0 +1,402 @@
+{
+  "scope": "KIE ranker only. Layout CNN, OCR, candidates, features, rules and backfill fixed.",
+  "original_data": "180 training documents each as transcript, PSM 6 OCR and four seeded legacy perturbations; 24 original OCR validation pages for both fits.",
+  "added_data": "One transcript and one native whole-page PSM 6 OCR view per new train render.",
+  "added_training_page_ids": [
+    "cx-counter-01-clean",
+    "cx-counter-01-low_res",
+    "cx-counter-02-clean",
+    "cx-counter-02-low_res",
+    "cx-counter-03-clean",
+    "cx-counter-03-low_res",
+    "cx-counter-04-clean",
+    "cx-counter-04-low_res",
+    "cx-counter-05-clean",
+    "cx-counter-05-low_res",
+    "cx-counter-06-clean",
+    "cx-counter-06-low_res",
+    "cx-counter-07-clean",
+    "cx-counter-07-low_res",
+    "cx-counter-08-clean",
+    "cx-counter-08-low_res",
+    "cx-counter-09-clean",
+    "cx-counter-09-low_res",
+    "cx-counter-10-clean",
+    "cx-counter-10-low_res",
+    "cx-counter-11-clean",
+    "cx-counter-11-low_res",
+    "cx-counter-12-clean",
+    "cx-counter-12-low_res",
+    "cx-workshop-01-clean",
+    "cx-workshop-01-low_res",
+    "cx-workshop-02-clean",
+    "cx-workshop-02-low_res",
+    "cx-workshop-03-clean",
+    "cx-workshop-03-low_res",
+    "cx-workshop-04-clean",
+    "cx-workshop-04-low_res",
+    "cx-workshop-05-clean",
+    "cx-workshop-05-low_res",
+    "cx-workshop-06-clean",
+    "cx-workshop-06-low_res",
+    "cx-workshop-07-clean",
+    "cx-workshop-07-low_res",
+    "cx-workshop-08-clean",
+    "cx-workshop-08-low_res",
+    "cx-workshop-09-clean",
+    "cx-workshop-09-low_res",
+    "cx-workshop-10-clean",
+    "cx-workshop-10-low_res",
+    "cx-workshop-11-clean",
+    "cx-workshop-11-low_res",
+    "cx-workshop-12-clean",
+    "cx-workshop-12-low_res",
+    "cx-cooperative-01-clean",
+    "cx-cooperative-01-low_res",
+    "cx-cooperative-02-clean",
+    "cx-cooperative-02-low_res",
+    "cx-cooperative-03-clean",
+    "cx-cooperative-03-low_res",
+    "cx-cooperative-04-clean",
+    "cx-cooperative-04-low_res",
+    "cx-cooperative-05-clean",
+    "cx-cooperative-05-low_res",
+    "cx-cooperative-06-clean",
+    "cx-cooperative-06-low_res",
+    "cx-cooperative-07-clean",
+    "cx-cooperative-07-low_res",
+    "cx-cooperative-08-clean",
+    "cx-cooperative-08-low_res",
+    "cx-cooperative-09-clean",
+    "cx-cooperative-09-low_res",
+    "cx-cooperative-10-clean",
+    "cx-cooperative-10-low_res",
+    "cx-cooperative-11-clean",
+    "cx-cooperative-11-low_res",
+    "cx-cooperative-12-clean",
+    "cx-cooperative-12-low_res",
+    "cx-delivery-01-clean",
+    "cx-delivery-01-low_res",
+    "cx-delivery-02-clean",
+    "cx-delivery-02-low_res",
+    "cx-delivery-03-clean",
+    "cx-delivery-03-low_res",
+    "cx-delivery-04-clean",
+    "cx-delivery-04-low_res",
+    "cx-delivery-05-clean",
+    "cx-delivery-05-low_res",
+    "cx-delivery-06-clean",
+    "cx-delivery-06-low_res",
+    "cx-delivery-07-clean",
+    "cx-delivery-07-low_res",
+    "cx-delivery-08-clean",
+    "cx-delivery-08-low_res",
+    "cx-delivery-09-clean",
+    "cx-delivery-09-low_res",
+    "cx-delivery-10-clean",
+    "cx-delivery-10-low_res",
+    "cx-delivery-11-clean",
+    "cx-delivery-11-low_res",
+    "cx-delivery-12-clean",
+    "cx-delivery-12-low_res"
+  ],
+  "added_training_document_ids": [
+    "cx-cooperative-01",
+    "cx-cooperative-02",
+    "cx-cooperative-03",
+    "cx-cooperative-04",
+    "cx-cooperative-05",
+    "cx-cooperative-06",
+    "cx-cooperative-07",
+    "cx-cooperative-08",
+    "cx-cooperative-09",
+    "cx-cooperative-10",
+    "cx-cooperative-11",
+    "cx-cooperative-12",
+    "cx-counter-01",
+    "cx-counter-02",
+    "cx-counter-03",
+    "cx-counter-04",
+    "cx-counter-05",
+    "cx-counter-06",
+    "cx-counter-07",
+    "cx-counter-08",
+    "cx-counter-09",
+    "cx-counter-10",
+    "cx-counter-11",
+    "cx-counter-12",
+    "cx-delivery-01",
+    "cx-delivery-02",
+    "cx-delivery-03",
+    "cx-delivery-04",
+    "cx-delivery-05",
+    "cx-delivery-06",
+    "cx-delivery-07",
+    "cx-delivery-08",
+    "cx-delivery-09",
+    "cx-delivery-10",
+    "cx-delivery-11",
+    "cx-delivery-12",
+    "cx-workshop-01",
+    "cx-workshop-02",
+    "cx-workshop-03",
+    "cx-workshop-04",
+    "cx-workshop-05",
+    "cx-workshop-06",
+    "cx-workshop-07",
+    "cx-workshop-08",
+    "cx-workshop-09",
+    "cx-workshop-10",
+    "cx-workshop-11",
+    "cx-workshop-12"
+  ],
+  "added_training_family_ids": [
+    "cooperative",
+    "counter",
+    "delivery",
+    "workshop"
+  ],
+  "validation_ids": [
+    "val-receipt-000",
+    "val-receipt-001",
+    "val-receipt-002",
+    "val-receipt-003",
+    "val-receipt-004",
+    "val-receipt-005",
+    "val-receipt-006",
+    "val-receipt-007",
+    "val-receipt-008",
+    "val-receipt-009",
+    "val-receipt-010",
+    "val-receipt-011",
+    "val-invoice-000",
+    "val-invoice-001",
+    "val-invoice-002",
+    "val-invoice-003",
+    "val-invoice-004",
+    "val-invoice-005",
+    "val-invoice-006",
+    "val-invoice-007",
+    "val-invoice-008",
+    "val-invoice-009",
+    "val-invoice-010",
+    "val-invoice-011"
+  ],
+  "fit": {
+    "seed": 37,
+    "steps": 200,
+    "batch": 256,
+    "optimizer": "AdamW",
+    "lr": 0.002,
+    "weight_decay": 0.001,
+    "loss": "per-class count^-0.5 weighted cross entropy",
+    "layers": [
+      531,
+      64,
+      24,
+      4
+    ],
+    "activation": "ReLU",
+    "selection": "Every 20 steps maximize old validation field matches, minimize wrong non-null, then prefer earliest checkpoint. Same per-field cutoffs as released fitting procedure: -2, 0, 2, 4, 6."
+  },
+  "control_fit": {
+    "name": "released_data_refit",
+    "train_page_views": 1080,
+    "train_candidates": 25282,
+    "class_counts": {
+      "issuer": 1040,
+      "date": 1054,
+      "amount": 1037,
+      "other": 22151
+    },
+    "selection": {
+      "step": 80,
+      "thresholds": {
+        "issuer": 0,
+        "date": 0,
+        "amount": 6
+      },
+      "per_field": {
+        "issuer": {
+          "correct": 19,
+          "wrong_non_null": 2
+        },
+        "date": {
+          "correct": 23,
+          "wrong_non_null": 0
+        },
+        "amount": {
+          "correct": 19,
+          "wrong_non_null": 0
+        }
+      }
+    },
+    "validation_history": [
+      {
+        "step": 20,
+        "correct_fields": 61,
+        "wrong_non_null": 5
+      },
+      {
+        "step": 40,
+        "correct_fields": 61,
+        "wrong_non_null": 4
+      },
+      {
+        "step": 60,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 80,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 100,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 120,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 140,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 160,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 180,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 200,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      }
+    ]
+  },
+  "control_verification": {
+    "state_dict_bitwise_equal": true,
+    "thresholds_equal": true,
+    "validation_history_equal": true
+  },
+  "augmented_fit": {
+    "name": "augmented_data_refit",
+    "train_page_views": 1272,
+    "train_candidates": 30169,
+    "class_counts": {
+      "issuer": 1170,
+      "date": 1216,
+      "amount": 1226,
+      "other": 26557
+    },
+    "selection": {
+      "step": 180,
+      "thresholds": {
+        "issuer": -2,
+        "date": 0,
+        "amount": 6
+      },
+      "per_field": {
+        "issuer": {
+          "correct": 19,
+          "wrong_non_null": 2
+        },
+        "date": {
+          "correct": 23,
+          "wrong_non_null": 0
+        },
+        "amount": {
+          "correct": 19,
+          "wrong_non_null": 0
+        }
+      }
+    },
+    "validation_history": [
+      {
+        "step": 20,
+        "correct_fields": 61,
+        "wrong_non_null": 5
+      },
+      {
+        "step": 40,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 60,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 80,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 100,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 120,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 140,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 160,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      },
+      {
+        "step": 180,
+        "correct_fields": 61,
+        "wrong_non_null": 2
+      },
+      {
+        "step": 200,
+        "correct_fields": 61,
+        "wrong_non_null": 3
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.14",
+    "torch": "2.6.0+cpu",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.21.0",
+    "tesseract": "tesseract 5.5.0"
+  },
+  "train_val_cache_sha256": {
+    "legacy": "1ec3bc4ad43d2f396e0050c76866e4e851a4fb4ead859870f172e95eec0958a6",
+    "columns_train": "4766648ccbda3dc8d4eaefac2256e9494ab6321947a39a957f33cd427dfa87e0"
+  },
+  "artifacts_sha256": {
+    "experiments/columns/weights/augmented/kie_config.json": "33820f6201e0e451aeee7508dc2b699ec213ef3c7c45b25e913cd2a154aa3f75",
+    "experiments/columns/weights/augmented/kie_ranker.int8.onnx": "41ae86d8cbc91a7b8585ea473ad4044eefdf960d7215b9d059bc3a8595b65e6b",
+    "experiments/columns/weights/augmented/kie_ranker.onnx": "33debcdd61522def47326d34d7b8b52d928b4915f59d08757ddf267962fa0f52",
+    "experiments/columns/weights/augmented/kie_ranker.pt": "e4542614299698606439bf86386fd38f3801c522ee0b49d1e43ce172da33d869"
+  },
+  "source_sha256": {
+    "experiments/columns/fit.py": "810a4ad671b5848648848ebb31f34adb38e4a1ded3d32d71ff883199cf2952a1",
+    "train_learned_kie.py": "100ae5e598aec4ab664ab0d61bc1bb81d6ffb6f0deba44c3fc3ed4f6a4ddcb87",
+    "doclab/learned_kie.py": "98a3caa1e0ca5c5041fe3d98dad8b0bf5384bdfc6f78a747b7f718cb91b0b0a0",
+    "doclab/learned_kie_data.py": "49279df33159b562033128697289c2ad68b3571bdad785c6d41f06aadeea0137",
+    "doclab/forms.py": "a92f2ddb071ae85a5305555cdcc90b484176cb0af159e9ea1bf4f0c4959ea3ac",
+    "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028"
+  }
+}

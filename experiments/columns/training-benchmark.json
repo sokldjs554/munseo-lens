@@ -1,0 +1,244 @@
+{
+  "scope": "One augmented KIE forward pass per nonempty native whole-page validation OCR matrix, CPU, single thread per runtime, precomputed contiguous FP32 features. Excludes image decoding, OCR, layout CNN, candidate generation, selection, I/O and session initialization.",
+  "split": "column validation only; post-fit export diagnostic",
+  "page_ids": [
+    "cx-repair-01-clean",
+    "cx-repair-01-low_res",
+    "cx-repair-02-clean",
+    "cx-repair-02-low_res",
+    "cx-repair-03-clean",
+    "cx-repair-03-low_res",
+    "cx-repair-04-clean",
+    "cx-repair-04-low_res",
+    "cx-repair-05-clean",
+    "cx-repair-05-low_res",
+    "cx-repair-06-clean",
+    "cx-repair-06-low_res",
+    "cx-studio-01-clean",
+    "cx-studio-01-low_res",
+    "cx-studio-02-clean",
+    "cx-studio-02-low_res",
+    "cx-studio-03-clean",
+    "cx-studio-03-low_res",
+    "cx-studio-04-clean",
+    "cx-studio-04-low_res",
+    "cx-studio-05-clean",
+    "cx-studio-05-low_res",
+    "cx-studio-06-clean",
+    "cx-studio-06-low_res"
+  ],
+  "candidates_per_page": [
+    21,
+    21,
+    21,
+    21,
+    21,
+    22,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    28,
+    23,
+    27,
+    26,
+    28,
+    26,
+    28,
+    20,
+    27,
+    27,
+    26,
+    26
+  ],
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "ort": "1.21.0",
+  "torch": "2.6.0+cpu",
+  "quantization": "ORT dynamic signed INT8 weights",
+  "int8_operators": {
+    "DynamicQuantizeLinear": 3,
+    "Mul": 6,
+    "MatMulInteger": 3,
+    "Cast": 3,
+    "Add": 3,
+    "Relu": 2
+  },
+  "warmup_passes": 5,
+  "timed_passes": 100,
+  "timing_order": "Same page features, shuffled page and interleaved backend order, NumPy seed 3021.",
+  "bytes": {
+    "kie_ranker.int8.onnx": 40323,
+    "kie_ranker.onnx": 143778,
+    "kie_ranker.pt": 145510
+  },
+  "weight_sha256": {
+    "kie_ranker.int8.onnx": "41ae86d8cbc91a7b8585ea473ad4044eefdf960d7215b9d059bc3a8595b65e6b",
+    "kie_ranker.onnx": "33debcdd61522def47326d34d7b8b52d928b4915f59d08757ddf267962fa0f52",
+    "kie_ranker.pt": "e4542614299698606439bf86386fd38f3801c522ee0b49d1e43ce172da33d869"
+  },
+  "ocr_cache_sha256": "9a3e5d319e1dbcff60234d63e7e799b55e5e8798696a8ec84986b4d0369658e2",
+  "correctness": {
+    "ranker_only": {
+      "pytorch_fp32": {
+        "documents": 24,
+        "correct": 35,
+        "total": 72,
+        "field_em": 0.4861111111111111,
+        "per_field_correct": {
+          "issuer": 0,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 0,
+        "abstentions": 10
+      },
+      "onnx_fp32": {
+        "documents": 24,
+        "correct": 35,
+        "total": 72,
+        "field_em": 0.4861111111111111,
+        "per_field_correct": {
+          "issuer": 0,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 0,
+        "abstentions": 10
+      },
+      "onnx_int8": {
+        "documents": 24,
+        "correct": 36,
+        "total": 72,
+        "field_em": 0.5,
+        "per_field_correct": {
+          "issuer": 1,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 1,
+        "abstentions": 10
+      }
+    },
+    "rules_then_ranker": {
+      "pytorch_fp32": {
+        "documents": 24,
+        "correct": 35,
+        "total": 72,
+        "field_em": 0.4861111111111111,
+        "per_field_correct": {
+          "issuer": 0,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 0,
+        "abstentions": 10
+      },
+      "onnx_fp32": {
+        "documents": 24,
+        "correct": 35,
+        "total": 72,
+        "field_em": 0.4861111111111111,
+        "per_field_correct": {
+          "issuer": 0,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 0,
+        "abstentions": 10
+      },
+      "onnx_int8": {
+        "documents": 24,
+        "correct": 36,
+        "total": 72,
+        "field_em": 0.5,
+        "per_field_correct": {
+          "issuer": 1,
+          "date": 12,
+          "amount": 23
+        },
+        "all_fields_correct": 1,
+        "abstentions": 10
+      }
+    },
+    "comparisons": {
+      "pytorch_fp32_vs_onnx_fp32": {
+        "mean_abs_logit_delta": 3.583004115625954e-07,
+        "max_abs_logit_delta": 2.86102294921875e-06,
+        "candidate_argmax_mismatches": 0,
+        "ranker_field_differences": [],
+        "ranker_span_differences": [],
+        "rules_then_ranker_field_differences": []
+      },
+      "onnx_fp32_vs_onnx_int8": {
+        "mean_abs_logit_delta": 0.016694162040948868,
+        "max_abs_logit_delta": 0.0727381706237793,
+        "candidate_argmax_mismatches": 0,
+        "ranker_field_differences": [
+          {
+            "id": "cx-repair-05-low_res",
+            "field": "issuer",
+            "reference": "담당업체",
+            "candidate": "마루전기"
+          }
+        ],
+        "ranker_span_differences": [
+          {
+            "id": "cx-repair-05-low_res",
+            "field": "issuer",
+            "reference": [
+              2,
+              [
+                0,
+                5
+              ]
+            ],
+            "candidate": [
+              3,
+              [
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "rules_then_ranker_field_differences": [
+          {
+            "id": "cx-repair-05-low_res",
+            "field": "issuer",
+            "reference": "담당업체",
+            "candidate": "마루전기"
+          }
+        ]
+      }
+    }
+  },
+  "timing": {
+    "runtimes": {
+      "pytorch_fp32": {
+        "calls": 2400,
+        "per_page_median_us": 52.338499999999996,
+        "per_page_p95_us": 100.1655499999998,
+        "median_full_pass_ms": 1.360609
+      },
+      "onnx_fp32": {
+        "calls": 2400,
+        "per_page_median_us": 23.565,
+        "per_page_p95_us": 43.01104999999979,
+        "median_full_pass_ms": 0.608167
+      },
+      "onnx_int8": {
+        "calls": 2400,
+        "per_page_median_us": 18.192,
+        "per_page_p95_us": 31.18804999999999,
+        "median_full_pass_ms": 0.47026550000000006
+      }
+    },
+    "paired_full_pass_median_fp32_over_int8": 1.3019410076273537
+  }
+}
