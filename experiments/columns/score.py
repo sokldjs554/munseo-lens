@@ -255,10 +255,44 @@ def evaluate(dataset):
     return summary
 
 
+def score_timing():
+    """Verify complete repeated observations, then disaggregate latency by page structure."""
+    path = HERE / "runs/timing.json"
+    log = read(path)
+    refs = by_id(load_split("test"))
+    expected = {(i, arm, repeat) for i in refs for arm in METHODS
+                for repeat in range(1, log["repetitions"] + 1)}
+    keys = [(s["document"], s["arm"], s["repeat"]) for s in log["samples"]]
+    if set(keys) != expected or len(keys) != len(expected) or len(keys) != log["fresh_exact_matches"]:
+        raise ValueError("Incomplete or duplicate timed inferences")
+    observations = defaultdict(lambda: defaultdict(list))
+    for s in log["samples"]:
+        if not 0 < s["ms"] < float("inf"):
+            raise ValueError("Invalid latency observation")
+        for group in ("overall", f"columns/{refs[s['document']]['columns']}"):
+            observations[group][s["arm"]].append(s["ms"])
+    periods = {}
+    for group, arms in observations.items():
+        periods[group] = {}
+        for arm, samples in arms.items():
+            p50, p95 = np.percentile(samples, (50, 95)).tolist()
+            periods[group][arm] = {"n": len(samples), "p50_ms": p50, "p95_ms": p95}
+    if periods["overall"] != log["summary"]:
+        raise ValueError("Timing summary disagrees with raw observations")
+    save(HERE / "results/timing.json", {
+        "source_sha256": digest(path), "scope": log["scope"], "runtime": log["runtime"],
+        "repetitions": log["repetitions"], "fresh_exact_matches": len(expected), "groups": periods,
+    })
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", choices=("discovery", "test", "regression", "all"), default="all")
-    choice = parser.parse_args().dataset
+    parser.add_argument("--timing", action="store_true", help="Also score the completed timing log.")
+    args = parser.parse_args()
+    choice = args.dataset
+    if args.timing:
+        score_timing()
     for dataset in ("discovery", "test", "regression") if choice == "all" else (choice,):
         summary = evaluate(dataset)
         print(dataset, {m: summary["groups"]["overall"][m]["kie_em"] for m in METHODS})

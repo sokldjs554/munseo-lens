@@ -1,0 +1,85 @@
+{
+  "source_sha256": "e9ebb5050ec62ca9dc994999aa632cc8f27d74e3a14eeb37a0e3c6fc1473ad1d",
+  "scope": "Single process, serial batch 1, preloaded models, warm filesystem; PNG open/decode through fresh Tesseract, role prediction and KIE. No cached regions. Each test page and arm once per pass, rotated arm order; inference compared to captured output.",
+  "runtime": {
+    "inference_device": "CPU",
+    "numpy": "2.5.5",
+    "onnx_intra_inter_threads": 1,
+    "onnxruntime": "1.21.0",
+    "pillow": "13.0.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "tesseract": "tesseract 5.5.0",
+    "tesseract_omp_thread_limit": 1
+  },
+  "repetitions": 2,
+  "fresh_exact_matches": 288,
+  "groups": {
+    "overall": {
+      "baseline": {
+        "n": 72,
+        "p50_ms": 188.97250000000003,
+        "p95_ms": 226.2144
+      },
+      "data": {
+        "n": 72,
+        "p50_ms": 190.8635,
+        "p95_ms": 229.1244
+      },
+      "columns": {
+        "n": 72,
+        "p50_ms": 420.09400000000005,
+        "p95_ms": 460.61645000000004
+      },
+      "both": {
+        "n": 72,
+        "p50_ms": 415.47799999999995,
+        "p95_ms": 483.3489
+      }
+    },
+    "columns/1": {
+      "baseline": {
+        "n": 24,
+        "p50_ms": 170.0585,
+        "p95_ms": 204.81159999999997
+      },
+      "data": {
+        "n": 24,
+        "p50_ms": 171.4495,
+        "p95_ms": 193.3149
+      },
+      "columns": {
+        "n": 24,
+        "p50_ms": 173.368,
+        "p95_ms": 216.767
+      },
+      "both": {
+        "n": 24,
+        "p50_ms": 171.83249999999998,
+        "p95_ms": 193.67834999999997
+      }
+    },
+    "columns/2": {
+      "baseline": {
+        "n": 48,
+        "p50_ms": 195.288,
+        "p95_ms": 233.12779999999998
+      },
+      "data": {
+        "n": 48,
+        "p50_ms": 201.30200000000002,
+        "p95_ms": 233.3195
+      },
+      "columns": {
+        "n": 48,
+        "p50_ms": 433.44050000000004,
+        "p95_ms": 467.14439999999996
+      },
+      "both": {
+        "n": 48,
+        "p50_ms": 434.11350000000004,
+        "p95_ms": 504.82775
+      }
+    }
+  }
+}
