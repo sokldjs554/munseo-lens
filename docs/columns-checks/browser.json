@@ -1,0 +1,261 @@
+{
+  "browser": "Chromium 156.0.8078.79",
+  "origin": "loopback private CPU server",
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "first_view": {
+        "width": 1440,
+        "scroll_width": 1440,
+        "image_rect": [
+          125.36,
+          415.34,
+          695.5,
+          469.05
+        ],
+        "offscreen": [],
+        "marked_ocr_box": {
+          "x": 509.5,
+          "y": 822.03125,
+          "width": 264.4375,
+          "height": 26.671875
+        }
+      },
+      "method_ocr_rows": {
+        "baseline": 6,
+        "data": 6,
+        "columns": 9,
+        "both": 9
+      },
+      "live_comparisons": [
+        {
+          "method": "baseline",
+          "status": 200,
+          "server_ms": 295.19,
+          "fields": {
+            "issuer": null,
+            "date": null,
+            "amount": null
+          },
+          "ocr_rows": 6,
+          "rendered": "방금 실행 · 기존 모델\n\n발행처 빈값 · 거래일자 빈값 · 결제금액 빈값\n\n서버 처리 295.2 ms · 클릭부터 결과 표시까지 364 ms"
+        },
+        {
+          "method": "data",
+          "status": 200,
+          "server_ms": 163.93,
+          "fields": {
+            "issuer": null,
+            "date": null,
+            "amount": null
+          },
+          "ocr_rows": 6,
+          "rendered": "방금 실행 · 학습 데이터 확대\n\n발행처 빈값 · 거래일자 빈값 · 결제금액 빈값\n\n서버 처리 163.9 ms · 클릭부터 결과 표시까지 181 ms"
+        },
+        {
+          "method": "columns",
+          "status": 200,
+          "server_ms": 362.25,
+          "fields": {
+            "issuer": null,
+            "date": "2027-02-16",
+            "amount": null
+          },
+          "ocr_rows": 9,
+          "rendered": "방금 실행 · 열 분리 읽기\n\n발행처 빈값 · 거래일자 2027-02-16 · 결제금액 빈값\n\n서버 처리 362.3 ms · 클릭부터 결과 표시까지 380 ms"
+        },
+        {
+          "method": "both",
+          "status": 200,
+          "server_ms": 282.24,
+          "fields": {
+            "issuer": null,
+            "date": "2027-02-16",
+            "amount": null
+          },
+          "ocr_rows": 9,
+          "rendered": "방금 실행 · 두 변경 결합\n\n발행처 빈값 · 거래일자 2027-02-16 · 결제금액 빈값\n\n서버 처리 282.2 ms · 클릭부터 결과 표시까지 297 ms"
+        }
+      ],
+      "raw_links": [
+        "columns/runs/discovery.json",
+        "columns/protocol.json",
+        "columns/results/summary.json",
+        "columns/results/failures.json",
+        "columns/runs/test.json",
+        "columns/results/timing.json",
+        "columns/results/regression/summary.json",
+        "columns/runs/regression.json"
+      ],
+      "holdout": {
+        "field_evidence_case": "cx-printing-01-clean",
+        "gold": {
+          "issuer": "초록인쇄소",
+          "date": "2028-10-03",
+          "amount": "22500"
+        },
+        "both": {
+          "amount": null,
+          "date": "2028-10-03",
+          "issuer": "지모조지"
+        },
+        "legacy_lost_fields": {
+          "data": 0,
+          "columns": 0,
+          "both": 0
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "first_view": {
+        "width": 390,
+        "scroll_width": 390,
+        "image_rect": [
+          34.8,
+          269.84,
+          320.41,
+          216.08
+        ],
+        "offscreen": [],
+        "marked_ocr_box": {
+          "x": 211.75,
+          "y": 456.92742919921875,
+          "width": 121.828125,
+          "height": 12.28125
+        }
+      },
+      "method_ocr_rows": {
+        "baseline": 6,
+        "data": 6,
+        "columns": 9,
+        "both": 9
+      },
+      "live_comparisons": [
+        {
+          "method": "both",
+          "status": 200,
+          "server_ms": 308.27,
+          "fields": {
+            "issuer": null,
+            "date": "2027-02-16",
+            "amount": null
+          },
+          "ocr_rows": 9,
+          "rendered": "방금 실행 · 두 변경 결합\n\n발행처 빈값 · 거래일자 2027-02-16 · 결제금액 빈값\n\n서버 처리 308.3 ms · 클릭부터 결과 표시까지 329 ms"
+        }
+      ],
+      "raw_links": [
+        "columns/runs/discovery.json",
+        "columns/protocol.json",
+        "columns/results/summary.json",
+        "columns/results/failures.json",
+        "columns/runs/test.json",
+        "columns/results/timing.json",
+        "columns/results/regression/summary.json",
+        "columns/runs/regression.json"
+      ],
+      "holdout": {
+        "field_evidence_case": "cx-printing-01-clean",
+        "gold": {
+          "issuer": "초록인쇄소",
+          "date": "2028-10-03",
+          "amount": "22500"
+        },
+        "both": {
+          "amount": null,
+          "date": "2028-10-03",
+          "issuer": "지모조지"
+        },
+        "legacy_lost_fields": {
+          "data": 0,
+          "columns": 0,
+          "both": 0
+        }
+      }
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "first_view": {
+        "width": 360,
+        "scroll_width": 360,
+        "image_rect": [
+          33.3,
+          306.18,
+          293.41,
+          197.88
+        ],
+        "offscreen": [],
+        "marked_ocr_box": {
+          "x": 195.34375,
+          "y": 477.130615234375,
+          "width": 111.5625,
+          "height": 11.25
+        }
+      },
+      "method_ocr_rows": {
+        "baseline": 6,
+        "data": 6,
+        "columns": 9,
+        "both": 9
+      },
+      "live_comparisons": [
+        {
+          "method": "both",
+          "status": 200,
+          "server_ms": 316.91,
+          "fields": {
+            "issuer": null,
+            "date": "2027-02-16",
+            "amount": null
+          },
+          "ocr_rows": 9,
+          "rendered": "방금 실행 · 두 변경 결합\n\n발행처 빈값 · 거래일자 2027-02-16 · 결제금액 빈값\n\n서버 처리 316.9 ms · 클릭부터 결과 표시까지 329 ms"
+        }
+      ],
+      "raw_links": [
+        "columns/runs/discovery.json",
+        "columns/protocol.json",
+        "columns/results/summary.json",
+        "columns/results/failures.json",
+        "columns/runs/test.json",
+        "columns/results/timing.json",
+        "columns/results/regression/summary.json",
+        "columns/runs/regression.json"
+      ],
+      "holdout": {
+        "field_evidence_case": "cx-printing-01-clean",
+        "gold": {
+          "issuer": "초록인쇄소",
+          "date": "2028-10-03",
+          "amount": "22500"
+        },
+        "both": {
+          "amount": null,
+          "date": "2028-10-03",
+          "issuer": "지모조지"
+        },
+        "legacy_lost_fields": {
+          "data": 0,
+          "columns": 0,
+          "both": 0
+        }
+      }
+    }
+  ],
+  "offline": {
+    "saved_interactions": [
+      "discovery",
+      "comparison",
+      "filtered held-out image",
+      "raw summary"
+    ],
+    "delivery": "One intercepted initial HTML response, managed Chromium offline",
+    "subsequent_network_requests": 0,
+    "html_bytes": 5291342,
+    "sha256": "66ea31e3986f70d75c071ad90d85bcb39af62e3dcdab46bed1e272b5db5cf332"
+  }
+}
