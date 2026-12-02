@@ -1,0 +1,447 @@
+{
+  "case": "new-settlement-01-clean",
+  "chromium": "156.0.8078.79",
+  "scope": "Private same-host HTTP, fixed PNG already present on server. Includes request, PNG open/decode, fresh OCR and KIE, response and two animation frames after DOM update. Excludes upload, browser startup and model loading. One full warmup per arm and viewport. Mobile viewport emulated on same CPU.",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "samples": [
+        {
+          "repeat": 1,
+          "method": "data",
+          "server_ms": 168.09,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 1,
+          "method": "columns",
+          "server_ms": 312.28,
+          "click_to_paint_ms": 328
+        },
+        {
+          "repeat": 1,
+          "method": "both",
+          "server_ms": 287.13,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 1,
+          "method": "baseline",
+          "server_ms": 157.17,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 2,
+          "method": "columns",
+          "server_ms": 290.59,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 2,
+          "method": "both",
+          "server_ms": 313.09,
+          "click_to_paint_ms": 329
+        },
+        {
+          "repeat": 2,
+          "method": "baseline",
+          "server_ms": 153.46,
+          "click_to_paint_ms": 163
+        },
+        {
+          "repeat": 2,
+          "method": "data",
+          "server_ms": 179.89,
+          "click_to_paint_ms": 196
+        },
+        {
+          "repeat": 3,
+          "method": "both",
+          "server_ms": 282.59,
+          "click_to_paint_ms": 295
+        },
+        {
+          "repeat": 3,
+          "method": "baseline",
+          "server_ms": 152.85,
+          "click_to_paint_ms": 162
+        },
+        {
+          "repeat": 3,
+          "method": "data",
+          "server_ms": 208.94,
+          "click_to_paint_ms": 230
+        },
+        {
+          "repeat": 3,
+          "method": "columns",
+          "server_ms": 276.64,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 4,
+          "method": "baseline",
+          "server_ms": 160.56,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 4,
+          "method": "data",
+          "server_ms": 166.7,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 4,
+          "method": "columns",
+          "server_ms": 284.36,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 4,
+          "method": "both",
+          "server_ms": 291.33,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 5,
+          "method": "data",
+          "server_ms": 158.85,
+          "click_to_paint_ms": 179
+        },
+        {
+          "repeat": 5,
+          "method": "columns",
+          "server_ms": 274.03,
+          "click_to_paint_ms": 280
+        },
+        {
+          "repeat": 5,
+          "method": "both",
+          "server_ms": 278.05,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 5,
+          "method": "baseline",
+          "server_ms": 150.3,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 6,
+          "method": "columns",
+          "server_ms": 271.28,
+          "click_to_paint_ms": 280
+        },
+        {
+          "repeat": 6,
+          "method": "both",
+          "server_ms": 275.12,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 6,
+          "method": "baseline",
+          "server_ms": 160.83,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 6,
+          "method": "data",
+          "server_ms": 164.13,
+          "click_to_paint_ms": 179
+        },
+        {
+          "repeat": 7,
+          "method": "both",
+          "server_ms": 284.72,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 7,
+          "method": "baseline",
+          "server_ms": 158.79,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 7,
+          "method": "data",
+          "server_ms": 150.64,
+          "click_to_paint_ms": 163
+        },
+        {
+          "repeat": 7,
+          "method": "columns",
+          "server_ms": 275.08,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 8,
+          "method": "baseline",
+          "server_ms": 168.51,
+          "click_to_paint_ms": 179
+        },
+        {
+          "repeat": 8,
+          "method": "data",
+          "server_ms": 165.04,
+          "click_to_paint_ms": 177
+        },
+        {
+          "repeat": 8,
+          "method": "columns",
+          "server_ms": 293.58,
+          "click_to_paint_ms": 313
+        },
+        {
+          "repeat": 8,
+          "method": "both",
+          "server_ms": 301.52,
+          "click_to_paint_ms": 312
+        }
+      ],
+      "click_to_paint": {
+        "baseline": {
+          "n": 8,
+          "p50_ms": 164.0,
+          "p95_ms": 180.0
+        },
+        "data": {
+          "n": 8,
+          "p50_ms": 179.5,
+          "p95_ms": 218.1
+        },
+        "columns": {
+          "n": 8,
+          "p50_ms": 296.0,
+          "p95_ms": 322.8
+        },
+        "both": {
+          "n": 8,
+          "p50_ms": 297.0,
+          "p95_ms": 323.1
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "samples": [
+        {
+          "repeat": 1,
+          "method": "data",
+          "server_ms": 167.9,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 1,
+          "method": "columns",
+          "server_ms": 278.55,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 1,
+          "method": "both",
+          "server_ms": 275.84,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 1,
+          "method": "baseline",
+          "server_ms": 155.97,
+          "click_to_paint_ms": 165
+        },
+        {
+          "repeat": 2,
+          "method": "columns",
+          "server_ms": 274.51,
+          "click_to_paint_ms": 295
+        },
+        {
+          "repeat": 2,
+          "method": "both",
+          "server_ms": 268.78,
+          "click_to_paint_ms": 280
+        },
+        {
+          "repeat": 2,
+          "method": "baseline",
+          "server_ms": 158.85,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 2,
+          "method": "data",
+          "server_ms": 157.7,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 3,
+          "method": "both",
+          "server_ms": 281.08,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 3,
+          "method": "baseline",
+          "server_ms": 186.26,
+          "click_to_paint_ms": 196
+        },
+        {
+          "repeat": 3,
+          "method": "data",
+          "server_ms": 157.1,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 3,
+          "method": "columns",
+          "server_ms": 282.34,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 4,
+          "method": "baseline",
+          "server_ms": 156.16,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 4,
+          "method": "data",
+          "server_ms": 162.26,
+          "click_to_paint_ms": 179
+        },
+        {
+          "repeat": 4,
+          "method": "columns",
+          "server_ms": 299.73,
+          "click_to_paint_ms": 312
+        },
+        {
+          "repeat": 4,
+          "method": "both",
+          "server_ms": 281.12,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 5,
+          "method": "data",
+          "server_ms": 156.08,
+          "click_to_paint_ms": 163
+        },
+        {
+          "repeat": 5,
+          "method": "columns",
+          "server_ms": 270.44,
+          "click_to_paint_ms": 280
+        },
+        {
+          "repeat": 5,
+          "method": "both",
+          "server_ms": 270.59,
+          "click_to_paint_ms": 280
+        },
+        {
+          "repeat": 5,
+          "method": "baseline",
+          "server_ms": 157.25,
+          "click_to_paint_ms": 164
+        },
+        {
+          "repeat": 6,
+          "method": "columns",
+          "server_ms": 290.02,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 6,
+          "method": "both",
+          "server_ms": 289.31,
+          "click_to_paint_ms": 295
+        },
+        {
+          "repeat": 6,
+          "method": "baseline",
+          "server_ms": 165.72,
+          "click_to_paint_ms": 181
+        },
+        {
+          "repeat": 6,
+          "method": "data",
+          "server_ms": 170.03,
+          "click_to_paint_ms": 180
+        },
+        {
+          "repeat": 7,
+          "method": "both",
+          "server_ms": 289.58,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 7,
+          "method": "baseline",
+          "server_ms": 162.83,
+          "click_to_paint_ms": 176
+        },
+        {
+          "repeat": 7,
+          "method": "data",
+          "server_ms": 162.0,
+          "click_to_paint_ms": 196
+        },
+        {
+          "repeat": 7,
+          "method": "columns",
+          "server_ms": 282.01,
+          "click_to_paint_ms": 297
+        },
+        {
+          "repeat": 8,
+          "method": "baseline",
+          "server_ms": 178.85,
+          "click_to_paint_ms": 196
+        },
+        {
+          "repeat": 8,
+          "method": "data",
+          "server_ms": 200.28,
+          "click_to_paint_ms": 212
+        },
+        {
+          "repeat": 8,
+          "method": "columns",
+          "server_ms": 278.05,
+          "click_to_paint_ms": 296
+        },
+        {
+          "repeat": 8,
+          "method": "both",
+          "server_ms": 274.42,
+          "click_to_paint_ms": 281
+        }
+      ],
+      "click_to_paint": {
+        "baseline": {
+          "n": 8,
+          "p50_ms": 178.0,
+          "p95_ms": 196.0
+        },
+        "data": {
+          "n": 8,
+          "p50_ms": 179.5,
+          "p95_ms": 206.4
+        },
+        "columns": {
+          "n": 8,
+          "p50_ms": 296.0,
+          "p95_ms": 306.8
+        },
+        "both": {
+          "n": 8,
+          "p50_ms": 296.0,
+          "p95_ms": 297.0
+        }
+      }
+    }
+  ]
+}
