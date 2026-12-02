@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "base_commit": "d026338c77515a7913ef5a5e7f90ff657f12579d",
+  "question": "For previously unseen Korean synthetic two-column layout families, which change recovers more exact issuer, date and payable amount fields: training with more varied labeled forms, or column-aware reading?",
+  "hypothesis": "Either intervention can help on its own. Column-aware reading should have a larger standalone benefit on two-column field exact match because ranker training alone cannot split merged OCR rows. No direction is assumed for the interaction.",
+  "arms": {
+    "baseline": "Frozen existing FormsReader learned fallback, original page OCR",
+    "data": "Expanded-data ranker, original page OCR",
+    "columns": "Frozen existing ranker, column-aware OCR and reading",
+    "both": "Expanded-data ranker, column-aware OCR and reading"
+  },
+  "controls": "Run every arm on each identical image; within each reading path, use identical OCR for both rankers. Reuse the same expanded-data weights across both reading paths. Record any changes beyond these switches. Do not use test labels, images, OCR or predictions to tune algorithms or checkpoints. Freeze trained weights and reader before scoring.",
+  "sets": {
+    "discovery": "Previously published new-settlement-01-clean. Known failure chosen before the new holdout, for illustration only.",
+    "test": "All images in the new test manifest, including every quality view of every transaction. Families must be distinct from fitting and validation. Test is the primary analysis.",
+    "regression": "Locked existing single-column test references. Report on their own, with exact IDs, all four arms and baseline->candidate losses. Do not pool with new held-out forms."
+  },
+  "metrics": {
+    "primary": "Correct slots divided by all issuer/date/amount slots. Equality on canonical typed field values as in the existing scorer. A null return is held and is a miss. A different non-null return is wrong. Report counts for each field.",
+    "secondary": "All-three-fields-correct page count and rate, role-aware one-to-one IoU>=0.5 micro F1 and by role, original doclab.metrics corpus CER (NFC, strip whitespace, order both transcripts by vertical centers then horizontal position). CER is affected by layout and segmentation, and does not measure logical column order alone.",
+    "order_diagnostic": "If the corpus explicitly defines logical gold order, also report edit distance between that order and emitted prediction order, corpus normalized by gold character count. Do not silently treat renderer paint order as logical order.",
+    "groups": "Overall, each family, each quality and each family/quality intersection. Keep all original denominators and report the actual sample sizes. Record every non-exact field, predicted/expected value, selected source and OCR evidence where available.",
+    "transitions": "For each field, record the full exact/wrong/held transition matrix baseline->data, baseline->columns, baseline->both, data->both, columns->both, data->columns. Include all cells and exact->error counts, including on single-column controls.",
+    "contrasts": {
+      "data_minus_baseline": "Standalone expanded training effect",
+      "columns_minus_baseline": "Standalone column-aware reading effect",
+      "columns_minus_data": "Direct contrast between the standalone interventions",
+      "both_minus_baseline": "Combined change",
+      "both_minus_data": "Reading effect with expanded training",
+      "both_minus_columns": "Training effect with column-aware reading",
+      "data_main": "[(data-baseline)+(both-columns)] / 2",
+      "columns_main": "[(columns-baseline)+(both-data)] / 2",
+      "interaction": "(both-columns)-(data-baseline)"
+    },
+    "uncertainty": "On the primary test set, percentile 95% paired bootstrap intervals for all listed exact-field-rate contrasts, 10000 draws with NumPy default_rng seed 73121. Resample transactions with replacement within each fixed test family. Carry all qualities, fields and four methods for each sampled transaction. Report observed transaction gain/tie/loss counts. These intervals condition on the sampled families, not a population of unseen families. Secondary slices are descriptive.",
+    "decision": "Report the signed columns-minus-data estimate and its interval. If the interval includes zero, the tested pages leave relative advantage unresolved. Discuss all-three-exact, wrong fills, precise failure examples, single-column losses and run-time scope alongside gains. Keep synthetic-domain limits explicit."
+  },
+  "audit": "Check exact set of IDs and output methods, image hashes where recorded, field schema and valid region evidence indices. Compare frozen baseline on reused controls with archived predictions where available. Record mismatches as counts, not as passing replay. Keep the primary summary and all examples reproducible from the locked references and prediction artifacts. No selective exclusions or post-test tuning."
+}
