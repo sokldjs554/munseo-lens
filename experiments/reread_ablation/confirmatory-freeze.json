@@ -2,7 +2,7 @@
   "base": "d16a879e83f119cd066ff5a21491909ba786c779",
   "commits": {
     "corpus": "c2edf4dcf7914c47a3fc1465ed6ef663008a6b3d",
-    "evaluator": "a9129cf7b716f58baae204ac801364e1db5a5559",
+    "evaluator": "286439578b673087eea334d12b889f3f94ef1b2b",
     "policy": "f09d749eeec1fe051faea2b34d765fea9266835d",
     "protocol": "3ab5dde3b8261f238b86ea6890c5392c708b216b"
   },
@@ -67,7 +67,7 @@
     "experiments/reread_ablation/corpus/images/rr-water_meter-06-degraded.png": "ef1e3e914edbd9b2173c39ed65f237c5f98b2fba4f849f65f6165a6df3aedc20",
     "experiments/reread_ablation/corpus/seal.json": "0dce6355937927295f05d0f504d1c5bbc06a8fba079e163970a1d408c765be8f",
     "experiments/reread_ablation/corpus/test.json": "f3a8311401915359c44aae3026355fe3b0a4c2033ebc31117f28f5bbe7c67495",
-    "experiments/reread_ablation/evaluate.py": "5f23a4314f78dfd60fa883773cdedc7111caedde16223b85d21e9bed2013f77a",
+    "experiments/reread_ablation/evaluate.py": "5ea03b89ee25b5504b053647b696376e156f371d69f8b04cae3b44ddd18b522a",
     "experiments/reread_ablation/methods.py": "8ceb5fc975e45075483ef848b44fc73e1926ba07c6522424176cf3abcc74d99a",
     "experiments/reread_ablation/protocol.md": "65b53226c104251a863a75e95ff35ef6ce2f8794b516db616f1e4bd86e9a370d",
     "experiments/selective/evaluate.py": "77d2f7b5db40e9e31953cf2ba8a949a2d9a12b8314e60ba6a4e06205d175d5b2",
@@ -79,6 +79,6 @@
     "tests/test_reread_ablation_evaluate.py": "16f8852b7a2a0f422bfed1f2dfb5707cdfdf8fcd7f6bd10b811ce824dfc0cb00",
     "tests/test_reread_ablation_methods.py": "f20e201390c08cafa7d09f7c5ea8d08f481a018d2e28668f7b0feb3a7bfa05d8"
   },
-  "inputs_commit": "a9129cf7b716f58baae204ac801364e1db5a5559",
+  "inputs_commit": "286439578b673087eea334d12b889f3f94ef1b2b",
   "suite": "confirmatory"
 }

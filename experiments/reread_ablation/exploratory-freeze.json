@@ -2,7 +2,7 @@
   "base": "d16a879e83f119cd066ff5a21491909ba786c779",
   "commits": {
     "corpus": "997f08f1e045625209812b4fa39c10fd2ffd8e87",
-    "evaluator": "a9129cf7b716f58baae204ac801364e1db5a5559",
+    "evaluator": "286439578b673087eea334d12b889f3f94ef1b2b",
     "policy": "f09d749eeec1fe051faea2b34d765fea9266835d",
     "protocol": "3ab5dde3b8261f238b86ea6890c5392c708b216b"
   },
@@ -14,7 +14,7 @@
     "doclab/model.py": "75b43eb78d10eae7eaeed52ec5ad6b5bac4df92935dff04c3946ecaeb38e6d9b",
     "doclab/pipeline.py": "7b2193a230997cc8cf69cbbb3d67ade9dba2e552005ac610d3b5a5d0a71988ca",
     "experiments/columns/infer.py": "49285e6499f655c5e29d788494313ff87b7d274819b50119a2acf2a52ee443b4",
-    "experiments/reread_ablation/evaluate.py": "5f23a4314f78dfd60fa883773cdedc7111caedde16223b85d21e9bed2013f77a",
+    "experiments/reread_ablation/evaluate.py": "5ea03b89ee25b5504b053647b696376e156f371d69f8b04cae3b44ddd18b522a",
     "experiments/reread_ablation/methods.py": "8ceb5fc975e45075483ef848b44fc73e1926ba07c6522424176cf3abcc74d99a",
     "experiments/reread_ablation/protocol.md": "65b53226c104251a863a75e95ff35ef6ce2f8794b516db616f1e4bd86e9a370d",
     "experiments/selective/corpus/images/sel-cold_storage-01-clean.png": "07c685ea278cfbcd880f5c008ed5f9e6e9c94c74d8cf11119fe70ff7a5b1b584",
@@ -93,6 +93,6 @@
     "models/layout.onnx": "70a21689ab7d671a98379532844d8036aac2f8565286e0812877d59e4f86f028",
     "tests/test_reread_ablation_evaluate.py": "16f8852b7a2a0f422bfed1f2dfb5707cdfdf8fcd7f6bd10b811ce824dfc0cb00"
   },
-  "inputs_commit": "a9129cf7b716f58baae204ac801364e1db5a5559",
+  "inputs_commit": "286439578b673087eea334d12b889f3f94ef1b2b",
   "suite": "exploratory"
 }
