@@ -1,0 +1,99 @@
+{
+  "documents": 24,
+  "images": 48,
+  "families": [
+    "cemetery_garden",
+    "interpreter_assignment",
+    "vet_vaccination",
+    "water_meter"
+  ],
+  "manifest_sha256": "f3a8311401915359c44aae3026355fe3b0a4c2033ebc31117f28f5bbe7c67495",
+  "generator_sha256": "8db52c51b885ea848aba2103f7735904fbeba12c7a42b9c6644e4272cce1958b",
+  "pillow": "13.0.0",
+  "font_sha256": {
+    "NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+    "NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+    "NotoSerifCJK-Regular.ttc": "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d",
+    "NotoSerifCJK-Bold.ttc": "1505ee3b9c0890fae6302ee0e9c6fd74d690f4a55a6ace1d9944f3f6352d622d"
+  },
+  "prior_manifests": {
+    "data/manifest.json": {
+      "sha256": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+      "rows": 252
+    },
+    "experiments/unseen_forms/manifest.json": {
+      "sha256": "2b0eb0463a7e735464872ead47ad0ce0263cfe042c44af2cb3780d56f6725813",
+      "rows": 72
+    },
+    "experiments/columns/corpus/train.json": {
+      "sha256": "faf412b5caebe803582033719323c1d801984e5db738cd1781fbd6731e2165a0",
+      "rows": 96
+    },
+    "experiments/columns/corpus/val.json": {
+      "sha256": "4cc228c928f2ef11f90032c4d6219a93bb3ea2e0f4189b95411e75e0b54feddd",
+      "rows": 24
+    },
+    "experiments/columns/corpus/test.json": {
+      "sha256": "46fac1a9055f417355602f342e73d3f6669267b8fc7ad18bd2f52e690aee1f21",
+      "rows": 36
+    },
+    "experiments/selective/corpus/test.json": {
+      "sha256": "906d3ad6eb293fcd18d96b4bc7f3b2ea7b18ec9879272e60767398fc43757d94",
+      "rows": 64
+    },
+    "experiments/selective/corpus/blind.json": {
+      "sha256": "540b2ba7984216c9cd6a7cf043fd75311cc124ecc3a35c020e0a58ff3fe2ced6",
+      "rows": 1
+    }
+  },
+  "image_sha256": {
+    "images/rr-vet_vaccination-01-clean.png": "eb4e9ead7a833faf025ce10234c1b36af689ac80b24021619db03015d0ebb8bf",
+    "images/rr-vet_vaccination-01-degraded.png": "3f627b05873a000fabf821d4e5ef61b2e182929bc6a320d2fa7144a1c0a513cd",
+    "images/rr-vet_vaccination-02-clean.png": "cc55776d0a47cb5dc15ccb8d7490f9f515c111f63ad2bd66d899018cdfa8dc13",
+    "images/rr-vet_vaccination-02-degraded.png": "79840535681e13697ee7ec80d2099cb2e89fafd5c82decd426a94f2d14fb46fb",
+    "images/rr-vet_vaccination-03-clean.png": "32681cfa2e4ff09c5a4a96ecb88edaa4e82e1ccf021065a016dcbb01b963ff89",
+    "images/rr-vet_vaccination-03-degraded.png": "f857fefe5f584a894e12db073169b9434b9bc1a639e7d6b40bc96b91c2a7d6e3",
+    "images/rr-vet_vaccination-04-clean.png": "20c8fe098b663a816fe2815ea9b46455de0055335d854f806c805f644089f8ce",
+    "images/rr-vet_vaccination-04-degraded.png": "9ed6a3cda05f187a20aed0458a8e7feda649a5fe69cf7649b5a7a2456303bad9",
+    "images/rr-vet_vaccination-05-clean.png": "e94c17ab3f63d9e3d0eaa63e2043079dae3dd97aed9e3e2e5e958515829acae9",
+    "images/rr-vet_vaccination-05-degraded.png": "9842c146adf5045032ef6f2f96e12586619e17e2570f403b7124c3655a58e1d1",
+    "images/rr-vet_vaccination-06-clean.png": "a538fecc26e6b12688be7a73850a939b2058fbe2e68e65214a28ce5de792ddb7",
+    "images/rr-vet_vaccination-06-degraded.png": "a94455e66a1f04032fb650c7a72a096da8ba9fac9f56df4dc93387881e49bc14",
+    "images/rr-water_meter-01-clean.png": "400c08cafc363e7d98b61b85c2657cec7b885a33bc27708d6eafd9cffac1e958",
+    "images/rr-water_meter-01-degraded.png": "31dbc6d6e7914f8b68ac0887072420a7f6a588069f092532593dcd143182aaee",
+    "images/rr-water_meter-02-clean.png": "9eddca2d4b433af0545caa6c8395fa5b5cd2a3ec2d95d7c87c0e3c21722aceb5",
+    "images/rr-water_meter-02-degraded.png": "af2aac97ea26d7f64ff82528fc74593faf9ca47f2aafaf00bc2c5d1ff8aa38e0",
+    "images/rr-water_meter-03-clean.png": "b77a643330114df5f22bcac1742829fcba12ca51921172f7cf1dae3acd9899cb",
+    "images/rr-water_meter-03-degraded.png": "87cc7cbde03cdc5af23666197826fe0bd91d4160f72f7aa185dc45939b63c4a7",
+    "images/rr-water_meter-04-clean.png": "c012c2853a58c930c542e0364859f06a7581de47f7cecb11c6946e2d525f8977",
+    "images/rr-water_meter-04-degraded.png": "5e1cd554a92e391276405cb3c3ebda6cdec67c21f1daef35376cfc51d7a0a6f7",
+    "images/rr-water_meter-05-clean.png": "0a0bd8897fcc4bfb2ea7b78e8fcc6cad7f651297c4b58d3cbe7efbce373f3574",
+    "images/rr-water_meter-05-degraded.png": "864f42e5b430319f9c707919ee82b3724f22490b9ce9553141030eeb50e91611",
+    "images/rr-water_meter-06-clean.png": "db04e730f6ee20af0212986d509da4d3b2e7dd51c456d134feafa24116d93a54",
+    "images/rr-water_meter-06-degraded.png": "ef1e3e914edbd9b2173c39ed65f237c5f98b2fba4f849f65f6165a6df3aedc20",
+    "images/rr-interpreter_assignment-01-clean.png": "c9fb1c998ef7388bd965ddad3f788c00f0c6e0bbcf5c1a210fe8122a7acc4d03",
+    "images/rr-interpreter_assignment-01-degraded.png": "4a9a87d54e87cdb869e8067201769a6d93cf119abbd2eec8665c9bd42ee27524",
+    "images/rr-interpreter_assignment-02-clean.png": "698bb173d3dc773bca87f81c7903cf018ed2f1d60ed3fa0aa76e4c7a3bbbe67e",
+    "images/rr-interpreter_assignment-02-degraded.png": "7328a1eb818568f7b27ed5560bdd91c614ac09f24e44a03d4cdd4a775194ebec",
+    "images/rr-interpreter_assignment-03-clean.png": "7eb3e14d60493db790a8a3b2e079142768c55aab807c7640f6636d7ebf94f923",
+    "images/rr-interpreter_assignment-03-degraded.png": "f21566307977ec762e3e35367d51396bf3b8aff4a79ce9316a1fd320c106533f",
+    "images/rr-interpreter_assignment-04-clean.png": "91da99b04355942ea272402503eeb65c79518a467ef241d46ed5e804c4498a06",
+    "images/rr-interpreter_assignment-04-degraded.png": "8c02be4eb2c0dce038deffd62fab671f39d757a7cf5165572f9c18edcc363e9e",
+    "images/rr-interpreter_assignment-05-clean.png": "6a472e2db4d3f4cef948b1fe997919c2843a69209adf901517d36186ba39f65e",
+    "images/rr-interpreter_assignment-05-degraded.png": "a7fe37f7b2ca80adab2e788e27c816a83009bd6fadd37999d872a28054d7f54f",
+    "images/rr-interpreter_assignment-06-clean.png": "116913540720f7862cea66a95f0349be851511e6a8382f2d72339a04baeb69c7",
+    "images/rr-interpreter_assignment-06-degraded.png": "4e6c01f2c1cf237bcaf21b887431686b7ee760e6c4e61be65723809c53367576",
+    "images/rr-cemetery_garden-01-clean.png": "8ac15403cd238e75a7ac3855b45ef3a34cb38c78e8beb3c0a56412649df2ebdb",
+    "images/rr-cemetery_garden-01-degraded.png": "8276965e47296c9cceb3eb698494dcbf4f5474e6276f62087cab7a7665e27312",
+    "images/rr-cemetery_garden-02-clean.png": "ade525a2ffde3ef2670491b3d3ff62c42183a225351799941346178e4ff3efb2",
+    "images/rr-cemetery_garden-02-degraded.png": "1d41a761f1fa1d9200101ee8cd66c3bf2b36af441301bdb8f3a0c336c90259cc",
+    "images/rr-cemetery_garden-03-clean.png": "f4e3c90f7c04373f9a27b91fb667473f427ff0d309c76afe7dd497ca2c060c54",
+    "images/rr-cemetery_garden-03-degraded.png": "06979b53d50f5a2ed9a5e26a46570f3e4865e502acc997ed60941a16c74248dc",
+    "images/rr-cemetery_garden-04-clean.png": "7cb87bc5f9a1838593a675a35dab6462b36829ca179c450502252b638bfc5752",
+    "images/rr-cemetery_garden-04-degraded.png": "904cd8d27ec05dd1875d9ce813961cd4a2151b2b0466af2ec4cf7e7647f93bff",
+    "images/rr-cemetery_garden-05-clean.png": "4609de87a07f7f7764fd4ae1b8693544a3d92f0914ea4e800f2ccb65309e50f6",
+    "images/rr-cemetery_garden-05-degraded.png": "4711b0e448eb4018d90ab13d5448902e55754353912847b90f49cfc6c5d420a7",
+    "images/rr-cemetery_garden-06-clean.png": "2de187faca9edc37a46722f20ac57872113303d78635b9b2ecfe2d18180dbfef",
+    "images/rr-cemetery_garden-06-degraded.png": "99d817c410d97e7be888f679bf424d237565681979f8378e808d8e80b42238c3"
+  }
+}

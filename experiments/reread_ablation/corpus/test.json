@@ -1,0 +1,8858 @@
+[
+  {
+    "id": "rr-vet_vaccination-01-clean",
+    "document": "rr-vet_vaccination-01",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-01-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "물비늘동물의원",
+      "date": "2032-03-03",
+      "amount": "26350"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-318",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   물비늘동물의원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물비늘동물의원"
+      },
+      {
+        "text": "발행일   2032.03.03",
+        "box": [
+          400,
+          108,
+          577,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-03"
+      },
+      {
+        "text": "동물명   뭉치",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.03.01",
+        "box": [
+          40,
+          358,
+          145,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,500원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     26,350원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "26350"
+      },
+      {
+        "text": "다음 접종 예정   2032.04.12",
+        "box": [
+          40,
+          539,
+          240,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-01-degraded",
+    "document": "rr-vet_vaccination-01",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-01-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "물비늘동물의원",
+      "date": "2032-03-03",
+      "amount": "26350"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-318",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   물비늘동물의원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물비늘동물의원"
+      },
+      {
+        "text": "발행일   2032.03.03",
+        "box": [
+          400,
+          108,
+          577,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-03"
+      },
+      {
+        "text": "동물명   뭉치",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.03.01",
+        "box": [
+          40,
+          358,
+          145,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,500원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     26,350원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "26350"
+      },
+      {
+        "text": "다음 접종 예정   2032.04.12",
+        "box": [
+          40,
+          539,
+          240,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-02-clean",
+    "document": "rr-vet_vaccination-02",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-02-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "토리별동물진료소",
+      "date": "2032-03-14",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-319",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   토리별동물진료소",
+        "box": [
+          36,
+          105,
+          312,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "토리별동물진료소"
+      },
+      {
+        "text": "발행일   2032/03/14",
+        "box": [
+          400,
+          108,
+          582,
+          130
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-14"
+      },
+      {
+        "text": "동물명   나리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/03/12",
+        "box": [
+          40,
+          358,
+          150,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,570원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     산정 보류",
+        "box": [
+          52,
+          451,
+          331,
+          479
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다음 접종 예정   2032/04/23",
+        "box": [
+          40,
+          539,
+          244,
+          557
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-02-degraded",
+    "document": "rr-vet_vaccination-02",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-02-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "토리별동물진료소",
+      "date": "2032-03-14",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-319",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   토리별동물진료소",
+        "box": [
+          36,
+          105,
+          312,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "토리별동물진료소"
+      },
+      {
+        "text": "발행일   2032/03/14",
+        "box": [
+          400,
+          108,
+          582,
+          130
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-14"
+      },
+      {
+        "text": "동물명   나리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/03/12",
+        "box": [
+          40,
+          358,
+          150,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,570원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     산정 보류",
+        "box": [
+          52,
+          451,
+          331,
+          479
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다음 접종 예정   2032/04/23",
+        "box": [
+          40,
+          539,
+          244,
+          557
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-03-clean",
+    "document": "rr-vet_vaccination-03",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-03-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "잔별숲동물병원",
+      "date": "2032-03-25",
+      "amount": "30150"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-320",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   잔별숲동물병원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔별숲동물병원"
+      },
+      {
+        "text": "발행일   2032-03-25",
+        "box": [
+          400,
+          108,
+          580,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-25"
+      },
+      {
+        "text": "동물명   보리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-03-23",
+        "box": [
+          40,
+          358,
+          148,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,640원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     30,150원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "30150"
+      },
+      {
+        "text": "다음 접종 예정   2032-05-04",
+        "box": [
+          40,
+          539,
+          242,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-03-degraded",
+    "document": "rr-vet_vaccination-03",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-03-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "잔별숲동물병원",
+      "date": "2032-03-25",
+      "amount": "30150"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-320",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   잔별숲동물병원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔별숲동물병원"
+      },
+      {
+        "text": "발행일   2032-03-25",
+        "box": [
+          400,
+          108,
+          580,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-03-25"
+      },
+      {
+        "text": "동물명   보리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-03-23",
+        "box": [
+          40,
+          358,
+          148,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,640원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     30,150원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "30150"
+      },
+      {
+        "text": "다음 접종 예정   2032-05-04",
+        "box": [
+          40,
+          539,
+          242,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-04-clean",
+    "document": "rr-vet_vaccination-04",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-04-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": null,
+      "date": "2032-04-05",
+      "amount": "43050"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-321",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   미기입",
+        "box": [
+          36,
+          105,
+          206,
+          128
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행일   2032.04.05",
+        "box": [
+          400,
+          108,
+          577,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-04-05"
+      },
+      {
+        "text": "동물명   단추",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.04.03",
+        "box": [
+          40,
+          358,
+          145,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,710원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     43,050원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "43050"
+      },
+      {
+        "text": "다음 접종 예정   2032.05.15",
+        "box": [
+          40,
+          539,
+          240,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-04-degraded",
+    "document": "rr-vet_vaccination-04",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-04-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": null,
+      "date": "2032-04-05",
+      "amount": "43050"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-321",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   미기입",
+        "box": [
+          36,
+          105,
+          206,
+          128
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행일   2032.04.05",
+        "box": [
+          400,
+          108,
+          577,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-04-05"
+      },
+      {
+        "text": "동물명   단추",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.04.03",
+        "box": [
+          40,
+          358,
+          145,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,710원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     43,050원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "43050"
+      },
+      {
+        "text": "다음 접종 예정   2032.05.15",
+        "box": [
+          40,
+          539,
+          240,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-05-clean",
+    "document": "rr-vet_vaccination-05",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-05-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "토리별동물진료소",
+      "date": null,
+      "amount": "29240"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-322",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   토리별동물진료소",
+        "box": [
+          36,
+          105,
+          312,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "토리별동물진료소"
+      },
+      {
+        "text": "발행일   미기재",
+        "box": [
+          400,
+          108,
+          530,
+          129
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "동물명   초롱",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/04/14",
+        "box": [
+          40,
+          358,
+          150,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,780원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     29,240원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "29240"
+      },
+      {
+        "text": "다음 접종 예정   2032/05/26",
+        "box": [
+          40,
+          539,
+          244,
+          557
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-05-degraded",
+    "document": "rr-vet_vaccination-05",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-05-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "토리별동물진료소",
+      "date": null,
+      "amount": "29240"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-322",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   토리별동물진료소",
+        "box": [
+          36,
+          105,
+          312,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "토리별동물진료소"
+      },
+      {
+        "text": "발행일   미기재",
+        "box": [
+          400,
+          108,
+          530,
+          129
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "동물명   초롱",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/04/14",
+        "box": [
+          40,
+          358,
+          150,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구름빛약품",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,780원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     29,240원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "29240"
+      },
+      {
+        "text": "다음 접종 예정   2032/05/26",
+        "box": [
+          40,
+          539,
+          244,
+          557
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-06-clean",
+    "document": "rr-vet_vaccination-06",
+    "family": "vet_vaccination",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-06-clean.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "잔별숲동물병원",
+      "date": "2032-04-27",
+      "amount": "32390"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-323",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   잔별숲동물병원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔별숲동물병원"
+      },
+      {
+        "text": "발행일   2032-04-27",
+        "box": [
+          400,
+          108,
+          580,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-04-27"
+      },
+      {
+        "text": "동물명   해리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-04-25",
+        "box": [
+          40,
+          358,
+          148,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,850원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     32,390원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "32390"
+      },
+      {
+        "text": "다음 접종 예정   2032-06-06",
+        "box": [
+          40,
+          539,
+          242,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-vet_vaccination-06-degraded",
+    "document": "rr-vet_vaccination-06",
+    "family": "vet_vaccination",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-vet_vaccination-06-degraded.png",
+    "width": 720,
+    "height": 580,
+    "gold": {
+      "issuer": "잔별숲동물병원",
+      "date": "2032-04-27",
+      "amount": "32390"
+    },
+    "regions": [
+      {
+        "text": "예방접종 수납 기록",
+        "box": [
+          36,
+          26,
+          313,
+          61
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "보호자 보관  V-323",
+        "box": [
+          513,
+          42,
+          647,
+          59
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행 병원   잔별숲동물병원",
+        "box": [
+          36,
+          105,
+          291,
+          128
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔별숲동물병원"
+      },
+      {
+        "text": "발행일   2032-04-27",
+        "box": [
+          400,
+          108,
+          580,
+          129
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-04-27"
+      },
+      {
+        "text": "동물명   해리",
+        "box": [
+          49,
+          181,
+          160,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "등록 구분   반려동물",
+        "box": [
+          334,
+          183,
+          492,
+          202
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종 이력",
+        "box": [
+          40,
+          254,
+          131,
+          277
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접종일",
+        "box": [
+          40,
+          306,
+          90,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "백신 공급처",
+        "box": [
+          257,
+          306,
+          345,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "약품 기준가",
+        "box": [
+          506,
+          306,
+          594,
+          324
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-04-25",
+        "box": [
+          40,
+          358,
+          148,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "마루뜰약재",
+        "box": [
+          257,
+          358,
+          354,
+          379
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "12,850원",
+        "box": [
+          506,
+          358,
+          589,
+          380
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 수납액     32,390원",
+        "box": [
+          52,
+          451,
+          338,
+          482
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "32390"
+      },
+      {
+        "text": "다음 접종 예정   2032-06-06",
+        "box": [
+          40,
+          539,
+          242,
+          556
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-01-clean",
+    "document": "rr-water_meter-01",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-01-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "나래샘수도사업소",
+      "date": null,
+      "amount": "83740"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5748",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00519  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00002  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032/05/06",
+        "box": [
+          42,
+          350,
+          215,
+          372
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   39,800원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   83,740원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "83740"
+      },
+      {
+        "text": "발급 기관   나래샘수도사업소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "나래샘수도사업소"
+      },
+      {
+        "text": "교부일   미기재",
+        "box": [
+          42,
+          637,
+          172,
+          658
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-01-degraded",
+    "document": "rr-water_meter-01",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-01-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "나래샘수도사업소",
+      "date": null,
+      "amount": "83740"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5748",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00519  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00002  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032/05/06",
+        "box": [
+          42,
+          350,
+          215,
+          372
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   39,800원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   83,740원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "83740"
+      },
+      {
+        "text": "발급 기관   나래샘수도사업소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "나래샘수도사업소"
+      },
+      {
+        "text": "교부일   미기재",
+        "box": [
+          42,
+          637,
+          172,
+          658
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-02-clean",
+    "document": "rr-water_meter-02",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-02-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "여울담급수센터",
+      "date": "2032-05-20",
+      "amount": "84260"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5755",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00523  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00003  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032-05-17",
+        "box": [
+          42,
+          350,
+          213,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   39,910원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   84,260원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "84260"
+      },
+      {
+        "text": "발급 기관   여울담급수센터",
+        "box": [
+          42,
+          589,
+          286,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "여울담급수센터"
+      },
+      {
+        "text": "교부일   2032-05-20",
+        "box": [
+          42,
+          637,
+          222,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-05-20"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-02-degraded",
+    "document": "rr-water_meter-02",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-02-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "여울담급수센터",
+      "date": "2032-05-20",
+      "amount": "84260"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5755",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00523  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00003  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032-05-17",
+        "box": [
+          42,
+          350,
+          213,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   39,910원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   84,260원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "84260"
+      },
+      {
+        "text": "발급 기관   여울담급수센터",
+        "box": [
+          42,
+          589,
+          286,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "여울담급수센터"
+      },
+      {
+        "text": "교부일   2032-05-20",
+        "box": [
+          42,
+          637,
+          222,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-05-20"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-03-clean",
+    "document": "rr-water_meter-03",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-03-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "솔바람수도관리소",
+      "date": "2032-05-31",
+      "amount": "87540"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5762",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00527  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00004  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032.05.28",
+        "box": [
+          42,
+          350,
+          211,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,020원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   87,540원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "87540"
+      },
+      {
+        "text": "발급 기관   솔바람수도관리소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔바람수도관리소"
+      },
+      {
+        "text": "교부일   2032.05.31",
+        "box": [
+          42,
+          637,
+          219,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-05-31"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-03-degraded",
+    "document": "rr-water_meter-03",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-03-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "솔바람수도관리소",
+      "date": "2032-05-31",
+      "amount": "87540"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5762",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00527  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00004  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032.05.28",
+        "box": [
+          42,
+          350,
+          211,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,020원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   87,540원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "87540"
+      },
+      {
+        "text": "발급 기관   솔바람수도관리소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔바람수도관리소"
+      },
+      {
+        "text": "교부일   2032.05.31",
+        "box": [
+          42,
+          637,
+          219,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-05-31"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-04-clean",
+    "document": "rr-water_meter-04",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-04-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "나래샘수도사업소",
+      "date": "2032-06-11",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5769",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00531  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00005  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032/06/08",
+        "box": [
+          42,
+          350,
+          215,
+          372
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,130원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   산정 보류",
+        "box": [
+          42,
+          515,
+          290,
+          541
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발급 기관   나래샘수도사업소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "나래샘수도사업소"
+      },
+      {
+        "text": "교부일   2032/06/11",
+        "box": [
+          42,
+          637,
+          224,
+          659
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-06-11"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-04-degraded",
+    "document": "rr-water_meter-04",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-04-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "나래샘수도사업소",
+      "date": "2032-06-11",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5769",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00531  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00005  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032/06/08",
+        "box": [
+          42,
+          350,
+          215,
+          372
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,130원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   산정 보류",
+        "box": [
+          42,
+          515,
+          290,
+          541
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발급 기관   나래샘수도사업소",
+        "box": [
+          42,
+          589,
+          306,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "나래샘수도사업소"
+      },
+      {
+        "text": "교부일   2032/06/11",
+        "box": [
+          42,
+          637,
+          224,
+          659
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-06-11"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-05-clean",
+    "document": "rr-water_meter-05",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-05-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "여울담급수센터",
+      "date": "2032-06-22",
+      "amount": "86630"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5776",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00535  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00006  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032-06-19",
+        "box": [
+          42,
+          350,
+          213,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,240원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   86,630원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "86630"
+      },
+      {
+        "text": "발급 기관   여울담급수센터",
+        "box": [
+          42,
+          589,
+          286,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "여울담급수센터"
+      },
+      {
+        "text": "교부일   2032-06-22",
+        "box": [
+          42,
+          637,
+          222,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-06-22"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-05-degraded",
+    "document": "rr-water_meter-05",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-05-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": "여울담급수센터",
+      "date": "2032-06-22",
+      "amount": "86630"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5776",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00535  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00006  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032-06-19",
+        "box": [
+          42,
+          350,
+          213,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   푸른결배관",
+        "box": [
+          42,
+          392,
+          227,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,240원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   86,630원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "86630"
+      },
+      {
+        "text": "발급 기관   여울담급수센터",
+        "box": [
+          42,
+          589,
+          286,
+          611
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "여울담급수센터"
+      },
+      {
+        "text": "교부일   2032-06-22",
+        "box": [
+          42,
+          637,
+          222,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-06-22"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-06-clean",
+    "document": "rr-water_meter-06",
+    "family": "water_meter",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-water_meter-06-clean.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": null,
+      "date": "2032-07-03",
+      "amount": "89780"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5783",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00539  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00007  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032.06.30",
+        "box": [
+          42,
+          350,
+          211,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,350원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   89,780원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "89780"
+      },
+      {
+        "text": "발급 기관   미기입",
+        "box": [
+          42,
+          589,
+          205,
+          611
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "교부일   2032.07.03",
+        "box": [
+          42,
+          637,
+          219,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-03"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-water_meter-06-degraded",
+    "document": "rr-water_meter-06",
+    "family": "water_meter",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-water_meter-06-degraded.png",
+    "width": 516,
+    "height": 762,
+    "gold": {
+      "issuer": null,
+      "date": "2032-07-03",
+      "amount": "89780"
+    },
+    "regions": [
+      {
+        "text": "급수시설 현장 작업표",
+        "box": [
+          39,
+          44,
+          322,
+          76
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "설비 번호   M-5783",
+        "box": [
+          41,
+          99,
+          209,
+          120
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "계량기 교체 내역",
+        "box": [
+          41,
+          166,
+          209,
+          190
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "철거 지침",
+        "box": [
+          52,
+          234,
+          119,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00539  ㎥",
+        "box": [
+          52,
+          269,
+          167,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "설치 지침",
+        "box": [
+          273,
+          234,
+          340,
+          251
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "00007  ㎥",
+        "box": [
+          273,
+          269,
+          388,
+          293
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업일   2032.06.30",
+        "box": [
+          42,
+          350,
+          211,
+          370
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시공 업체   들녘설비",
+        "box": [
+          42,
+          392,
+          208,
+          412
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "자재 표준가   40,350원",
+        "box": [
+          42,
+          434,
+          233,
+          456
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "납부할 금액   89,780원",
+        "box": [
+          42,
+          515,
+          296,
+          544
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "89780"
+      },
+      {
+        "text": "발급 기관   미기입",
+        "box": [
+          42,
+          589,
+          205,
+          611
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "교부일   2032.07.03",
+        "box": [
+          42,
+          637,
+          219,
+          658
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-03"
+      },
+      {
+        "text": "급수 수용가 보관용",
+        "box": [
+          42,
+          697,
+          177,
+          714
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-01-clean",
+    "document": "rr-interpreter_assignment-01",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-01-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "해솔말통역사무소",
+      "date": "2032-07-15",
+      "amount": "172600"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032-07-15",
+        "box": [
+          550,
+          44,
+          724,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-15"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-07-10",
+        "box": [
+          51,
+          207,
+          167,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 영",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10927",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,000원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   20,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   172,600원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "172600"
+      },
+      {
+        "text": "발행처   해솔말통역사무소",
+        "box": [
+          35,
+          486,
+          297,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "해솔말통역사무소"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-01-degraded",
+    "document": "rr-interpreter_assignment-01",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-01-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "해솔말통역사무소",
+      "date": "2032-07-15",
+      "amount": "172600"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032-07-15",
+        "box": [
+          550,
+          44,
+          724,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-15"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-07-10",
+        "box": [
+          51,
+          207,
+          167,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 영",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10927",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,000원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   20,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   172,600원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "172600"
+      },
+      {
+        "text": "발행처   해솔말통역사무소",
+        "box": [
+          35,
+          486,
+          297,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "해솔말통역사무소"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-02-clean",
+    "document": "rr-interpreter_assignment-02",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-02-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": null,
+      "date": "2032-07-26",
+      "amount": "173120"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032.07.26",
+        "box": [
+          550,
+          44,
+          725,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-26"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.07.21",
+        "box": [
+          51,
+          207,
+          166,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 일",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10928",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,370원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   21,000원",
+        "box": [
+          329,
+          299,
+          490,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   173,120원",
+        "box": [
+          329,
+          379,
+          612,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "173120"
+      },
+      {
+        "text": "발행처   미기입",
+        "box": [
+          35,
+          486,
+          186,
+          510
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-02-degraded",
+    "document": "rr-interpreter_assignment-02",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-02-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": null,
+      "date": "2032-07-26",
+      "amount": "173120"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032.07.26",
+        "box": [
+          550,
+          44,
+          725,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-07-26"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.07.21",
+        "box": [
+          51,
+          207,
+          166,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 일",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10928",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,370원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   21,000원",
+        "box": [
+          329,
+          299,
+          490,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   173,120원",
+        "box": [
+          329,
+          379,
+          612,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "173120"
+      },
+      {
+        "text": "발행처   미기입",
+        "box": [
+          35,
+          486,
+          186,
+          510
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-03-clean",
+    "document": "rr-interpreter_assignment-03",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-03-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "소리담통역조합",
+      "date": "2032-08-06",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032/08/06",
+        "box": [
+          550,
+          44,
+          727,
+          66
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-06"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/08/01",
+        "box": [
+          51,
+          207,
+          168,
+          229
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 중",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10929",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,740원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   22,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   산정 보류",
+        "box": [
+          329,
+          379,
+          601,
+          407
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행처   소리담통역조합",
+        "box": [
+          35,
+          486,
+          276,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "소리담통역조합"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-03-degraded",
+    "document": "rr-interpreter_assignment-03",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-03-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "소리담통역조합",
+      "date": "2032-08-06",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032/08/06",
+        "box": [
+          550,
+          44,
+          727,
+          66
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-06"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/08/01",
+        "box": [
+          51,
+          207,
+          168,
+          229
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 중",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10929",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   43,740원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   22,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   산정 보류",
+        "box": [
+          329,
+          379,
+          601,
+          407
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행처   소리담통역조합",
+        "box": [
+          35,
+          486,
+          276,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "소리담통역조합"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-04-clean",
+    "document": "rr-interpreter_assignment-04",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-04-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "해솔말통역사무소",
+      "date": "2032-08-17",
+      "amount": "189300"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032-08-17",
+        "box": [
+          550,
+          44,
+          724,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-17"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-08-12",
+        "box": [
+          51,
+          207,
+          167,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 영",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10930",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,110원",
+        "box": [
+          329,
+          246,
+          555,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   23,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   189,300원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "189300"
+      },
+      {
+        "text": "발행처   해솔말통역사무소",
+        "box": [
+          35,
+          486,
+          297,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "해솔말통역사무소"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-04-degraded",
+    "document": "rr-interpreter_assignment-04",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-04-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "해솔말통역사무소",
+      "date": "2032-08-17",
+      "amount": "189300"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032-08-17",
+        "box": [
+          550,
+          44,
+          724,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-17"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032-08-12",
+        "box": [
+          51,
+          207,
+          167,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 영",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10930",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,110원",
+        "box": [
+          329,
+          246,
+          555,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   23,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   189,300원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "189300"
+      },
+      {
+        "text": "발행처   해솔말통역사무소",
+        "box": [
+          35,
+          486,
+          297,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "해솔말통역사무소"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-05-clean",
+    "document": "rr-interpreter_assignment-05",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-05-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "달무리언어센터",
+      "date": "2032-08-28",
+      "amount": "175490"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032.08.28",
+        "box": [
+          550,
+          44,
+          726,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-28"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.08.23",
+        "box": [
+          51,
+          207,
+          169,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 일",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10931",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,480원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   24,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   175,490원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "175490"
+      },
+      {
+        "text": "발행처   달무리언어센터",
+        "box": [
+          35,
+          486,
+          275,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "달무리언어센터"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-05-degraded",
+    "document": "rr-interpreter_assignment-05",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-05-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "달무리언어센터",
+      "date": "2032-08-28",
+      "amount": "175490"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   2032.08.28",
+        "box": [
+          550,
+          44,
+          726,
+          65
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-08-28"
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032.08.23",
+        "box": [
+          51,
+          207,
+          169,
+          224
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오전 회의",
+        "box": [
+          51,
+          259,
+          134,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 일",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10931",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   아람결전시관",
+        "box": [
+          329,
+          193,
+          555,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,480원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   24,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   175,490원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "175490"
+      },
+      {
+        "text": "발행처   달무리언어센터",
+        "box": [
+          35,
+          486,
+          275,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "달무리언어센터"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-06-clean",
+    "document": "rr-interpreter_assignment-06",
+    "family": "interpreter_assignment",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-06-clean.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "소리담통역조합",
+      "date": null,
+      "amount": "178640"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   미기재",
+        "box": [
+          550,
+          44,
+          681,
+          65
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/09/03",
+        "box": [
+          51,
+          207,
+          170,
+          229
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 중",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10932",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,850원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   25,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   178,640원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "178640"
+      },
+      {
+        "text": "발행처   소리담통역조합",
+        "box": [
+          35,
+          486,
+          276,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "소리담통역조합"
+      }
+    ]
+  },
+  {
+    "id": "rr-interpreter_assignment-06-degraded",
+    "document": "rr-interpreter_assignment-06",
+    "family": "interpreter_assignment",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-interpreter_assignment-06-degraded.png",
+    "width": 842,
+    "height": 530,
+    "gold": {
+      "issuer": "소리담통역조합",
+      "date": null,
+      "amount": "178640"
+    },
+    "regions": [
+      {
+        "text": "통역 배정 정산서",
+        "box": [
+          34,
+          29,
+          300,
+          66
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "작성일   미기재",
+        "box": [
+          550,
+          44,
+          681,
+          65
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 일정",
+        "box": [
+          51,
+          137,
+          151,
+          162
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2032/09/03",
+        "box": [
+          51,
+          207,
+          170,
+          229
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "오후 상담",
+        "box": [
+          51,
+          259,
+          135,
+          280
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "한 · 중",
+        "box": [
+          51,
+          303,
+          112,
+          325
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배정 번호  I-10932",
+        "box": [
+          51,
+          386,
+          190,
+          405
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "정산 명세",
+        "box": [
+          329,
+          134,
+          429,
+          159
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "의뢰 기관   새잎회의원",
+        "box": [
+          329,
+          193,
+          534,
+          215
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "시간당 기준료   44,850원",
+        "box": [
+          329,
+          246,
+          559,
+          268
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "선입금   25,000원",
+        "box": [
+          329,
+          299,
+          492,
+          321
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 청구액   178,640원",
+        "box": [
+          329,
+          379,
+          616,
+          408
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "178640"
+      },
+      {
+        "text": "발행처   소리담통역조합",
+        "box": [
+          35,
+          486,
+          276,
+          510
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "소리담통역조합"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-01-clean",
+    "document": "rr-cemetery_garden-01",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-01-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "노을결추모공원",
+      "date": "2032-09-20",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   노을결추모공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "노을결추모공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6382",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032.09.16",
+        "box": [
+          391,
+          282,
+          556,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "잔디 깎기",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   321,000원",
+        "box": [
+          37,
+          456,
+          310,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     산정 보류",
+        "box": [
+          37,
+          517,
+          396,
+          546
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "확인표 발행일   2032.09.20",
+        "box": [
+          393,
+          593,
+          621,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-09-20"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-01-degraded",
+    "document": "rr-cemetery_garden-01",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-01-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "노을결추모공원",
+      "date": "2032-09-20",
+      "amount": null
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   노을결추모공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "노을결추모공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6382",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032.09.16",
+        "box": [
+          391,
+          282,
+          556,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "잔디 깎기",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   321,000원",
+        "box": [
+          37,
+          456,
+          310,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     산정 보류",
+        "box": [
+          37,
+          517,
+          396,
+          546
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "확인표 발행일   2032.09.20",
+        "box": [
+          393,
+          593,
+          621,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-09-20"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-02-clean",
+    "document": "rr-cemetery_garden-02",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-02-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "물안개기억정원",
+      "date": "2032-10-01",
+      "amount": "117320"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   물안개기억정원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물안개기억정원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6383",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          190,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032/09/27",
+        "box": [
+          391,
+          282,
+          559,
+          303
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수목 정리",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   327,700원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     117,320원",
+        "box": [
+          37,
+          517,
+          408,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "117320"
+      },
+      {
+        "text": "확인표 발행일   2032/10/01",
+        "box": [
+          393,
+          593,
+          618,
+          615
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-10-01"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-02-degraded",
+    "document": "rr-cemetery_garden-02",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-02-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "물안개기억정원",
+      "date": "2032-10-01",
+      "amount": "117320"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   물안개기억정원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물안개기억정원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6383",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          190,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032/09/27",
+        "box": [
+          391,
+          282,
+          559,
+          303
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수목 정리",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   327,700원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     117,320원",
+        "box": [
+          37,
+          517,
+          408,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "117320"
+      },
+      {
+        "text": "확인표 발행일   2032/10/01",
+        "box": [
+          393,
+          593,
+          618,
+          615
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-10-01"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-03-clean",
+    "document": "rr-cemetery_garden-03",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-03-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "솔마루안식공원",
+      "date": null,
+      "amount": "120600"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   솔마루안식공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루안식공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6384",
+        "box": [
+          536,
+          90,
+          646,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          292,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032-10-08",
+        "box": [
+          391,
+          282,
+          557,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "화단 보수",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   334,400원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     120,600원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "120600"
+      },
+      {
+        "text": "확인표 발행일   미기재",
+        "box": [
+          393,
+          593,
+          579,
+          614
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-03-degraded",
+    "document": "rr-cemetery_garden-03",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-03-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "솔마루안식공원",
+      "date": null,
+      "amount": "120600"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   솔마루안식공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루안식공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6384",
+        "box": [
+          536,
+          90,
+          646,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          292,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032-10-08",
+        "box": [
+          391,
+          282,
+          557,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "화단 보수",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   334,400원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     120,600원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "120600"
+      },
+      {
+        "text": "확인표 발행일   미기재",
+        "box": [
+          393,
+          593,
+          579,
+          614
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-04-clean",
+    "document": "rr-cemetery_garden-04",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-04-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "노을결추모공원",
+      "date": "2032-10-23",
+      "amount": "133500"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   노을결추모공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "노을결추모공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6385",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          88,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032.10.19",
+        "box": [
+          391,
+          282,
+          555,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "잔디 깎기",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   341,100원",
+        "box": [
+          37,
+          456,
+          309,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     133,500원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "133500"
+      },
+      {
+        "text": "확인표 발행일   2032.10.23",
+        "box": [
+          393,
+          593,
+          619,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-10-23"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-04-degraded",
+    "document": "rr-cemetery_garden-04",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-04-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "노을결추모공원",
+      "date": "2032-10-23",
+      "amount": "133500"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   노을결추모공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "노을결추모공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6385",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          88,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032.10.19",
+        "box": [
+          391,
+          282,
+          555,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "잔디 깎기",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   341,100원",
+        "box": [
+          37,
+          456,
+          309,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     133,500원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "133500"
+      },
+      {
+        "text": "확인표 발행일   2032.10.23",
+        "box": [
+          393,
+          593,
+          619,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-10-23"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-05-clean",
+    "document": "rr-cemetery_garden-05",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-05-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": null,
+      "date": "2032-11-03",
+      "amount": "119690"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   미기입",
+        "box": [
+          35,
+          26,
+          238,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6386",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          190,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032/10/30",
+        "box": [
+          391,
+          282,
+          557,
+          303
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수목 정리",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   347,800원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     119,690원",
+        "box": [
+          37,
+          517,
+          408,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "119690"
+      },
+      {
+        "text": "확인표 발행일   2032/11/03",
+        "box": [
+          393,
+          593,
+          618,
+          615
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-11-03"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-05-degraded",
+    "document": "rr-cemetery_garden-05",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-05-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": null,
+      "date": "2032-11-03",
+      "amount": "119690"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   미기입",
+        "box": [
+          35,
+          26,
+          238,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6386",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          190,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          290,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   다복뜰조경",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032/10/30",
+        "box": [
+          391,
+          282,
+          557,
+          303
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수목 정리",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   347,800원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     119,690원",
+        "box": [
+          37,
+          517,
+          408,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "119690"
+      },
+      {
+        "text": "확인표 발행일   2032/11/03",
+        "box": [
+          393,
+          593,
+          618,
+          615
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-11-03"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-06-clean",
+    "document": "rr-cemetery_garden-06",
+    "family": "cemetery_garden",
+    "quality": "clean",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-06-clean.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "솔마루안식공원",
+      "date": "2032-11-14",
+      "amount": "122840"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   솔마루안식공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루안식공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6387",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          292,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032-11-10",
+        "box": [
+          391,
+          282,
+          554,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "화단 보수",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   354,500원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     122,840원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "122840"
+      },
+      {
+        "text": "확인표 발행일   2032-11-14",
+        "box": [
+          393,
+          593,
+          617,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-11-14"
+      }
+    ]
+  },
+  {
+    "id": "rr-cemetery_garden-06-degraded",
+    "document": "rr-cemetery_garden-06",
+    "family": "cemetery_garden",
+    "quality": "degraded",
+    "split": "test",
+    "image": "images/rr-cemetery_garden-06-degraded.png",
+    "width": 744,
+    "height": 643,
+    "gold": {
+      "issuer": "솔마루안식공원",
+      "date": "2032-11-14",
+      "amount": "122840"
+    },
+    "regions": [
+      {
+        "text": "관리표 발행   솔마루안식공원",
+        "box": [
+          35,
+          26,
+          326,
+          50
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루안식공원"
+      },
+      {
+        "text": "묘역 돌봄 작업 확인표",
+        "box": [
+          36,
+          77,
+          354,
+          111
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "접수  G-6387",
+        "box": [
+          536,
+          90,
+          645,
+          110
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "구획 안내도",
+        "box": [
+          36,
+          164,
+          154,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "작업 기록",
+        "box": [
+          391,
+          164,
+          487,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "1구",
+        "box": [
+          59,
+          239,
+          85,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2구",
+        "box": [
+          161,
+          239,
+          188,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "3구",
+        "box": [
+          263,
+          239,
+          290,
+          257
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "4구",
+        "box": [
+          59,
+          304,
+          86,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "5구",
+        "box": [
+          161,
+          304,
+          188,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "6구",
+        "box": [
+          263,
+          304,
+          292,
+          322
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "음영 표시 구역이 작업 구획임",
+        "box": [
+          37,
+          368,
+          255,
+          387
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "수행사   은여울원예",
+        "box": [
+          391,
+          225,
+          561,
+          246
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "완료일   2032-11-10",
+        "box": [
+          391,
+          282,
+          554,
+          301
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "화단 보수",
+        "box": [
+          391,
+          340,
+          474,
+          361
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "연간 관리비 참고액   354,500원",
+        "box": [
+          37,
+          456,
+          312,
+          478
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이번 작업 청구액     122,840원",
+        "box": [
+          37,
+          517,
+          411,
+          548
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "122840"
+      },
+      {
+        "text": "확인표 발행일   2032-11-14",
+        "box": [
+          393,
+          593,
+          617,
+          614
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2032-11-14"
+      }
+    ]
+  }
+]
