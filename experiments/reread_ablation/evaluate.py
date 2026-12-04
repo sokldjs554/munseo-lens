@@ -54,7 +54,7 @@ def rel(path):
     return path.resolve().relative_to(ROOT).as_posix()
 
 
-def locked_paths(suite):
+def locked_paths(suite, snapshot=None):
     manifest = corpus(suite) / "test.json"
     refs = json.loads(manifest.read_bytes())
     paths = set(SOURCES) | {rel(manifest)}
@@ -66,9 +66,13 @@ def locked_paths(suite):
         paths.update(f"{OLD}/{p}" for p in ("freeze.json", "results/predictions.jsonl.gz", "results/run.json"))
     else:
         # Include the corpus provenance, design and generator in addition to every page.
-        tracked = git("ls-files", "-z", "--", f"{STUDY}/corpus", f"{STUDY}/*.py",
-                      "tests/test_reread_ablation*.py").decode().split("\0")
-        paths.update(p for p in tracked if p)
+        # Inventory belongs to the sealed commit. Subsequent reporting scripts and
+        # additional tests can be tracked without changing the original replay.
+        tracked = git("ls-tree", "-rz", "--name-only", snapshot or "HEAD", "--",
+                      STUDY, "tests").decode().split("\0")
+        paths.update(p for p in tracked if p.startswith(f"{STUDY}/corpus/") or
+                     p.startswith(STUDY + "/") and p.endswith(".py") or
+                     p.startswith("tests/test_reread_ablation") and p.endswith(".py"))
     return sorted(paths)
 
 
@@ -97,7 +101,7 @@ def checked_inputs(suite):
     if lock["suite"] != suite or lock["base"] != BASE:
         raise ValueError("Wrong suite or base")
     files = lock["files"]
-    if set(locked_paths(suite)) != set(files):
+    if set(locked_paths(suite, lock["inputs_commit"])) != set(files):
         raise ValueError("Unexpected locked input inventory")
     # The tree must have exactly these bytes at the pre-run commit and on disk.
     git("diff", "--quiet", lock["inputs_commit"], "--", *files)
