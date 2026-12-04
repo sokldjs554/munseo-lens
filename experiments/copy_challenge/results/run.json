@@ -1,0 +1,40 @@
+{
+  "head": "beb67fd59d286e2e9462f811597f1776e37f2f08",
+  "freeze_sha256": "72e6bfc80e95963bac1a1852d930f9c91c1e459d40a28b4d1496bf5e98e08433",
+  "image_sha256_by_page": {
+    "cc-container_return-01-clean": "8ccbcbddeaab7c7d0e184c5d1ce9d4da445e1d23e96cd10f9a424925c380830e",
+    "cc-container_return-01-degraded": "7eef122eb6438cf8bdc45918ac0ecfc79875cec4fcf711a2b0b683d658d0dd96",
+    "cc-container_return-02-clean": "be659dfffaa4c68356e2323c555f20f1200d3d9436772380b5a852731a7f639c",
+    "cc-container_return-02-degraded": "a3fa89bd4eb6c568f3fcebe00c2cdb013120a52ca8928fc2b7cedd00b2ceaf7c",
+    "cc-container_return-03-clean": "908675e97bdadb09c9f0a6e9a28e8e09a5dcfb166fface2aadb1eed29a809270",
+    "cc-container_return-03-degraded": "3c788f9857a689427ad70465f70ee6855ad03114d3fbe9a91f0bae302948b975",
+    "cc-container_return-04-clean": "1366378660b34a4744cf3fee78dc985860b8e1d41aa77fa5d8f9424723b0fadc",
+    "cc-container_return-04-degraded": "99b6c1103cc0e91a40e50c52773987c37033ff07c7f9d45656dd964f10f48069",
+    "cc-tender_filing-01-clean": "ac995b569eb25c676c63f6479a4d91a1cbcd093434671881b9e7c1d9fee5dbe1",
+    "cc-tender_filing-01-degraded": "980b57cc54d7e78545431cee8f347585219902065d2b86fb5cddaea768cc82a8",
+    "cc-tender_filing-02-clean": "68e69eeb6940175fae6b27aebfe3a007cbe1d7bee85575e6770df2f48d9cacf3",
+    "cc-tender_filing-02-degraded": "47bf51409df625b1c25050de2551fc83f33b2aacf8be0a212020c38540526278",
+    "cc-tender_filing-03-clean": "8b250ae7b09bd6a169f6345a2c1affa54b380d6fd1debdba3553e47357ccc60d",
+    "cc-tender_filing-03-degraded": "fe7318192259ba9cd544c7152cf4f1e91c2c9c69459e024581d1bac2b7af3092",
+    "cc-tender_filing-04-clean": "34719d643dd922c9fa867a92e9ac00567daded65fa7c1f2b1c0cff68e31d56c6",
+    "cc-tender_filing-04-degraded": "2324fddb7907072342f7693989f1b96f95a1ad3ae3ba42bc4ad06178d7856ef2"
+  },
+  "timed_observations": 64,
+  "repeats": 2,
+  "arms": [
+    "selective",
+    "revised"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "onnxruntime": "1.21.0",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "tesseract": "tesseract 5.5.0",
+  "files": {
+    "fields.csv": "5e99defb969cece691f0c7135f999655b63212f796ec7c6ecd68b48a9e0aa877",
+    "summary.json": "f44c8babdf7bbf4a5989d67e944b3149f7d3560fa90b8edacd4004255fdd9d9f",
+    "predictions.jsonl.gz": "1cc0e350d1559265e80cdd82e44d2f92b68bf4ad2d4789ed6466aa56f5171d38"
+  }
+}

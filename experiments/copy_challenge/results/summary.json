@@ -1,0 +1,579 @@
+{
+  "overall": {
+    "pages": 16,
+    "transactions": 8,
+    "fields": {
+      "issuer": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 12,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": [
+          "cc-container_return-01-clean",
+          "cc-container_return-02-clean",
+          "cc-container_return-02-degraded",
+          "cc-tender_filing-01-clean",
+          "cc-tender_filing-01-degraded",
+          "cc-tender_filing-02-clean",
+          "cc-tender_filing-02-degraded"
+        ]
+      },
+      "date": {
+        "transitions": {
+          "exact": {
+            "exact": 12,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "amount": {
+        "transitions": {
+          "exact": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 15,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      }
+    },
+    "timed_observations": 64
+  },
+  "condition/routing_with_issuer": {
+    "pages": 4,
+    "transactions": 2,
+    "fields": {
+      "issuer": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": [
+          "cc-container_return-01-clean",
+          "cc-tender_filing-01-clean",
+          "cc-tender_filing-01-degraded"
+        ]
+      },
+      "date": {
+        "transitions": {
+          "exact": {
+            "exact": 3,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "amount": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      }
+    },
+    "timed_observations": 16
+  },
+  "condition/routing_issuer_absent": {
+    "pages": 4,
+    "transactions": 2,
+    "fields": {
+      "issuer": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 4
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": [
+          "cc-container_return-02-clean",
+          "cc-container_return-02-degraded",
+          "cc-tender_filing-02-clean",
+          "cc-tender_filing-02-degraded"
+        ]
+      },
+      "date": {
+        "transitions": {
+          "exact": {
+            "exact": 4,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "amount": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      }
+    },
+    "timed_observations": 16
+  },
+  "condition/embedded_name_control": {
+    "pages": 4,
+    "transactions": 2,
+    "fields": {
+      "issuer": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "date": {
+        "transitions": {
+          "exact": {
+            "exact": 3,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 1,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "amount": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      }
+    },
+    "timed_observations": 16
+  },
+  "condition/similar_suffix_control": {
+    "pages": 4,
+    "transactions": 2,
+    "fields": {
+      "issuer": {
+        "transitions": {
+          "exact": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 4,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "date": {
+        "transitions": {
+          "exact": {
+            "exact": 2,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 2,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      },
+      "amount": {
+        "transitions": {
+          "exact": {
+            "exact": 1,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "wrong": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          },
+          "held": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 3,
+            "appropriate_null": 0
+          },
+          "appropriate_null": {
+            "exact": 0,
+            "wrong": 0,
+            "held": 0,
+            "appropriate_null": 0
+          }
+        },
+        "exact_gained": 0,
+        "exact_lost": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0,
+        "new_holds": 0,
+        "changed_value_pages": [],
+        "revised_marker_rejection_pages": []
+      }
+    },
+    "timed_observations": 16
+  }
+}
