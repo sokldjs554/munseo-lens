@@ -1,0 +1,91 @@
+{
+  "freeze_sha256": "0a3d65a059d2651d4ff2b68389010e62253dd66ffab1ad1739fc018f20382aea",
+  "inputs_commit": "286439578b673087eea334d12b889f3f94ef1b2b",
+  "commits": {
+    "corpus": "c2edf4dcf7914c47a3fc1465ed6ef663008a6b3d",
+    "evaluator": "286439578b673087eea334d12b889f3f94ef1b2b",
+    "policy": "f09d749eeec1fe051faea2b34d765fea9266835d",
+    "protocol": "3ab5dde3b8261f238b86ea6890c5392c708b216b"
+  },
+  "suite": "confirmatory",
+  "run_head": "05e8c42b411abf993ff856631a0eeb893365db90",
+  "arms": [
+    "native_only",
+    "selective",
+    "revised"
+  ],
+  "repeats": 2,
+  "pages": 48,
+  "timed_observations": 288,
+  "runtime": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "tesseract": "tesseract 5.5.0",
+    "packages": {
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.21.0"
+    },
+    "threads": {
+      "OMP_THREAD_LIMIT": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "image_sha256_by_page": {
+    "rr-vet_vaccination-01-clean": "eb4e9ead7a833faf025ce10234c1b36af689ac80b24021619db03015d0ebb8bf",
+    "rr-vet_vaccination-01-degraded": "3f627b05873a000fabf821d4e5ef61b2e182929bc6a320d2fa7144a1c0a513cd",
+    "rr-vet_vaccination-02-clean": "cc55776d0a47cb5dc15ccb8d7490f9f515c111f63ad2bd66d899018cdfa8dc13",
+    "rr-vet_vaccination-02-degraded": "79840535681e13697ee7ec80d2099cb2e89fafd5c82decd426a94f2d14fb46fb",
+    "rr-vet_vaccination-03-clean": "32681cfa2e4ff09c5a4a96ecb88edaa4e82e1ccf021065a016dcbb01b963ff89",
+    "rr-vet_vaccination-03-degraded": "f857fefe5f584a894e12db073169b9434b9bc1a639e7d6b40bc96b91c2a7d6e3",
+    "rr-vet_vaccination-04-clean": "20c8fe098b663a816fe2815ea9b46455de0055335d854f806c805f644089f8ce",
+    "rr-vet_vaccination-04-degraded": "9ed6a3cda05f187a20aed0458a8e7feda649a5fe69cf7649b5a7a2456303bad9",
+    "rr-vet_vaccination-05-clean": "e94c17ab3f63d9e3d0eaa63e2043079dae3dd97aed9e3e2e5e958515829acae9",
+    "rr-vet_vaccination-05-degraded": "9842c146adf5045032ef6f2f96e12586619e17e2570f403b7124c3655a58e1d1",
+    "rr-vet_vaccination-06-clean": "a538fecc26e6b12688be7a73850a939b2058fbe2e68e65214a28ce5de792ddb7",
+    "rr-vet_vaccination-06-degraded": "a94455e66a1f04032fb650c7a72a096da8ba9fac9f56df4dc93387881e49bc14",
+    "rr-water_meter-01-clean": "400c08cafc363e7d98b61b85c2657cec7b885a33bc27708d6eafd9cffac1e958",
+    "rr-water_meter-01-degraded": "31dbc6d6e7914f8b68ac0887072420a7f6a588069f092532593dcd143182aaee",
+    "rr-water_meter-02-clean": "9eddca2d4b433af0545caa6c8395fa5b5cd2a3ec2d95d7c87c0e3c21722aceb5",
+    "rr-water_meter-02-degraded": "af2aac97ea26d7f64ff82528fc74593faf9ca47f2aafaf00bc2c5d1ff8aa38e0",
+    "rr-water_meter-03-clean": "b77a643330114df5f22bcac1742829fcba12ca51921172f7cf1dae3acd9899cb",
+    "rr-water_meter-03-degraded": "87cc7cbde03cdc5af23666197826fe0bd91d4160f72f7aa185dc45939b63c4a7",
+    "rr-water_meter-04-clean": "c012c2853a58c930c542e0364859f06a7581de47f7cecb11c6946e2d525f8977",
+    "rr-water_meter-04-degraded": "5e1cd554a92e391276405cb3c3ebda6cdec67c21f1daef35376cfc51d7a0a6f7",
+    "rr-water_meter-05-clean": "0a0bd8897fcc4bfb2ea7b78e8fcc6cad7f651297c4b58d3cbe7efbce373f3574",
+    "rr-water_meter-05-degraded": "864f42e5b430319f9c707919ee82b3724f22490b9ce9553141030eeb50e91611",
+    "rr-water_meter-06-clean": "db04e730f6ee20af0212986d509da4d3b2e7dd51c456d134feafa24116d93a54",
+    "rr-water_meter-06-degraded": "ef1e3e914edbd9b2173c39ed65f237c5f98b2fba4f849f65f6165a6df3aedc20",
+    "rr-interpreter_assignment-01-clean": "c9fb1c998ef7388bd965ddad3f788c00f0c6e0bbcf5c1a210fe8122a7acc4d03",
+    "rr-interpreter_assignment-01-degraded": "4a9a87d54e87cdb869e8067201769a6d93cf119abbd2eec8665c9bd42ee27524",
+    "rr-interpreter_assignment-02-clean": "698bb173d3dc773bca87f81c7903cf018ed2f1d60ed3fa0aa76e4c7a3bbbe67e",
+    "rr-interpreter_assignment-02-degraded": "7328a1eb818568f7b27ed5560bdd91c614ac09f24e44a03d4cdd4a775194ebec",
+    "rr-interpreter_assignment-03-clean": "7eb3e14d60493db790a8a3b2e079142768c55aab807c7640f6636d7ebf94f923",
+    "rr-interpreter_assignment-03-degraded": "f21566307977ec762e3e35367d51396bf3b8aff4a79ce9316a1fd320c106533f",
+    "rr-interpreter_assignment-04-clean": "91da99b04355942ea272402503eeb65c79518a467ef241d46ed5e804c4498a06",
+    "rr-interpreter_assignment-04-degraded": "8c02be4eb2c0dce038deffd62fab671f39d757a7cf5165572f9c18edcc363e9e",
+    "rr-interpreter_assignment-05-clean": "6a472e2db4d3f4cef948b1fe997919c2843a69209adf901517d36186ba39f65e",
+    "rr-interpreter_assignment-05-degraded": "a7fe37f7b2ca80adab2e788e27c816a83009bd6fadd37999d872a28054d7f54f",
+    "rr-interpreter_assignment-06-clean": "116913540720f7862cea66a95f0349be851511e6a8382f2d72339a04baeb69c7",
+    "rr-interpreter_assignment-06-degraded": "4e6c01f2c1cf237bcaf21b887431686b7ee760e6c4e61be65723809c53367576",
+    "rr-cemetery_garden-01-clean": "8ac15403cd238e75a7ac3855b45ef3a34cb38c78e8beb3c0a56412649df2ebdb",
+    "rr-cemetery_garden-01-degraded": "8276965e47296c9cceb3eb698494dcbf4f5474e6276f62087cab7a7665e27312",
+    "rr-cemetery_garden-02-clean": "ade525a2ffde3ef2670491b3d3ff62c42183a225351799941346178e4ff3efb2",
+    "rr-cemetery_garden-02-degraded": "1d41a761f1fa1d9200101ee8cd66c3bf2b36af441301bdb8f3a0c336c90259cc",
+    "rr-cemetery_garden-03-clean": "f4e3c90f7c04373f9a27b91fb667473f427ff0d309c76afe7dd497ca2c060c54",
+    "rr-cemetery_garden-03-degraded": "06979b53d50f5a2ed9a5e26a46570f3e4865e502acc997ed60941a16c74248dc",
+    "rr-cemetery_garden-04-clean": "7cb87bc5f9a1838593a675a35dab6462b36829ca179c450502252b638bfc5752",
+    "rr-cemetery_garden-04-degraded": "904cd8d27ec05dd1875d9ce813961cd4a2151b2b0466af2ec4cf7e7647f93bff",
+    "rr-cemetery_garden-05-clean": "4609de87a07f7f7764fd4ae1b8693544a3d92f0914ea4e800f2ccb65309e50f6",
+    "rr-cemetery_garden-05-degraded": "4711b0e448eb4018d90ab13d5448902e55754353912847b90f49cfc6c5d420a7",
+    "rr-cemetery_garden-06-clean": "2de187faca9edc37a46722f20ac57872113303d78635b9b2ecfe2d18180dbfef",
+    "rr-cemetery_garden-06-degraded": "99d817c410d97e7be888f679bf424d237565681979f8378e808d8e80b42238c3"
+  },
+  "latency": "sequential preloaded CPU readers, fresh read/decode/predict per arm; paired delta is median of within-page differences in repeat medians",
+  "files": {
+    "predictions.jsonl.gz": "1d4081c3092db1bc32f69fd75c35a418d99f75bc4ee6e15f3ebf26a83583b636",
+    "summary.json": "b5422b80ed864808542651820ceb6054066f97bfc04cea43e0e0ca3a96c7ee2a",
+    "fields.csv": "fbd9b1a7692c38ef0a2451cd0e8a95b4d12f574560d7641fe8031880529b2002"
+  }
+}
