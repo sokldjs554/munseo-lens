@@ -1,0 +1,154 @@
+{
+  "case": "악보 제본 수납 확인서",
+  "scope": "지원자가 직접 판독한 독립 합성 1장. 통계 평가 제외. 업로드 결과에서 공개 가능한 사례 항목만 발췌.",
+  "source_report_sha256": "a16138b4f9ab848d92612ba1a99ef558c9d07011b9a233e4336de36cf257768e",
+  "image_sha256": "371b3fb7f489cc7a122ef33c3301ab1d1af5f1ce61afaf367f2ef2bc769a658b",
+  "fields": {
+    "issuer": {
+      "reviewer_value": "잎새담악보공방",
+      "reviewer_hold": false,
+      "reviewer_line": "발행처 잎새담악보공방",
+      "reviewer_box": [
+        40,
+        99,
+        288,
+        133
+      ],
+      "reference_value": "잎새담악보공방",
+      "methods": {
+        "baseline": {
+          "value": "잎새담악보공방",
+          "line": "발행처 잎새담악보공방",
+          "box": [
+            44,
+            104,
+            282,
+            129
+          ],
+          "reason": "rule"
+        },
+        "always": {
+          "value": "잎새담악보공방",
+          "line": "발행처 잎새담악보공방",
+          "box": [
+            44,
+            104,
+            282,
+            129
+          ],
+          "reason": "rule"
+        },
+        "selective": {
+          "value": "잎새담악보공방",
+          "line": "발행처 잎새담악보공방",
+          "box": [
+            44,
+            104,
+            282,
+            129
+          ],
+          "reason": "supported_native"
+        }
+      }
+    },
+    "date": {
+      "reviewer_value": "2030-02-01",
+      "reviewer_hold": false,
+      "reviewer_line": "발행일 2030-02-01",
+      "reviewer_box": [
+        40,
+        298,
+        230,
+        327
+      ],
+      "reference_value": "2030-02-01",
+      "methods": {
+        "baseline": {
+          "value": "2030-02-01",
+          "line": "발행일 2030-02-01",
+          "box": [
+            45,
+            303,
+            225,
+            324
+          ],
+          "reason": "rule"
+        },
+        "always": {
+          "value": "2030-02-01",
+          "line": "발행일 2030-02-01",
+          "box": [
+            45,
+            303,
+            225,
+            324
+          ],
+          "reason": "rule"
+        },
+        "selective": {
+          "value": "2030-02-01",
+          "line": "발행일 2030-02-01",
+          "box": [
+            45,
+            303,
+            225,
+            324
+          ],
+          "reason": "supported_native"
+        }
+      }
+    },
+    "amount": {
+      "reviewer_value": "34880",
+      "reviewer_hold": false,
+      "reviewer_line": "최종 결제금액 34,880원",
+      "reviewer_box": [
+        60,
+        194,
+        361,
+        234
+      ],
+      "reference_value": "34880",
+      "methods": {
+        "baseline": {
+          "value": "6100",
+          "line": "견본 보증금 6,100원",
+          "box": [
+            45,
+            627,
+            233,
+            649
+          ],
+          "reason": "rule"
+        },
+        "always": {
+          "value": "6100",
+          "line": "견본 보증금 6,100원",
+          "box": [
+            45,
+            627,
+            233,
+            649
+          ],
+          "reason": "rule"
+        },
+        "selective": {
+          "value": "34880",
+          "line": "최종 결제금액 34,880원",
+          "box": [
+            65,
+            199,
+            355,
+            230
+          ],
+          "reason": "supported_native"
+        }
+      }
+    }
+  },
+  "crop_ocr_calls": {
+    "baseline": 0,
+    "always": 2,
+    "selective": 0
+  }
+}

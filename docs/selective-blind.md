@@ -4,25 +4,18 @@
 
 ## 1. 실행 환경 준비
 
-공유 작업공간에서는 아래를 복사한다.
+Codespaces에서는 열린 저장소 터미널에서 바로 다음을 실행한다. 다른 Linux PC에서는 먼저 `git clone https://github.com/sokldjs554/munseo-lens.git`을 실행하고 `cd munseo-lens`로 이동한다. Git 번들을 받았다면 안내된 브랜치로 복제한 저장소에서도 같은 명령을 쓸 수 있다. Python 3.12와 시스템 Tesseract 5가 필요하다.
 
 ```bash
-cd /workspace/work/munseo-selective
-PY=/workspace/work/verify-v23-env/bin/python
-"$PY" -m experiments.selective.blind prepare
-```
-
-다른 Linux 컴퓨터에서 실행하는 경우, 받은 Git 번들이 있는 폴더에서 다음을 사용한다. Python 3.12와 Tesseract 5 실행 파일이 필요하다. 학습 가중치와 한국어 OCR 언어 파일은 번들에 들어 있다.
-
-```bash
-git clone -b research/selective-reread munseo-selective-review.bundle munseo-selective
-cd munseo-selective
+cd "$(git rev-parse --show-toplevel)"
 python3.12 -m venv .venv
 PY="$PWD/.venv/bin/python"
 "$PY" -m pip install -r experiments/selective/requirements.txt
 tesseract --version
 "$PY" -m experiments.selective.blind prepare
 ```
+
+Ubuntu에서 Python 3.12의 ensurepip이 없다는 오류가 뜨면 `sudo apt-get update && sudo apt-get install -y python3.12-venv tesseract-ocr`를 실행한 뒤 위 명령을 다시 실행한다. 저장소 첫 화면에서 이미 이 예제의 답을 보았다면 이 절차는 수동 재현으로 기록한다.
 
 ## 2. 사진과 빈 워크시트만 열기
 
