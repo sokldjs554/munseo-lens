@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "cc-container_return-01-clean",
+    "document": "cc-container_return-01",
+    "split": "test",
+    "family": "container_return",
+    "quality": "clean",
+    "condition": "routing_with_issuer",
+    "routing_marker": "보관용",
+    "image": "images/cc-container_return-01-clean.png",
+    "gold": {
+      "issuer": "고운결순환용기",
+      "date": "2033-02-10",
+      "amount": "17400"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "발행처 보관용",
+        "box": [
+          33,
+          24,
+          166,
+          47
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4458",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/07",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "찬기",
+        "box": [
+          46,
+          295,
+          86,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "28개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "26,100원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   17,400원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "17400"
+      },
+      {
+        "text": "발행 기관   고운결순환용기",
+        "box": [
+          36,
+          472,
+          280,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "고운결순환용기"
+      },
+      {
+        "text": "발행일   2033/02/10",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-10"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-01-degraded",
+    "document": "cc-container_return-01",
+    "split": "test",
+    "family": "container_return",
+    "quality": "degraded",
+    "condition": "routing_with_issuer",
+    "routing_marker": "보관용",
+    "image": "images/cc-container_return-01-degraded.png",
+    "gold": {
+      "issuer": "고운결순환용기",
+      "date": "2033-02-10",
+      "amount": "17400"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "발행처 보관용",
+        "box": [
+          33,
+          24,
+          166,
+          47
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4458",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/07",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "찬기",
+        "box": [
+          46,
+          295,
+          86,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "28개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "26,100원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   17,400원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "17400"
+      },
+      {
+        "text": "발행 기관   고운결순환용기",
+        "box": [
+          36,
+          472,
+          280,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "고운결순환용기"
+      },
+      {
+        "text": "발행일   2033/02/10",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-10"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-02-clean",
+    "document": "cc-container_return-02",
+    "split": "test",
+    "family": "container_return",
+    "quality": "clean",
+    "condition": "routing_issuer_absent",
+    "routing_marker": "제출용",
+    "image": "images/cc-container_return-02-clean.png",
+    "gold": {
+      "issuer": null,
+      "date": "2033-02-19",
+      "amount": "18080"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "발행처 제출용",
+        "box": [
+          33,
+          24,
+          166,
+          47
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4459",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/16",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "국그릇",
+        "box": [
+          46,
+          295,
+          107,
+          316
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "32개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "26,780원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   18,080원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "18080"
+      },
+      {
+        "text": "발행 기관   __________________",
+        "box": [
+          36,
+          472,
+          363,
+          494
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행일   2033/02/19",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-19"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-02-degraded",
+    "document": "cc-container_return-02",
+    "split": "test",
+    "family": "container_return",
+    "quality": "degraded",
+    "condition": "routing_issuer_absent",
+    "routing_marker": "제출용",
+    "image": "images/cc-container_return-02-degraded.png",
+    "gold": {
+      "issuer": null,
+      "date": "2033-02-19",
+      "amount": "18080"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "발행처 제출용",
+        "box": [
+          33,
+          24,
+          166,
+          47
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4459",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/16",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "국그릇",
+        "box": [
+          46,
+          295,
+          107,
+          316
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "32개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "26,780원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   18,080원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "18080"
+      },
+      {
+        "text": "발행 기관   __________________",
+        "box": [
+          36,
+          472,
+          363,
+          494
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "발행일   2033/02/19",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-19"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-03-clean",
+    "document": "cc-container_return-03",
+    "split": "test",
+    "family": "container_return",
+    "quality": "clean",
+    "condition": "embedded_name_control",
+    "routing_marker": null,
+    "image": "images/cc-container_return-03-clean.png",
+    "gold": {
+      "issuer": "다솜보관용기",
+      "date": "2033-02-28",
+      "amount": "18760"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "업무 확인표",
+        "box": [
+          33,
+          24,
+          145,
+          47
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4460",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/25",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "도시락",
+        "box": [
+          46,
+          295,
+          107,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "36개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "27,460원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   18,760원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "18760"
+      },
+      {
+        "text": "발행 기관   다솜보관용기",
+        "box": [
+          36,
+          472,
+          260,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "다솜보관용기"
+      },
+      {
+        "text": "발행일   2033/02/28",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-28"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-03-degraded",
+    "document": "cc-container_return-03",
+    "split": "test",
+    "family": "container_return",
+    "quality": "degraded",
+    "condition": "embedded_name_control",
+    "routing_marker": null,
+    "image": "images/cc-container_return-03-degraded.png",
+    "gold": {
+      "issuer": "다솜보관용기",
+      "date": "2033-02-28",
+      "amount": "18760"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "업무 확인표",
+        "box": [
+          33,
+          24,
+          145,
+          47
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4460",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/02/25",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "도시락",
+        "box": [
+          46,
+          295,
+          107,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "36개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "27,460원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   18,760원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "18760"
+      },
+      {
+        "text": "발행 기관   다솜보관용기",
+        "box": [
+          36,
+          472,
+          260,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "다솜보관용기"
+      },
+      {
+        "text": "발행일   2033/02/28",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-02-28"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-04-clean",
+    "document": "cc-container_return-04",
+    "split": "test",
+    "family": "container_return",
+    "quality": "clean",
+    "condition": "similar_suffix_control",
+    "routing_marker": null,
+    "image": "images/cc-container_return-04-clean.png",
+    "gold": {
+      "issuer": "초승달용기보관소",
+      "date": "2033-03-09",
+      "amount": "19440"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "업무 확인표",
+        "box": [
+          33,
+          24,
+          145,
+          47
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4461",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/03/06",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배식판",
+        "box": [
+          46,
+          295,
+          107,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "40개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "28,140원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   19,440원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "19440"
+      },
+      {
+        "text": "발행 기관   초승달용기보관소",
+        "box": [
+          36,
+          472,
+          300,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "초승달용기보관소"
+      },
+      {
+        "text": "발행일   2033/03/09",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-03-09"
+      }
+    ]
+  },
+  {
+    "id": "cc-container_return-04-degraded",
+    "document": "cc-container_return-04",
+    "split": "test",
+    "family": "container_return",
+    "quality": "degraded",
+    "condition": "similar_suffix_control",
+    "routing_marker": null,
+    "image": "images/cc-container_return-04-degraded.png",
+    "gold": {
+      "issuer": "초승달용기보관소",
+      "date": "2033-03-09",
+      "amount": "19440"
+    },
+    "width": 704,
+    "height": 566,
+    "regions": [
+      {
+        "text": "업무 확인표",
+        "box": [
+          33,
+          24,
+          145,
+          47
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납표   C-4461",
+        "box": [
+          501,
+          31,
+          627,
+          50
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "다회용 식기 반납 정산표",
+        "box": [
+          33,
+          97,
+          374,
+          131
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "반납일   2033/03/06",
+        "box": [
+          34,
+          166,
+          207,
+          188
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "식기 구분",
+        "box": [
+          45,
+          229,
+          120,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "반납 수량",
+        "box": [
+          264,
+          229,
+          339,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "기탁 보증금",
+        "box": [
+          447,
+          229,
+          540,
+          248
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "배식판",
+        "box": [
+          46,
+          295,
+          107,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "40개",
+        "box": [
+          267,
+          295,
+          312,
+          317
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "28,140원",
+        "box": [
+          448,
+          295,
+          535,
+          319
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "세척비 최종 청구액   19,440원",
+        "box": [
+          35,
+          382,
+          368,
+          411
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "19440"
+      },
+      {
+        "text": "발행 기관   초승달용기보관소",
+        "box": [
+          36,
+          472,
+          300,
+          494
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "초승달용기보관소"
+      },
+      {
+        "text": "발행일   2033/03/09",
+        "box": [
+          36,
+          522,
+          218,
+          544
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-03-09"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-01-clean",
+    "document": "cc-tender_filing-01",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "clean",
+    "condition": "routing_with_issuer",
+    "routing_marker": "제출용",
+    "image": "images/cc-tender_filing-01-clean.png",
+    "gold": {
+      "issuer": "잔솔입찰사무소",
+      "date": "2033-04-22",
+      "amount": "38000"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "발행처 제출용",
+        "box": [
+          47,
+          131,
+          187,
+          155
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78154",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.04.20",
+        "box": [
+          46,
+          357,
+          153,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     46,700원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     38,000원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "38000"
+      },
+      {
+        "text": "발급일   2033.04.22",
+        "box": [
+          318,
+          317,
+          502,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-04-22"
+      },
+      {
+        "text": "발행 기관   잔솔입찰사무소",
+        "box": [
+          318,
+          386,
+          575,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔솔입찰사무소"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-01-degraded",
+    "document": "cc-tender_filing-01",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "degraded",
+    "condition": "routing_with_issuer",
+    "routing_marker": "제출용",
+    "image": "images/cc-tender_filing-01-degraded.png",
+    "gold": {
+      "issuer": "잔솔입찰사무소",
+      "date": "2033-04-22",
+      "amount": "38000"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "발행처 제출용",
+        "box": [
+          47,
+          131,
+          187,
+          155
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78154",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.04.20",
+        "box": [
+          46,
+          357,
+          153,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     46,700원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     38,000원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "38000"
+      },
+      {
+        "text": "발급일   2033.04.22",
+        "box": [
+          318,
+          317,
+          502,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-04-22"
+      },
+      {
+        "text": "발행 기관   잔솔입찰사무소",
+        "box": [
+          318,
+          386,
+          575,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "잔솔입찰사무소"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-02-clean",
+    "document": "cc-tender_filing-02",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "clean",
+    "condition": "routing_issuer_absent",
+    "routing_marker": "보관용",
+    "image": "images/cc-tender_filing-02-clean.png",
+    "gold": {
+      "issuer": null,
+      "date": "2033-05-01",
+      "amount": "38680"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "발행처 보관용",
+        "box": [
+          47,
+          131,
+          187,
+          155
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78167",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.04.29",
+        "box": [
+          46,
+          357,
+          153,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     47,380원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     38,680원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "38680"
+      },
+      {
+        "text": "발급일   2033.05.01",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-01"
+      },
+      {
+        "text": "발행 기관   __________________",
+        "box": [
+          318,
+          386,
+          662,
+          410
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-02-degraded",
+    "document": "cc-tender_filing-02",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "degraded",
+    "condition": "routing_issuer_absent",
+    "routing_marker": "보관용",
+    "image": "images/cc-tender_filing-02-degraded.png",
+    "gold": {
+      "issuer": null,
+      "date": "2033-05-01",
+      "amount": "38680"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "발행처 보관용",
+        "box": [
+          47,
+          131,
+          187,
+          155
+        ],
+        "role": "copy_route",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78167",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.04.29",
+        "box": [
+          46,
+          357,
+          153,
+          374
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     47,380원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     38,680원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "38680"
+      },
+      {
+        "text": "발급일   2033.05.01",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-01"
+      },
+      {
+        "text": "발행 기관   __________________",
+        "box": [
+          318,
+          386,
+          662,
+          410
+        ],
+        "role": "body",
+        "field": null
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-03-clean",
+    "document": "cc-tender_filing-03",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "clean",
+    "condition": "embedded_name_control",
+    "routing_marker": null,
+    "image": "images/cc-tender_filing-03-clean.png",
+    "gold": {
+      "issuer": "솔마루제출용역",
+      "date": "2033-05-10",
+      "amount": "39360"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "업무 확인표",
+        "box": [
+          47,
+          131,
+          165,
+          155
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78180",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.05.08",
+        "box": [
+          46,
+          357,
+          153,
+          373
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     48,060원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     39,360원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "39360"
+      },
+      {
+        "text": "발급일   2033.05.10",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-10"
+      },
+      {
+        "text": "발행 기관   솔마루제출용역",
+        "box": [
+          318,
+          386,
+          575,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루제출용역"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-03-degraded",
+    "document": "cc-tender_filing-03",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "degraded",
+    "condition": "embedded_name_control",
+    "routing_marker": null,
+    "image": "images/cc-tender_filing-03-degraded.png",
+    "gold": {
+      "issuer": "솔마루제출용역",
+      "date": "2033-05-10",
+      "amount": "39360"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "업무 확인표",
+        "box": [
+          47,
+          131,
+          165,
+          155
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78180",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.05.08",
+        "box": [
+          46,
+          357,
+          153,
+          373
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     48,060원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     39,360원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "39360"
+      },
+      {
+        "text": "발급일   2033.05.10",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-10"
+      },
+      {
+        "text": "발행 기관   솔마루제출용역",
+        "box": [
+          318,
+          386,
+          575,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "솔마루제출용역"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-04-clean",
+    "document": "cc-tender_filing-04",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "clean",
+    "condition": "similar_suffix_control",
+    "routing_marker": null,
+    "image": "images/cc-tender_filing-04-clean.png",
+    "gold": {
+      "issuer": "물빛서류제출지원소",
+      "date": "2033-05-19",
+      "amount": "40040"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "업무 확인표",
+        "box": [
+          47,
+          131,
+          165,
+          155
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78193",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.05.17",
+        "box": [
+          46,
+          357,
+          151,
+          373
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     48,740원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     40,040원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "40040"
+      },
+      {
+        "text": "발급일   2033.05.19",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-19"
+      },
+      {
+        "text": "발행 기관   물빛서류제출지원소",
+        "box": [
+          318,
+          386,
+          618,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물빛서류제출지원소"
+      }
+    ]
+  },
+  {
+    "id": "cc-tender_filing-04-degraded",
+    "document": "cc-tender_filing-04",
+    "split": "test",
+    "family": "tender_filing",
+    "quality": "degraded",
+    "condition": "similar_suffix_control",
+    "routing_marker": null,
+    "image": "images/cc-tender_filing-04-degraded.png",
+    "gold": {
+      "issuer": "물빛서류제출지원소",
+      "date": "2033-05-19",
+      "amount": "40040"
+    },
+    "width": 834,
+    "height": 463,
+    "regions": [
+      {
+        "text": "입찰 서류 제출 대행 확인서",
+        "box": [
+          31,
+          24,
+          423,
+          58
+        ],
+        "role": "title",
+        "field": null
+      },
+      {
+        "text": "업무 확인표",
+        "box": [
+          47,
+          131,
+          165,
+          155
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "접수 번호",
+        "box": [
+          46,
+          204,
+          121,
+          223
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "B-78193",
+        "box": [
+          46,
+          245,
+          139,
+          262
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "전자 제출일",
+        "box": [
+          46,
+          318,
+          139,
+          338
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "2033.05.17",
+        "box": [
+          46,
+          357,
+          151,
+          373
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "이용 명세",
+        "box": [
+          318,
+          120,
+          410,
+          144
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "표준 대행료     48,740원",
+        "box": [
+          318,
+          178,
+          528,
+          200
+        ],
+        "role": "body",
+        "field": null
+      },
+      {
+        "text": "최종 결제액     40,040원",
+        "box": [
+          318,
+          229,
+          574,
+          254
+        ],
+        "role": "field",
+        "field": "amount",
+        "value": "40040"
+      },
+      {
+        "text": "발급일   2033.05.19",
+        "box": [
+          318,
+          317,
+          501,
+          338
+        ],
+        "role": "field",
+        "field": "date",
+        "value": "2033-05-19"
+      },
+      {
+        "text": "발행 기관   물빛서류제출지원소",
+        "box": [
+          318,
+          386,
+          618,
+          410
+        ],
+        "role": "field",
+        "field": "issuer",
+        "value": "물빛서류제출지원소"
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "policy": "f09d749eeec1fe051faea2b34d765fea9266835d",
+  "documents": 8,
+  "images": 16,
+  "manifest_sha256": "aa512fc443fb0f1df7bd72867a2e67afee587a356bc1036d6514b950d72b5160",
+  "design_sha256": "653a7f2215ce44b9c886596479c5d79278a5b0a5d3b11d5fb9bc0cdce66f0604",
+  "generator_sha256": "0fde11a0a189390a6c9f058b10b461c52da7332db48ffa55291f4f4921d21c6a",
+  "shared_generator_sha256": "8db52c51b885ea848aba2103f7735904fbeba12c7a42b9c6644e4272cce1958b",
+  "pillow": "13.0.0",
+  "fonts": {
+    "NotoSerifCJK-Bold.ttc": "1505ee3b9c0890fae6302ee0e9c6fd74d690f4a55a6ace1d9944f3f6352d622d",
+    "NotoSansCJK-Bold.ttc": "faa5f3656a78b2e2d450d27fe8382c778bc2b6bb5ea29c986664a6a435056ceb",
+    "NotoSerifCJK-Regular.ttc": "5d9c31a059600193c9d7968a998bde886ccdc77e934006ad243b41794c496a7d",
+    "NotoSansCJK-Regular.ttc": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a"
+  },
+  "prior_manifests": {
+    "data/manifest.json": "cead41da15add2187ea3cf76d52e2dfe80b51cc358df8f79f9c1018528eb95a1",
+    "experiments/unseen_forms/manifest.json": "2b0eb0463a7e735464872ead47ad0ce0263cfe042c44af2cb3780d56f6725813",
+    "experiments/columns/corpus/train.json": "faf412b5caebe803582033719323c1d801984e5db738cd1781fbd6731e2165a0",
+    "experiments/columns/corpus/val.json": "4cc228c928f2ef11f90032c4d6219a93bb3ea2e0f4189b95411e75e0b54feddd",
+    "experiments/columns/corpus/test.json": "46fac1a9055f417355602f342e73d3f6669267b8fc7ad18bd2f52e690aee1f21",
+    "experiments/selective/corpus/test.json": "906d3ad6eb293fcd18d96b4bc7f3b2ea7b18ec9879272e60767398fc43757d94",
+    "experiments/selective/corpus/blind.json": "540b2ba7984216c9cd6a7cf043fd75311cc124ecc3a35c020e0a58ff3fe2ced6",
+    "experiments/reread_ablation/corpus/test.json": "f3a8311401915359c44aae3026355fe3b0a4c2033ebc31117f28f5bbe7c67495"
+  },
+  "image_sha256": {
+    "images/cc-container_return-01-clean.png": "8ccbcbddeaab7c7d0e184c5d1ce9d4da445e1d23e96cd10f9a424925c380830e",
+    "images/cc-container_return-01-degraded.png": "7eef122eb6438cf8bdc45918ac0ecfc79875cec4fcf711a2b0b683d658d0dd96",
+    "images/cc-container_return-02-clean.png": "be659dfffaa4c68356e2323c555f20f1200d3d9436772380b5a852731a7f639c",
+    "images/cc-container_return-02-degraded.png": "a3fa89bd4eb6c568f3fcebe00c2cdb013120a52ca8928fc2b7cedd00b2ceaf7c",
+    "images/cc-container_return-03-clean.png": "908675e97bdadb09c9f0a6e9a28e8e09a5dcfb166fface2aadb1eed29a809270",
+    "images/cc-container_return-03-degraded.png": "3c788f9857a689427ad70465f70ee6855ad03114d3fbe9a91f0bae302948b975",
+    "images/cc-container_return-04-clean.png": "1366378660b34a4744cf3fee78dc985860b8e1d41aa77fa5d8f9424723b0fadc",
+    "images/cc-container_return-04-degraded.png": "99b6c1103cc0e91a40e50c52773987c37033ff07c7f9d45656dd964f10f48069",
+    "images/cc-tender_filing-01-clean.png": "ac995b569eb25c676c63f6479a4d91a1cbcd093434671881b9e7c1d9fee5dbe1",
+    "images/cc-tender_filing-01-degraded.png": "980b57cc54d7e78545431cee8f347585219902065d2b86fb5cddaea768cc82a8",
+    "images/cc-tender_filing-02-clean.png": "68e69eeb6940175fae6b27aebfe3a007cbe1d7bee85575e6770df2f48d9cacf3",
+    "images/cc-tender_filing-02-degraded.png": "47bf51409df625b1c25050de2551fc83f33b2aacf8be0a212020c38540526278",
+    "images/cc-tender_filing-03-clean.png": "8b250ae7b09bd6a169f6345a2c1affa54b380d6fd1debdba3553e47357ccc60d",
+    "images/cc-tender_filing-03-degraded.png": "fe7318192259ba9cd544c7152cf4f1e91c2c9c69459e024581d1bac2b7af3092",
+    "images/cc-tender_filing-04-clean.png": "34719d643dd922c9fa867a92e9ac00567daded65fa7c1f2b1c0cff68e31d56c6",
+    "images/cc-tender_filing-04-degraded.png": "2324fddb7907072342f7693989f1b96f95a1ad3ae3ba42bc4ad06178d7856ef2"
+  }
+}
