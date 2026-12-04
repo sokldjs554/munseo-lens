@@ -40,6 +40,21 @@
 
 **다음 개선을 결정할 근거.** 수도 작업표 첫 원본은 ‘교부일 미기재’와 ‘작업일 2032/05/06’이 모두 인식됐는데 작업일을 반환했다. 같은 원본에서 ‘납부할 금액 83,740원’도 정확히 읽고 근거 라벨 부족으로 보류했다. 다음 학습·평가 자료에는 **발급일과 작업일을 구분하는 행**, **0원·빈 금액·대안 금액과 구분되는 납부액 행**을 함께 주석하는 것이 이 두 오류를 직접 겨냥한다. 현재 시험을 읽고 발견한 항목이므로 기존 48장은 변경 후 독립 평가에 재사용하지 않는다. [수도 작업표 원본](../experiments/reread_ablation/corpus/images/rr-water_meter-01-clean.png) · [통역 정산서 원본](../experiments/reread_ablation/corpus/images/rr-interpreter_assignment-01-clean.png) · [144칸 근거와 판정](../experiments/reread_ablation/results/confirmatory/fields.csv)
 
+## 보관·제출 표기를 일부러 넣은 추가 점검
+
+독립 시험에서 규칙이 한 번도 발동하지 않아, 그 결과를 확인한 **뒤에** 다회용기 반납 정산표와 입찰 서류 접수증 두 양식을 추가했다. 개발이 끝난 정책 f09d749는 그대로 두고, 용도 표기 2종과 정상 상호를 의도적으로 넣었다. 2양식 × 4거래 × 2화질의 별도 합성 점검이다. 자연스러운 문서에서 이 표기가 얼마나 자주 나타나는지는 추정할 수 없다.
+
+| 인쇄 조건 | 이미지 | 수정에서 용도 후보를 제외한 장 | 기존 선택과 최종 발행처가 달라진 장 |
+|---|---:|---:|---:|
+| 용도 표기 + 실제 상호 | 4 | 3 | 0 |
+| 용도 표기 + 실제 발행처 미기재 | 4 | 4 | 0 |
+| 용도 단어를 포함하는 긴 상호 | 4 | 0 | 0 |
+| 용도와 비슷한 어미의 상호 | 4 | 0 | 0 |
+
+**7장에서는 필터가 발동했지만, 발행처 판정은 16장 모두 보류로 같았다.** 선명한 원본에서 ‘발행처 보관용’이 영역 후보로 들어왔을 때, 기존 정책도 전면·영역 판독값의 충돌 때문에 이미 보류하고 있었다. 수정은 그 후보를 제외했지만 별도의 충돌 사유는 그대로 남았다. 실제 상호를 인쇄한 12장도 두 방식 모두 비웠다. 정상 상호를 필터가 거절한 사례는 없었으나, 긴 상호를 성공적으로 추출했다는 증거도 없다. 날짜와 금액의 최종값도 같았다.
+
+규칙을 발동시키는 것과 문서의 최종 오기입을 줄이는 것은 따로 검증해야 한다. 이 수정으로 **새로운 양식에서 오기입을 줄였다는 실측 근거는 얻지 못했다**. 고정한 두 경로를 문서마다 두 번 실행한 64회는 위 544회와 별도로 기록했다. [설계와 이용 조건](../experiments/copy_challenge/corpus/README.md) · [조건별 전이](../experiments/copy_challenge/results/summary.json) · [48칸 근거](../experiments/copy_challenge/results/fields.csv) · [64회 원시 로그](../experiments/copy_challenge/results/predictions.jsonl.gz)
+
 ## 두 실험의 설계
 
 | 조건 | 첫 OCR에서 근거 선택 | 영역 OCR | 발행처 용도 표기 처리 |
@@ -66,14 +81,16 @@ source .venv/bin/activate
 python -m pip install -r experiments/selective/requirements.txt
 python -m experiments.reread_ablation.evaluate verify exploratory
 python -m experiments.reread_ablation.evaluate verify confirmatory
+python -m experiments.copy_challenge.evaluate verify
 ```
 
-위 명령은 남겨 둔 실행 로그를 다시 채점하고 동결 파일과 대조한다. 직접 전면·영역 OCR부터 다시 수행하려면 아래 두 명령을 사용한다. 출력 경로는 매번 새로 만든 임시 폴더 아래에 생성된다.
+위 명령은 남겨 둔 실행 로그를 다시 채점하고 동결 파일과 대조한다. 직접 전면·영역 OCR부터 다시 수행하려면 다음과 같이 각 자료를 다시 판독한다. 출력 경로는 매번 새로 만든 임시 폴더 아래에 생성된다.
 
 ```bash
 run_dir=$(mktemp -d)
 python -m experiments.reread_ablation.evaluate run exploratory --output "$run_dir/exploratory"
 python -m experiments.reread_ablation.evaluate run confirmatory --output "$run_dir/confirmatory"
+python -m experiments.copy_challenge.evaluate run --output "$run_dir/copy-check"
 echo "$run_dir"
 ```
 

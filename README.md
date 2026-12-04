@@ -5,7 +5,7 @@
 | 보증금과 결제액을 구분한 사례 | ‘보관용’을 발행처로 적은 사례 |
 |---|---|
 | [![결제금액이 인쇄된 원본 줄](docs/evidence/binding-final.png)](experiments/selective/corpus/blind/exercise.png) | [![운송사 보관용 표기와 실제 운송사명 원본 줄](docs/evidence/ferry-copy.png)](experiments/selective/corpus/images/sel-ferry_freight-01-photocopy.png) |
-| 기존 방식은 **견본 보증금 6,100원**을 최종액으로 썼다. 선택 방식은 첫 OCR의 ‘최종 결제금액’ 줄에서 **34,880원**을 채택했다. 지원자가 직접 표시한 줄과 일치했다. [사람의 판독과 세 방식의 로그](docs/reviewer-case.md) | 열을 다시 읽은 뒤 첫 ‘운송사’ 뒤의 **보관용**을 상호로 채웠다. 바로 아래 실제 상호가 인쇄되어 있다. [원인·수정 범위·테스트](docs/reread-diagnosis.md) |
+| 기존 방식은 **견본 보증금 6,100원**을 최종액으로 썼다. 선택 방식은 첫 OCR의 ‘최종 결제금액’ 줄에서 **34,880원**을 채택했다. 지원자가 직접 표시한 줄과 일치했다. [사람의 판독과 세 방식의 로그](docs/reviewer-case.md) | 열을 다시 읽은 뒤 첫 ‘운송사’ 뒤의 **보관용**을 상호로 채웠다. 바로 아래 실제 상호가 인쇄되어 있다. 용도 표기를 제외하는 수정은 독립 양식에서 최종 오기입을 줄이지 못했다. [원인과 수정](docs/reread-diagnosis.md) · [새 양식 검증](docs/reread-ablation.md) |
 
 ## 추가 OCR은 어느 문서에서 도움이 되었나
 
